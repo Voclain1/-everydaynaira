@@ -12,7 +12,7 @@ category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/treasury-bills-in-nigeria-explained.webp"
-imageAlt: "A Nigerian saver reviewing a treasury bill statement on a phone beside a calendar showing 91, 182 and 364 days"
+imageAlt: "A Nigerian saver reviewing a treasury bill statement on a phone beside a calendar and notebook"
 ---
 
 Many Nigerians hear about treasury bills from a bank officer or social media, but the words can sound hard: discount rate, stop rate, true yield, tenor. This guide explains them in simple words. If you are still deciding where short-term money should sit, first read [where to keep short-term savings in Nigeria](/where-to-keep-short-term-savings-in-nigeria/).

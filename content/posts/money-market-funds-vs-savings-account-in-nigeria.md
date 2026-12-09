@@ -12,7 +12,7 @@ category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/money-market-funds-vs-savings-account-in-nigeria.webp"
-imageAlt: "Two labelled jars on a Nigerian kitchen table, one for a savings account and one for a money market fund"
+imageAlt: "Two glass jars with different coloured lids on a Nigerian kitchen table beside a phone"
 ---
 
 If your savings earn very little, someone has probably told you to move the money into a money market fund. Maybe they are right. It depends on what the money is for and how quickly you may need it. This guide compares both in simple words.
