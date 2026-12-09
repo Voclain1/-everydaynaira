@@ -88,3 +88,5 @@ E10 is real, it is cheaper, but it is still small — four stations, two cities,
 If you live near Yaba, Trade Fair, Lugbe or Mabushi, and your car is not too old, E10 can save you about ₦110 on every litre. If your car is old, ask your mechanic first. And if you live anywhere else, keep buying your normal petrol and watch how the test goes.
 
 When E10 spreads to more stations, we will update this guide.
+
+Until then, put the saving in context: work out your real monthly transport cost with [how to budget transport costs in Lagos on a salary](/how-to-budget-transport-costs-in-lagos-on-a-salary/), fit fuel into [a monthly budget that matches your salary](/how-to-create-a-monthly-budget-in-nigeria/), and protect January's bills with [a December spending plan](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/).

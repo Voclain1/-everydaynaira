@@ -72,5 +72,12 @@ for(const [slug,seoTitle] of Object.entries({"stamp-duty-on-bank-transfer-in-nig
  const html=await page("/"+slug+"/");
  assert(html.includes(`<title>${seoTitle} - EverydayNaira</title>`),`Concise SEO title not rendered: ${slug}`);
 }
+for(const slug of ["budget-calculator","emergency-fund-calculator","savings-goal-calculator","loan-calculator"]){
+ const route="/tools/"+slug+"/",url=canonical+route;
+ const html=await page(route);
+ assert(html.includes(`rel="canonical" href="${url}"`)||html.includes(`href="${url}" rel="canonical"`),`Invalid canonical for calculator ${slug}`);
+ assert(sitemap.includes(`<loc>${url}</loc>`),`Calculator missing in sitemap: ${slug}`);
+ assert(/<h1[^>]*>/.test(html),`Missing rendered heading for calculator ${slug}`);
+}
 console.log("Rendered SEO checks passed: 46-guide archive, 12 homepage cards, search titles, canonical pages, images, sitemap, search and RSS.");
 

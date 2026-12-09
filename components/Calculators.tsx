@@ -77,7 +77,7 @@ function Shell({ id, title, intro, children, result, related, n, saveAction }: {
           <div className="mt-6 border-t border-ink/15 pt-5">
             <p className="text-sm font-semibold">Share this calculator</p>
             <div className="mt-3">
-              <ShareButtons compact title={`${title} — EverydayNaira`} url={absUrl(`/tools/#${id}`)} description={intro} />
+              <ShareButtons compact title={`${title} — EverydayNaira`} url={absUrl(`/tools/${id}/`)} description={intro} />
             </div>
           </div>
           <div className="mt-auto pt-8">

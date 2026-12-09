@@ -195,7 +195,7 @@ Look at the description attached to the deduction. Many bank apps and statements
 Streaming services, fintech apps, and other platforms can charge your account if your card details are stored with them. Check whether you authorized any recurring payment that matches the amount.
 
 **Step 3: Contact your bank directly**
-Call your bank's customer service line, use the in-app chat, or visit a branch. Ask them to identify the specific deduction by date and amount. Legitimate charges can always be explained.
+Call your bank's customer service line, use the in-app chat, or visit a branch. Ask them to identify the specific deduction by date and amount. Legitimate charges can always be explained. If instead your money will not move at all — transfers failing and debits blocked — the account may carry a restriction: read [what happens when a bank puts a PND restriction on your account](/what-happens-when-a-bank-puts-a-pnd-restriction-on-your-account-in-nigeria/).
 
 **Step 4: File a dispute if the charge cannot be explained**
 If your bank cannot explain the deduction or confirms that it was applied in error, ask them to raise a dispute or reversal. Most Nigerian banks have a formal dispute process. Get a reference number for your complaint. For a full step-by-step walkthrough, see our guide on [what to do after an unauthorized debit in Nigeria](/what-to-do-after-an-unauthorized-debit-in-nigeria/).

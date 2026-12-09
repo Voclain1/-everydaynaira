@@ -97,7 +97,7 @@ For self-employed people, a strong December sales month may require more stock o
 
 Borrowing to pay for discretionary holidays may leave you making repayments when rent, school costs and work transport are due.
 
-Before accepting a loan, calculate net cash received, total repayable, fees and every instalment date. Our [loan interest calculator](/tools/#loan-calculator) helps illustrate the arithmetic.
+Before accepting a loan, calculate net cash received, total repayable, fees and every instalment date. Our [loan interest calculator](/tools/loan-calculator/) helps illustrate the arithmetic.
 
 If the repayment would require another loan, reduce or postpone the discretionary purchase rather than starting the cycle.
 
@@ -135,4 +135,4 @@ You can still plan lower-cost visits or celebrations and begin a named holiday s
 
 ## The bottom line
 
-**December spending should be a deliberate envelope, not everything left in the bank account.** Protect January's essentials first, then celebrate within the money truly available.
+**December spending should be a deliberate envelope, not everything left in the bank account.** Protect January's essentials first, then celebrate within the money truly available. Travelling by road this season? Check whether the cheaper [E10 petrol now on pilot sale](/what-is-e10-petrol-in-nigeria/) is available on your route — and whether your car should use it.

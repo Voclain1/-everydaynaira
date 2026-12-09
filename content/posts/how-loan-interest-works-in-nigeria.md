@@ -69,7 +69,7 @@ In practice, the final cost depends on four things:
 
 The rate tells you how much interest is charged. The duration determines how long interest keeps building. The method determines exactly what the rate is applied to each month. The fees sit on top of all of it.
 
-If you want to see how this plays out with your own numbers, the [loan repayment calculator](/tools/#loan-calculator) is a practical place to start.
+If you want to see how this plays out with your own numbers, the [loan repayment calculator](/tools/loan-calculator/) is a practical place to start.
 
 ## How Lenders Calculate Loan Interest
 
@@ -160,7 +160,7 @@ If you are weighing this against a bank personal loan, it is worth reading the b
 
 You take a ₦300,000 personal loan from a bank over 12 months using a reducing balance method at roughly 3% per month. Because interest is applied to a shrinking balance, your total interest will be lower than it would be under flat rate at the same percentage — though the exact figure depends on the specific loan structure.
 
-For any of these scenarios, the [loan repayment calculator](/tools/#loan-calculator) can help you see the full picture before you commit.
+For any of these scenarios, the [loan repayment calculator](/tools/loan-calculator/) can help you see the full picture before you commit.
 
 ## What to Check Before Taking a Loan
 
@@ -209,7 +209,7 @@ When you see a loan offer, do not stop at the interest rate or the monthly repay
 
 **What is APR and should I pay attention to it?** APR stands for Annual Percentage Rate. It attempts to express the full yearly cost of borrowing — including interest and fees — in a single figure. Where a lender provides it, APR makes comparison easier. Not all lenders in Nigeria display it consistently, so you may need to calculate the total repayment cost manually.
 
-**How do I fairly compare two loan offers?** Ask for the total repayment amount on both loans for the same borrowing period, with all fees included. The loan with the lower total repayment is the cheaper one — regardless of how the individual rates are labeled. The [loan repayment calculator](/tools/#loan-calculator) can help you run this comparison quickly.
+**How do I fairly compare two loan offers?** Ask for the total repayment amount on both loans for the same borrowing period, with all fees included. The loan with the lower total repayment is the cheaper one — regardless of how the individual rates are labeled. The [loan repayment calculator](/tools/loan-calculator/) can help you run this comparison quickly.
 
 **Is the interest rate the same as the cost of borrowing?** No. The interest rate is one part of the cost. Processing fees, insurance charges, and late payment penalties are also part of the cost. The full cost is best understood by looking at the total repayment amount, not the rate alone.
 

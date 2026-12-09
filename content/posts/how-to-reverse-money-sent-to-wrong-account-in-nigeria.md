@@ -87,7 +87,7 @@ Avoid sending a BVN, OTP, password or account login details by email.
 
 There is **no universal guaranteed recovery time**. A quick voluntary refund may resolve a mistake rapidly; a contested case, unavailable balance or unresolved receiving-bank investigation may take significantly longer.
 
-Request a written update and the complaint reference. If your institution fails to address the complaint, you can follow the [CBN's published escalation process](https://www.cbn.gov.ng/supervision/cpdcomgt.html). It ordinarily asks that you report to the bank first and allow about two weeks for complaint resolution before escalating.
+Request a written update and the complaint reference. Note that a recall is different from a failed-transfer reversal: if the transfer never went through but you were debited, the timelines in [how long a bank transfer reversal takes](/how-long-does-a-bank-transfer-reversal-take-in-nigeria/) apply instead. If your institution fails to address the complaint, you can follow the [CBN's published escalation process](https://www.cbn.gov.ng/supervision/cpdcomgt.html). It ordinarily asks that you report to the bank first and allow about two weeks for complaint resolution before escalating.
 
 For the required evidence and [CBN complaint procedure](/how-to-report-a-bank-to-cbn-in-nigeria/), see our companion guide.
 

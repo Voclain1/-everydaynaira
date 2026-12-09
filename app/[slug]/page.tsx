@@ -359,7 +359,7 @@ function HubView({ topic }: { topic: Topic }) {
               <h2 className="text-[1.7rem] font-bold leading-tight tracking-[-0.035em]">{topic.tool.title}</h2>
               <p className="mt-2 max-w-xl text-lg leading-relaxed">{topic.tool.body}</p>
             </div>
-            <Link href={`/tools/#${topic.tool.id}`} className="btn bg-ink text-lime hover:bg-card hover:text-ink">{topic.tool.cta} <Arrow /></Link>
+            <Link href={`/tools/${topic.tool.id}/`} className="btn bg-ink text-lime hover:bg-card hover:text-ink">{topic.tool.cta} <Arrow /></Link>
           </section>
         )}
 

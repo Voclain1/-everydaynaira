@@ -23,7 +23,7 @@ export function GET() {
       ["emergency-fund-calculator", "Emergency fund calculator", "How much you need for a safety net."],
       ["savings-goal-calculator", "Savings goal calculator", "How much to save each month to reach a goal."],
       ["loan-calculator", "Loan calculator", "Monthly repayment and total interest, flat vs reducing balance."],
-    ].map(([id, t, d]) => ({ t, u: `/tools/#${id}`, c: "Calculator", d, h: "calculator tool naira", b: d, k: "tool" })),
+    ].map(([id, t, d]) => ({ t, u: `/tools/${id}/`, c: "Calculator", d, h: "calculator tool naira", b: d, k: "tool" })),
     ...getAllDocPages().map((p) => ({ t: p.title, u: `/${p.slug}/`, c: "Page", d: p.description, h: p.toc.map((t) => t.text).join(" "), b: p.intro, k: "page" })),
     { t: "All money guides", u: "/guides/", c: "Page", d: "Browse every published EverydayNaira article in one place.", h: "all guides articles posts latest archive", b: "", k: "page" },
     { t: "Bank dispute evidence checklist", u: "/resources/bank-dispute-checklist/", c: "Free resource", d: "Printable evidence checklist and complaint letter template.", h: "dispute evidence ATM NIP bank transfer reference complaint", b: "No sign-up or sensitive account input.", k: "page" },

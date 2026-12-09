@@ -115,7 +115,7 @@ Before borrowing:
 3. Decide how you will start funding the *next* year's rent at the same time.
 4. Consider whether a safer housing or payment arrangement is available.
 
-Use our [flat-rate versus reducing-balance loan guide](/flat-rate-vs-reducing-balance-loan-interest-in-nigeria/) and [loan interest calculator](/tools/) for a clearer picture of costs.
+Use our [flat-rate versus reducing-balance loan guide](/flat-rate-vs-reducing-balance-loan-interest-in-nigeria/) and [loan interest calculator](/tools/loan-calculator/) for a clearer picture of costs. To work out the monthly rent saving itself, use our [savings goal calculator](/tools/savings-goal-calculator/).
 
 Borrowing to pay annual rent can become a cycle if next year's rent reserve does not start immediately.
 
@@ -161,4 +161,4 @@ Start now, keep the reserve visible and review it before the next renewal sneaks
 
 ## Other deadlines that deserve separate money
 
-If you are also paying school fees, calculate a distinct [termly school-fee reserve](/how-to-save-for-school-fees-every-term-in-nigeria/). Keeping them separately labelled avoids spending next term's fees to complete this month's rent savings.
+If you are also paying school fees, calculate a distinct [termly school-fee reserve](/how-to-save-for-school-fees-every-term-in-nigeria/). Keeping them separately labelled avoids spending next term's fees to complete this month's rent savings. And if your income does not arrive as a fixed salary, use the slow-month method in [how to save for rent on irregular income](/how-to-save-for-rent-on-irregular-income-in-nigeria/).

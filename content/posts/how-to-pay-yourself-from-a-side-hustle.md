@@ -145,7 +145,7 @@ A few practical approaches:
 
 **Use percentages, not fixed salaries.** Instead of saying "I will pay myself ₦50,000 monthly," say "I will pay myself 30% of net income." When income drops, your pay drops with it — and the business stays protected.
 
-**Build a business reserve before you build a lifestyle.** A buffer of one to two months' average costs gives you room to navigate slow periods without touching personal money or borrowing.
+**Build a business reserve before you build a lifestyle.** A buffer of one to two months' average costs gives you room to navigate slow periods without touching personal money or borrowing. Our guide on [how self-employed Nigerians can build a cash reserve](/how-self-employed-nigerians-can-build-a-cash-reserve/) shows how to build that buffer and a personal one side by side.
 
 **Do not let a great month reset your standard.** One ₦200,000 month does not mean every month will follow. Spend as though the average month is your normal month.
 

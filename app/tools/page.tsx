@@ -40,10 +40,10 @@ export default function Tools() {
           </div>
           <nav aria-label="Calculators" className="mt-10 flex flex-wrap gap-2">
             {LIST.map(([id, l], i) => (
-              <a key={id} href={`#${id}`} className="flex items-center gap-3 border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime">
+              <Link key={id} href={`/tools/${id}/`} className="flex items-center gap-3 border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime">
                 <span className="font-mono text-sm text-ink-3">{String(i + 1).padStart(2, "0")}</span>
-                {l}
-              </a>
+                {l} calculator
+              </Link>
             ))}
           </nav>
         </div>
@@ -77,7 +77,7 @@ export default function Tools() {
           itemListElement: LIST.map(([id, l], i) => ({
             "@type": "ListItem",
             position: i + 1,
-            item: { "@type": "WebApplication", name: `${l} calculator`, url: absUrl(`/tools/#${id}`), applicationCategory: "FinanceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "NGN" } },
+            item: { "@type": "WebApplication", name: `${l} calculator`, url: absUrl(`/tools/${id}/`), applicationCategory: "FinanceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "NGN" } },
           })),
         }}
       />

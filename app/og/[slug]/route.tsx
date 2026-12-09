@@ -10,6 +10,10 @@ const EXTRA: Record<string, { title: string; kicker: string }> = {
   home: { title: "Money made simpler for everyday Nigerians.", kicker: "Practical Nigerian personal finance" },
   "start-here": { title: "Start here: a clear path through the basics", kicker: "Start here" },
   tools: { title: "Free money calculators for Nigerians", kicker: "Calculators" },
+  "budget-calculator": { title: "Budget calculator: plan your salary in naira", kicker: "Calculators" },
+  "emergency-fund-calculator": { title: "Emergency fund calculator: size your safety net", kicker: "Calculators" },
+  "savings-goal-calculator": { title: "Savings goal calculator: rent, fees and big plans", kicker: "Calculators" },
+  "loan-calculator": { title: "Loan calculator: see the true cost in naira", kicker: "Calculators" },
   contact: { title: "Get in touch", kicker: "Contact" },
 };
 
@@ -29,7 +33,12 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
   const topic = topicByHub(slug);
   if (topic) return ogImage({ title: `${topic.name} guides for everyday Nigerians`, kicker: "Topic", motif: topic.category, seed: topic.hub });
   const extra = EXTRA[slug];
-  if (extra) return ogImage({ ...extra, motif: slug === "tools" ? "budgeting" : "hero", seed: slug });
+  if (extra)
+    return ogImage({
+      ...extra,
+      motif: slug === "loan-calculator" ? "debt" : slug.includes("calculator") || slug === "tools" ? "budgeting" : "hero",
+      seed: slug,
+    });
   const page = getDocPage(slug);
   return ogImage({ title: page?.title ?? "EverydayNaira", kicker: "EverydayNaira", motif: "hero", seed: slug });
 }
