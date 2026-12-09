@@ -9,7 +9,7 @@ import { absUrl, ogFor } from "@/lib/site";
 
 /**
  * Individual indexable pages for each calculator (SEO Sprint A).
- * The /tools/ hub still embeds all four, so old /tools/#<id> anchor
+ * The /tools/ hub still embeds all five, so old /tools/#<id> anchor
  * links keep working; these pages are the canonical ranking URLs.
  */
 
@@ -186,6 +186,50 @@ const PAGES: Record<string, CalculatorPage> = {
       { href: "/debt/", label: "All debt and loan guides" },
     ],
   },
+  "paye-calculator": {
+    name: "PAYE calculator",
+    title: "PAYE Calculator Nigeria: Tax and Take-Home Pay",
+    description:
+      "Free PAYE calculator for Nigeria. Enter your monthly gross salary and rent to see your tax slice by slice under the Nigeria Tax Act bands, plus take-home pay. No sign-up.",
+    h1: "PAYE calculator: how much tax comes out of your salary?",
+    intro: [
+      "Your offer letter says one figure and your bank alert says another. PAYE — Pay As You Earn — is the income tax your employer takes from your salary before paying you. Under the Nigeria Tax Act 2025, the first ₦800,000 of your yearly chargeable income is taxed at 0%, then 15%, 18%, 21%, 23% and 25% apply slice by slice. You never pay the top rate on your whole salary.",
+      "Enter your monthly gross salary. Add the rent you pay in a year if you want rent relief included: 20% of your rent, up to ₦500,000, comes off your chargeable income when you declare it. The calculator also deducts the 8% employee pension contribution, the same simple assumption our PAYE guide uses, and you can switch it off.",
+      "You will see your PAYE a month and a year, your take-home pay, your effective tax rate, and the full slice-by-slice breakdown. Your figures stay on your device — nothing is sent anywhere.",
+    ],
+    howTo: [
+      "Enter your monthly gross salary — the full figure before any deduction, as on your offer letter.",
+      "Enter the rent you pay in a whole year, if any. Relief is 20% of that rent, capped at ₦500,000, and you must declare the rent to HR to claim it.",
+      "Leave pension on if you contribute to a pension fund; the calculator deducts 8% of gross pay, the minimum employee rate.",
+      "Read the breakdown slice by slice, then compare the PAYE figure with your payslip. If they differ, ask HR which deductions they used.",
+    ],
+    example:
+      "On ₦300,000 a month with 8% pension and no rent relief, chargeable income is ₦3,312,000 a year. Tax is ₦330,000 on the 15% slice plus ₦56,160 on the 18% slice — ₦386,160 a year, or ₦32,180 a month. Take-home pay after PAYE and pension is ₦243,820. Declare ₦600,000 yearly rent and rent relief of ₦120,000 cuts PAYE to ₦30,380 a month.",
+    faqs: [
+      {
+        q: "How much tax is deducted from a ₦100,000 salary in Nigeria?",
+        a: "With 8% pension and no rent relief, about ₦3,800 a month. Chargeable income is ₦1,104,000 a year; the first ₦800,000 is taxed at 0% and the remaining ₦304,000 at 15%.",
+      },
+      {
+        q: "Is the first ₦800,000 of my salary tax-free?",
+        a: "The first ₦800,000 of yearly chargeable income — what is left after pension, rent relief and other eligible deductions — is taxed at 0%. It is worked out on chargeable income, not on gross salary alone.",
+      },
+      {
+        q: "How does rent relief reduce my PAYE?",
+        a: "Rent relief is 20% of the annual rent you actually pay, up to ₦500,000. It comes off your chargeable income, not straight off your tax bill, and you must declare the rent to your employer to claim it. The old Consolidated Relief Allowance no longer exists.",
+      },
+      {
+        q: "Why is my payslip different from this calculator?",
+        a: "Real payroll depends on how your pay is split. Pension is at least 8% of basic salary, housing and transport allowances — not always of full gross pay — and NHF, health insurance or other deductions may also apply. This calculator is an estimate, not tax advice; check the figures with HR.",
+      },
+    ],
+    related: [
+      { href: "/paye-in-nigeria-2027-how-much-tax-from-your-salary/", label: "PAYE in Nigeria 2027: how much tax comes out of your salary?" },
+      { href: "/rent-relief-new-tax-law-how-to-claim/", label: "Rent relief under the new tax law: how to claim it" },
+      { href: "/how-to-budget-150000-to-250000-naira-salary-in-nigeria/", label: "Budgeting a ₦150,000–₦250,000 salary" },
+      { href: "/income/", label: "All income guides" },
+    ],
+  },
 };
 
 export const dynamicParams = false;
@@ -331,3 +375,4 @@ export default async function CalculatorPageView({ params }: Params) {
     </>
   );
 }
+

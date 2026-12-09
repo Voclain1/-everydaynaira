@@ -14,6 +14,7 @@ const EXTRA: Record<string, { title: string; kicker: string }> = {
   "emergency-fund-calculator": { title: "Emergency fund calculator: size your safety net", kicker: "Calculators" },
   "savings-goal-calculator": { title: "Savings goal calculator: rent, fees and big plans", kicker: "Calculators" },
   "loan-calculator": { title: "Loan calculator: see the true cost in naira", kicker: "Calculators" },
+  "paye-calculator": { title: "PAYE calculator: tax and take-home pay in naira", kicker: "Calculators" },
   contact: { title: "Get in touch", kicker: "Contact" },
 };
 
@@ -42,3 +43,4 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
   const page = getDocPage(slug);
   return ogImage({ title: page?.title ?? "EverydayNaira", kicker: "EverydayNaira", motif: "hero", seed: slug });
 }
+

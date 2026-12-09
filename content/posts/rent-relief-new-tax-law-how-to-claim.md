@@ -89,7 +89,7 @@ If HR did not apply your relief during the year, do not just accept the loss. As
 
 ## Plan the rent itself, not only the relief
 
-Rent relief helps, but it does not pay the rent. The bigger win is saving for rent monthly so renewal month does not break you. Our guide on [how to save for annual house rent in Nigeria](/how-to-save-for-annual-house-rent-in-nigeria/) shows how to split one big yearly bill into monthly parts. Put that monthly rent saving into [how you create a monthly budget](/how-to-create-a-monthly-budget-in-nigeria/), and use our [savings goal calculator](/tools/savings-goal-calculator/) to check whether your monthly amount will reach the target in time.
+Rent relief helps, but it does not pay the rent. The bigger win is saving for rent monthly so renewal month does not break you. Our guide on [how to save for annual house rent in Nigeria](/how-to-save-for-annual-house-rent-in-nigeria/) shows how to split one big yearly bill into monthly parts. Put that monthly rent saving into [how you create a monthly budget](/how-to-create-a-monthly-budget-in-nigeria/), and use our [savings goal calculator](/tools/savings-goal-calculator/) to check whether your monthly amount will reach the target in time. You can also see what rent relief does to your own payslip with our [PAYE calculator](/tools/paye-calculator/): enter your salary and your annual rent, and it works out the relief for you.
 
 ## FAQs
 
@@ -118,3 +118,4 @@ Ask for a written letter or receipt showing the rent, period, address and landlo
 Rent relief is simple money for tenants who do the paperwork: 20% of rent paid, capped at ₦500,000, taken off your chargeable income. Gather your agreement and receipts, declare the true figure to HR in writing, and check your next payslip. Do it early in the year so the saving runs for as many months as possible.
 
 *This guide is general information, not tax advice. Figures were checked against the Nigeria Tax Act 2025 and the Joint Revenue Board guidelines; confirm your claim with your employer or tax authority.*
+

@@ -23,6 +23,7 @@ export function GET() {
       ["emergency-fund-calculator", "Emergency fund calculator", "How much you need for a safety net."],
       ["savings-goal-calculator", "Savings goal calculator", "How much to save each month to reach a goal."],
       ["loan-calculator", "Loan calculator", "Monthly repayment and total interest, flat vs reducing balance."],
+      ["paye-calculator", "PAYE calculator", "How much tax comes out of your salary and your take-home pay."],
     ].map(([id, t, d]) => ({ t, u: `/tools/${id}/`, c: "Calculator", d, h: "calculator tool naira", b: d, k: "tool" })),
     ...getAllDocPages().map((p) => ({ t: p.title, u: `/${p.slug}/`, c: "Page", d: p.description, h: p.toc.map((t) => t.text).join(" "), b: p.intro, k: "page" })),
     { t: "All money guides", u: "/guides/", c: "Page", d: "Browse every published EverydayNaira article in one place.", h: "all guides articles posts latest archive", b: "", k: "page" },
@@ -32,3 +33,4 @@ export function GET() {
   ];
   return Response.json(docs);
 }
+

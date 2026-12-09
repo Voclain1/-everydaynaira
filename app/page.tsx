@@ -20,6 +20,7 @@ const TOOLS = [
   { id: "emergency-fund-calculator", name: "Emergency fund calculator", body: "Find out exactly how much you need to build a proper safety net for your situation." },
   { id: "savings-goal-calculator", name: "Savings goal calculator", body: "Set a goal, pick a timeline, and see how much to save each month to get there." },
   { id: "loan-calculator", name: "Loan calculator", body: "See the true cost of a loan before you sign: monthly repayment, total interest, and method." },
+  { id: "paye-calculator", name: "PAYE calculator", body: "See how much tax comes out of your salary and what you take home, with rent relief included." },
 ];
 
 const BEGINNER = [
@@ -287,7 +288,7 @@ export default function Home() {
       <section className="border-b border-line">
         <div className="wrap py-10 md:py-16">
           <SectionHeading kicker="Tools" title="Calculators that help you plan" href="/tools/" linkLabel="All calculators" />
-          <ul className="mt-8 grid border-l border-t border-ink sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-8 grid border-l border-t border-ink sm:grid-cols-2 lg:grid-cols-5">
             {TOOLS.map((t) => (
               <li key={t.id} className="border-b border-r border-ink">
                 <Link href={`/tools/${t.id}/`} className="group flex h-full flex-col p-6 transition-colors hover:bg-lime">
@@ -351,4 +352,5 @@ export default function Home() {
     </>
   );
 }
+
 

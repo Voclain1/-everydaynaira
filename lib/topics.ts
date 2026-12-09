@@ -133,6 +133,12 @@ export const TOPICS: Topic[] = [
       "Managing income well is a different skill from earning it — especially with salary, freelance payments, and side-hustle cash flow that don't behave the same way. This section covers salary management, separating personal from business money, and building systems for income that arrives unpredictably.",
     metaDescription:
       "Income guides for Nigerians: irregular income, paying yourself from a side hustle, and separating personal and business money.",
+    tool: {
+      id: "paye-calculator",
+      title: "See your tax and take-home pay",
+      body: "Work out PAYE under the new bands, with pension and rent relief, slice by slice.",
+      cta: "Open the PAYE calculator",
+    },
     note: {
       title: "Every income pattern is different",
       body: "The systems in these guides are starting points. Adjust the percentages and timing to how your money actually arrives, and confirm any tax obligations for your business with official sources.",
@@ -171,3 +177,4 @@ export const TOPICS: Topic[] = [
 
 export const topicByCategory = (cat: string) => TOPICS.find((t) => t.category === cat) ?? TOPICS[0];
 export const topicByHub = (slug: string) => TOPICS.find((t) => t.hub === `/${slug}/`);
+

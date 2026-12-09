@@ -1,15 +1,15 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { BudgetCalculator, EmergencyFundCalculator, LoanCalculator, SavingsGoalCalculator } from "@/components/Calculators";
+import { BudgetCalculator, EmergencyFundCalculator, LoanCalculator, PayeCalculator, SavingsGoalCalculator } from "@/components/Calculators";
 import { JsonLd } from "@/components/JsonLd";
 import { ShareButtons } from "@/components/ShareButtons";
 import { absUrl, ogFor } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Free Budget, Savings & Loan Calculators",
+  title: "Free Budget, Savings, Loan & PAYE Calculators",
   description:
-    "Calculate budgets, emergency savings, savings goals and loan repayments in naira. Four free Nigerian money tools, no sign-up required.",
+    "Calculate budgets, emergency savings, savings goals, loan repayments and PAYE tax in naira. Five free Nigerian money tools, no sign-up required.",
   alternates: { canonical: "/tools/" },
   ...ogFor("tools", "Money calculators"),
 };
@@ -19,6 +19,7 @@ const LIST = [
   ["emergency-fund-calculator", "Emergency fund"],
   ["savings-goal-calculator", "Savings goal"],
   ["loan-calculator", "Loan"],
+  ["paye-calculator", "PAYE"],
 ];
 
 export default function Tools() {
@@ -29,13 +30,13 @@ export default function Tools() {
           <Breadcrumbs items={[{ name: "Calculators", href: "/tools/" }]} />
           <h1 className="display mt-10 max-w-4xl text-[clamp(2.8rem,6.4vw,5rem)]">Quick calculators for everyday money decisions</h1>
           <p className="mt-6 max-w-2xl text-[1.2rem] leading-relaxed text-ink-2">
-            Four simple tools to help you budget, save, and borrow more clearly. No sign-up needed. All figures stay on your device.
+            Five simple tools to help you budget, save, borrow, and check your tax more clearly. No sign-up needed. All figures stay on your device.
           </p>
           <div className="mt-8">
             <ShareButtons
-              title="Free Budget, Savings & Loan Calculators"
+              title="Free Budget, Savings, Loan & PAYE Calculators"
               url={absUrl("/tools/")}
-              description="Calculate budgets, emergency savings, savings goals and loan repayments in naira."
+              description="Calculate budgets, emergency savings, savings goals, loan repayments and PAYE tax in naira."
             />
           </div>
           <nav aria-label="Calculators" className="mt-10 flex flex-wrap gap-2">
@@ -54,6 +55,7 @@ export default function Tools() {
         <EmergencyFundCalculator n={2} />
         <SavingsGoalCalculator n={3} />
         <LoanCalculator n={4} />
+        <PayeCalculator n={5} />
         <section className="border border-ink bg-card p-6 sm:p-8">
           <p className="flex items-center gap-3 font-medium"><span className="marker" /> Free printable resource</p>
           <h2 className="mt-4 text-2xl font-bold tracking-[-0.025em]">Bank transfer dispute checklist</h2>
@@ -84,3 +86,4 @@ export default function Tools() {
     </>
   );
 }
+

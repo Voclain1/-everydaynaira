@@ -89,7 +89,7 @@ For these examples, we assume only one deduction: an 8% employee pension contrib
 | ₦150,000 | ₦1,656,000 | ₦128,400 | ₦10,700 |
 | ₦300,000 | ₦3,312,000 | ₦386,160 | ₦32,180 |
 
-Remember, PAYE is only one deduction. Pension itself also comes out of your pay, and so may NHF, health insurance, union dues, loan repayments or other items. That is why take-home pay is lower than gross pay minus PAYE alone. To see the wider picture, read [what a Nigerian salary actually buys](/what-a-nigerian-salary-actually-buys-in-2026/), then put your real take-home figure into our [budget calculator](/tools/budget-calculator/).
+Remember, PAYE is only one deduction. Pension itself also comes out of your pay, and so may NHF, health insurance, union dues, loan repayments or other items. That is why take-home pay is lower than gross pay minus PAYE alone. To see the wider picture, read [what a Nigerian salary actually buys](/what-a-nigerian-salary-actually-buys-in-2026/), then put your real take-home figure into our [budget calculator](/tools/budget-calculator/). To run your own salary through the bands, use our [PAYE calculator](/tools/paye-calculator/) — it shows the tax slice by slice, with pension and rent relief.
 
 ## How rent relief changes the answer
 
@@ -134,3 +134,4 @@ No. It reduces your chargeable income by 20% of your annual rent, up to ₦500,0
 For 2027, plan with the bands that started in January 2026: ₦800,000 at 0%, then 15%, 18%, 21%, 23% and 25% slice by slice. Work out your chargeable income first, claim rent relief if you pay rent, and check your payslip against the maths. Small errors repeated every month become big money by December.
 
 *This guide is general information, not tax advice. Tax figures were checked against the Nigeria Tax Act 2025 and official guidance; confirm your own position with your employer or tax authority.*
+
