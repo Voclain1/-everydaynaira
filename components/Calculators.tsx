@@ -392,3 +392,151 @@ export function LoanCalculator({ n = 4 }: { n?: number }) {
   );
 }
 
+
+
+/* ---------------- PAYE ---------------- */
+/**
+ * Nigeria Tax Act 2025, Fourth Schedule bands on yearly chargeable income.
+ * Methodology matches the PAYE guide: 8% employee pension on gross salary
+ * (toggleable), rent relief 20% of annual rent capped at ₦500,000.
+ * Pure client-side — no figures leave the browser.
+ */
+const PAYE_BANDS = [
+  { width: 800_000, rate: 0, label: "First ₦800,000" },
+  { width: 2_200_000, rate: 0.15, label: "Next ₦2,200,000" },
+  { width: 9_000_000, rate: 0.18, label: "Next ₦9,000,000" },
+  { width: 13_000_000, rate: 0.21, label: "Next ₦13,000,000" },
+  { width: 25_000_000, rate: 0.23, label: "Next ₦25,000,000" },
+  { width: Infinity, rate: 0.25, label: "Above ₦50,000,000" },
+] as const;
+
+export function PayeCalculator({ n = 5 }: { n?: number }) {
+  const [salary, setSalary] = useState("300,000");
+  const [rent, setRent] = useState("");
+  const [pension, setPension] = useState<"yes" | "no">("yes");
+
+  const r = useMemo(() => {
+    const monthlyGross = parseMoney(salary);
+    const annualGross = monthlyGross * 12;
+    const annualPension = pension === "yes" ? annualGross * 0.08 : 0;
+    const rentRelief = Math.min(parseMoney(rent) * 0.2, 500_000);
+    const chargeable = Math.max(annualGross - annualPension - rentRelief, 0);
+    const rows = PAYE_BANDS.map((band, i) => {
+      const bandStart = PAYE_BANDS.slice(0, i).reduce((sum, b) => sum + b.width, 0);
+      const amount = Math.min(Math.max(chargeable - bandStart, 0), band.width);
+      return { label: band.label, rate: band.rate, amount, tax: amount * band.rate };
+    }).filter((row) => row.amount > 0);
+    const annualTax = rows.reduce((sum, row) => sum + row.tax, 0);
+    const monthlyTax = annualTax / 12;
+    const monthlyPension = annualPension / 12;
+    return {
+      monthlyGross,
+      annualGross,
+      annualPension,
+      rentRelief,
+      chargeable,
+      annualTax,
+      monthlyTax,
+      monthlyPension,
+      takeHome: monthlyGross - monthlyTax - monthlyPension,
+      effectiveRate: annualGross > 0 ? (annualTax / annualGross) * 100 : 0,
+      rows,
+    };
+  }, [salary, rent, pension]);
+
+  return (
+    <Shell
+      n={n}
+      id="paye-calculator"
+      saveAction={
+        <SaveCalculatorResult
+          calculator="paye"
+          inputs={{ monthlyGross: r.monthlyGross, annualRent: parseMoney(rent), pension: pension === "yes" }}
+          results={{ monthlyTax: r.monthlyTax, annualTax: r.annualTax, takeHome: r.takeHome }}
+          summary={`${naira(r.monthlyTax)} PAYE a month on ${naira(r.monthlyGross)} gross — take-home ${naira(r.takeHome)}`}
+        />
+      }
+      title="PAYE calculator"
+      intro="See how much tax comes out of your salary under the Nigeria Tax Act bands, and what you take home. Your figures stay on your device — nothing is sent anywhere."
+      related={[
+        { href: "/paye-in-nigeria-2027-how-much-tax-from-your-salary/", label: "PAYE in Nigeria, explained with examples" },
+        { href: "/rent-relief-new-tax-law-how-to-claim/", label: "Rent relief: how to claim it through HR" },
+        { href: "/income/", label: "All income guides" },
+      ]}
+      result={
+        <div>
+          <p className="text-sm font-semibold">Your PAYE breakdown</p>
+          <Stat label="Take-home pay a month (after PAYE and pension)" value={naira(r.takeHome)} strong />
+          <Stat label="PAYE a month" value={naira(r.monthlyTax)} />
+          <Stat label="PAYE a year" value={naira(r.annualTax)} />
+          <Stat label="Effective tax rate on gross pay" value={`${r.effectiveRate.toFixed(1)}%`} />
+          <ul className="mt-2">
+            <li className="flex justify-between border-t border-ink/15 py-2 text-[0.95rem] tabular-nums">
+              <span>Yearly gross pay</span>
+              <span className="font-semibold">{naira(r.annualGross)}</span>
+            </li>
+            {r.annualPension > 0 && (
+              <li className="flex justify-between border-t border-ink/15 py-2 text-[0.95rem] tabular-nums">
+                <span>Less pension (8%)</span>
+                <span className="font-semibold">−{naira(r.annualPension)}</span>
+              </li>
+            )}
+            {r.rentRelief > 0 && (
+              <li className="flex justify-between border-t border-ink/15 py-2 text-[0.95rem] tabular-nums">
+                <span>Less rent relief (20% of rent, max ₦500,000)</span>
+                <span className="font-semibold">−{naira(r.rentRelief)}</span>
+              </li>
+            )}
+            <li className="flex justify-between border-t border-ink/15 py-2 text-[0.95rem] tabular-nums">
+              <span>Chargeable income</span>
+              <span className="font-semibold">{naira(r.chargeable)}</span>
+            </li>
+          </ul>
+          {r.rows.length > 0 && (
+            <table className="mt-4 w-full text-[0.95rem] tabular-nums">
+              <thead>
+                <tr className="border-t border-ink/15 text-left">
+                  <th className="py-2 pr-2 font-semibold">Slice</th>
+                  <th className="py-2 pr-2 font-semibold">Rate</th>
+                  <th className="py-2 pr-2 text-right font-semibold">Amount</th>
+                  <th className="py-2 text-right font-semibold">Tax</th>
+                </tr>
+              </thead>
+              <tbody>
+                {r.rows.map((row) => (
+                  <tr key={row.label} className="border-t border-ink/15">
+                    <td className="py-2 pr-2">{row.label}</td>
+                    <td className="py-2 pr-2">{Math.round(row.rate * 100)}%</td>
+                    <td className="py-2 pr-2 text-right">{naira(row.amount)}</td>
+                    <td className="py-2 text-right font-semibold">{naira(row.tax)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+          <p className="mt-4 text-sm leading-relaxed text-ink-2">
+            Estimate only, not tax advice. It assumes pension at 8% of gross pay when switched on, and no NHF, health insurance or other
+            deductions. Your real payslip depends on how your pay is split — check the figures with HR.
+          </p>
+        </div>
+      }
+    >
+      <MoneyInput label="Monthly gross salary" value={salary} onChange={setSalary} hint="Your full salary before any deduction, as on your offer letter." />
+      <MoneyInput
+        label="Annual rent you pay (optional)"
+        value={rent}
+        onChange={setRent}
+        hint="For rent relief: 20% of your rent comes off chargeable income, up to ₦500,000. You must declare the rent to claim it."
+      />
+      <Select
+        label="Employee pension contribution (8%)"
+        value={pension}
+        onChange={(v) => setPension(v === "no" ? "no" : "yes")}
+        options={[
+          ["yes", "Yes — deduct 8% pension"],
+          ["no", "No pension deduction"],
+        ]}
+      />
+    </Shell>
+  );
+}

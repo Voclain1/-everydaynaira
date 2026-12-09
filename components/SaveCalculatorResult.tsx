@@ -5,7 +5,7 @@ import { useState } from "react";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 import { useAuth } from "@/lib/supabase/use-auth";
 
-export type CalculatorId = "budget" | "emergency-fund" | "savings-goal" | "loan";
+export type CalculatorId = "budget" | "emergency-fund" | "savings-goal" | "loan" | "paye";
 
 /**
  * "Save this result" for the calculators. Signed-in readers store a
@@ -80,3 +80,4 @@ export function SaveCalculatorResult({
     </div>
   );
 }
+

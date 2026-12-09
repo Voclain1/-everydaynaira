@@ -24,6 +24,7 @@ const CALCULATOR_LABELS: Record<string, string> = {
   "emergency-fund": "Emergency fund calculator",
   "savings-goal": "Savings goal calculator",
   loan: "Loan calculator",
+  paye: "PAYE calculator",
 };
 
 type SavedRow = { slug: string; saved_at: string };
@@ -306,3 +307,4 @@ export default async function DashboardPage() {
     </div>
   );
 }
+
