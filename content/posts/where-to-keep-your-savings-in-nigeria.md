@@ -103,7 +103,7 @@ For money with a specific purpose — a laptop, a trip, school fees, a business 
 A fintech savings goal with a locked period that matches your target date works well here. The structure and automation help. So does the fact that many platforms show you exactly how close you are to your goal, which keeps motivation higher than a plain account balance.
 A fixed deposit also works, especially for predictable deadlines. If you know you need the money in 90 days, a 90-day deposit keeps it locked and often earns a better rate than a savings account.
 The key rule: match the lock period to when you actually need the money. Do not lock money for six months if you might need it in two.
-Our [savings goal calculator](/tools/#savings-goal-calculator) can help you work out how much to set aside each month based on your target and deadline.
+Our [savings goal calculator](/tools/savings-goal-calculator/) can help you work out how much to set aside each month based on your target and deadline. This guide covers savings in general; if the money is needed within weeks or a few months, use the narrower guide on [where to keep short-term savings in Nigeria](/where-to-keep-short-term-savings-in-nigeria/).
 
 ## Where Not to Keep Your Savings
 

@@ -114,4 +114,4 @@ Clear separate records—often separate accounts—help you avoid spending suppl
 
 ## The bottom line
 
-**Protect the costs of earning, save a minimum that survives bad weeks and top up when real net income increases.** Consistency matters more than a percentage that works only in your best month.
+**Protect the costs of earning, save a minimum that survives bad weeks and top up when real net income increases.** Consistency matters more than a percentage that works only in your best month. If you work for yourself, pair this with [how self-employed Nigerians can build a cash reserve](/how-self-employed-nigerians-can-build-a-cash-reserve/), which separates the business buffer from your personal one. You can also size the target with our [emergency fund calculator](/tools/emergency-fund-calculator/).

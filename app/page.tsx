@@ -290,7 +290,7 @@ export default function Home() {
           <ul className="mt-8 grid border-l border-t border-ink sm:grid-cols-2 lg:grid-cols-4">
             {TOOLS.map((t) => (
               <li key={t.id} className="border-b border-r border-ink">
-                <Link href={`/tools/#${t.id}`} className="group flex h-full flex-col p-6 transition-colors hover:bg-lime">
+                <Link href={`/tools/${t.id}/`} className="group flex h-full flex-col p-6 transition-colors hover:bg-lime">
                   <span className="flex h-11 w-11 items-center justify-center border border-ink bg-card font-mono text-lg font-semibold">₦</span>
                   <h3 className="mt-5 text-lg font-bold tracking-[-0.03em] sm:mt-6 sm:text-xl">{t.name}</h3>
                   <p className="mt-2 leading-relaxed text-ink-2 group-hover:text-ink">{t.body}</p>

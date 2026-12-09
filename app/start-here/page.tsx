@@ -29,7 +29,7 @@ const STEPS = [
     body: "Even ₦20,000–₦50,000 set aside changes your financial stress level significantly. It means a flat tyre, a medical expense, or a slow month does not immediately become a crisis. Start small. Build up over time.",
     links: [
       { label: "Emergency fund guide", href: "/emergency-fund-nigeria/" },
-      { label: "Emergency fund calculator", href: "/tools/#emergency-fund-calculator" },
+      { label: "Emergency fund calculator", href: "/tools/emergency-fund-calculator/" },
     ],
   },
   {
@@ -37,7 +37,7 @@ const STEPS = [
     body: "A budget is not about restriction. It is about deciding in advance how your money gets used, rather than finding out at the end of the month where it all went. It does not need to be perfect on day one.",
     links: [
       { label: "Monthly budget guide", href: "/how-to-create-a-monthly-budget-in-nigeria/" },
-      { label: "Budget calculator", href: "/tools/#budget-calculator" },
+      { label: "Budget calculator", href: "/tools/budget-calculator/" },
     ],
   },
   {

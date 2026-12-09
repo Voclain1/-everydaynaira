@@ -90,7 +90,7 @@ If your own bank says no record exists, request the precise transaction ID and s
 
 If the bank has not reversed a confirmed failed transaction within the applicable timeframe, follow up immediately with the original complaint number. If the dispute remains unresolved after the institution's complaints process, use [our CBN escalation guide](/how-to-report-a-bank-to-cbn-in-nigeria/) and the official [CBN complaints portal](https://complaintsportal.cbn.gov.ng/).
 
-The **technical reversal deadline** and the **general regulatory complaint-escalation timeline** are different things. Do not mistake a guideline requiring a fast reversal for an instruction to wait weeks before reporting the error to your bank.
+The **technical reversal deadline** and the **general regulatory complaint-escalation timeline** are different things. A failed transfer is handled under different timelines again — see [how long a bank transfer reversal actually takes](/how-long-does-a-bank-transfer-reversal-take-in-nigeria/). Do not mistake a guideline requiring a fast reversal for an instruction to wait weeks before reporting the error to your bank.
 
 ## FAQs
 

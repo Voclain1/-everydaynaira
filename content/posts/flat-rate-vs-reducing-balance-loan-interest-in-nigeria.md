@@ -134,7 +134,7 @@ Not automatically. A longer term can make monthly repayments smaller while incre
 
 ### Where can I compare repayments?
 
-Use the [EverydayNaira loan calculator](/tools/) to model scenarios, then compare its assumptions with the actual lender offer.
+Use the [EverydayNaira loan calculator](/tools/loan-calculator/) to model scenarios, then compare its assumptions with the actual lender offer.
 
 ## The bottom line
 

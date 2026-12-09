@@ -74,7 +74,7 @@ The rent allocation of ₦55,000 is equivalent to ₦660,000 over 12 full months
 
 The formula says 50% for needs, 30% for wants and 20% for savings or debt repayment. On ₦150,000, that is ₦75,000 needs, ₦45,000 wants and ₦30,000 savings. For someone spending ₦45,000 on food and ₦30,000 on commuting alone, the needs bucket is already empty—before power and housing.
 
-The rule is a **guideline, not a regulation**. Use it as a comparison, not a test of character. Our [50/30/20 guide for Nigerians](/5030-20-budget-rule-for-nigerians/) explains when to change the percentages.
+The rule is a **guideline, not a regulation**. Use it as a comparison, not a test of character. Our [50/30/20 guide for Nigerians](/5030-20-budget-rule-for-nigerians/) explains how to adapt the rule, and [why 50/30/20 doesn't work on a naira salary](/why-50-30-20-does-not-work-on-a-naira-salary/) shows the Nigeria-aware bands to use instead.
 
 A workable plan that saves ₦7,000 every month and keeps your electricity on is more useful than an idealised plan that collapses by the tenth day.
 

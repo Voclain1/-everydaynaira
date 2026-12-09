@@ -122,7 +122,7 @@ A more practical approach: start small, start now, and protect it from the begin
 
 Our broader guide on [how to save money in Nigeria](/how-to-save-money-in-nigeria-as-a-salary-earner-practical-guide/) has more practical strategies for building savings habits across different income levels.
 
-You can also use our [emergency fund calculator](/tools/#emergency-fund-calculator) to get a rough estimate of how much you personally may need based on your actual monthly expenses.
+You can also use our [emergency fund calculator](/tools/emergency-fund-calculator/) to get a rough estimate of how much you personally may need based on your actual monthly expenses.
 
 ## How to protect your emergency fund from everyday spending
 
@@ -180,7 +180,7 @@ You do not need to start with a large amount. You need to start with something â
 
 If you are living paycheck to paycheck right now, this habit will not solve everything overnight. But it will change what your options are the next time an unexpected cost lands. That is worth building toward.
 
-Use our [emergency fund calculator](/tools/#emergency-fund-calculator) to find out how much you personally need based on your actual monthly expenses. It takes less than two minutes.
+Use our [emergency fund calculator](/tools/emergency-fund-calculator/) to find out how much you personally need based on your actual monthly expenses. It takes less than two minutes.
 
 ## When your income has no reliable payday
 

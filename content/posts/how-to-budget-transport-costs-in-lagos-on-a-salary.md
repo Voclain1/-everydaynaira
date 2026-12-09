@@ -129,4 +129,4 @@ No. Consider ownership, insurance, fuel, maintenance, parking and financing. Com
 
 ## Extend the plan beyond commuting
 
-Once your work journey is budgeted, check it against [the full monthly budgeting method](/how-to-create-a-monthly-budget-in-nigeria/) and your [annual house rent savings target](/how-to-save-for-annual-house-rent-in-nigeria/) before accepting a higher fixed living cost.
+Once your work journey is budgeted, check it against [the full monthly budgeting method](/how-to-create-a-monthly-budget-in-nigeria/) and your [annual house rent savings target](/how-to-save-for-annual-house-rent-in-nigeria/) before accepting a higher fixed living cost. Drivers should also know about the cheaper pilot fuel now on sale at a few stations: [what E10 petrol is and whether your car can take it](/what-is-e10-petrol-in-nigeria/).

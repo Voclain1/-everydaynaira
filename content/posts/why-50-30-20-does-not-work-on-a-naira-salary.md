@@ -1,6 +1,7 @@
 ---
 slug: "why-50-30-20-does-not-work-on-a-naira-salary"
 title: "Why 50/30/20 Doesn't Work on a Naira Salary"
+seoTitle: "Why 50/30/20 Fails on a Naira Salary"
 description: "The 50/30/20 rule says 50% for needs, 30% for wants and 20% for savings. On a Nigerian salary, rent, food and transport often take that 50% before the month even starts. Here are Nigeria-aware bands that actually fit, worked out on ₦70,000, ₦150,000 and ₦250,000 take-home pay."
 tagline: "50/30/20 is a good rule — for a salary it was not built for. On a naira salary, start from what you actually take home, and give needs, savings and wants bands that fit real life."
 focusKeyword: "why 50/30/20 does not work in Nigeria"

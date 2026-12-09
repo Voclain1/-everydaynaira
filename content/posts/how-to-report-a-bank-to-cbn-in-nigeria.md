@@ -146,4 +146,4 @@ That clarity—not the length of your message—usually makes a financial compla
 
 ## A practical resource before escalating
 
-You can follow our free [bank dispute evidence checklist and complaint letter](/resources/bank-dispute-checklist/) to prepare the references, correspondence and chronology. If the problem is a machine that debited you without cash, consult the updated [March 2026 ATM reversal guidance](/atm-debited-but-no-cash-dispensed-in-nigeria/).
+You can follow our free [bank dispute evidence checklist and complaint letter](/resources/bank-dispute-checklist/) to prepare the references, correspondence and chronology. If the problem is a machine that debited you without cash, consult the updated [March 2026 ATM reversal guidance](/atm-debited-but-no-cash-dispensed-in-nigeria/). If your account itself is restricted and money will not move, first read [what a PND restriction means and how to get it lifted](/what-happens-when-a-bank-puts-a-pnd-restriction-on-your-account-in-nigeria/).

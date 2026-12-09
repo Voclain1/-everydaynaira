@@ -118,4 +118,4 @@ For situations involving a genuine error in the destination account, the process
 
 ## Related help if the payment still has no answer
 
-A bank may need your exact interbank reference: see [how to find a NIP session ID](/how-to-find-nip-session-id-for-bank-transfer-in-nigeria/). If this happened at a cash machine, use the [ATM non-dispense guide](/atm-debited-but-no-cash-dispensed-in-nigeria/) instead. Our free [bank-dispute evidence checklist](/resources/bank-dispute-checklist/) helps organise the complaint before sending it.
+A bank may need your exact interbank reference: see [how to find a NIP session ID](/how-to-find-nip-session-id-for-bank-transfer-in-nigeria/). If this happened at a cash machine, use the [ATM non-dispense guide](/atm-debited-but-no-cash-dispensed-in-nigeria/) instead. Our free [bank-dispute evidence checklist](/resources/bank-dispute-checklist/) helps organise the complaint before sending it. If you are mainly asking how long the refund itself should take, read [how long a bank transfer reversal actually takes in Nigeria](/how-long-does-a-bank-transfer-reversal-take-in-nigeria/).

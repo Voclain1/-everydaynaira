@@ -140,7 +140,7 @@ If your monthly income is limited, you may not be able to fund every sinking fun
 
 Start with the one or two most urgent upcoming expenses. Focus your available saving capacity there first. As other expenses come closer in time, you can start those funds or reallocate once earlier targets are met.
 
-For irregular income earners, the approach is slightly different. Rather than committing to a fixed monthly amount, contribute a percentage of whatever comes in. When a higher-income month arrives, make larger contributions. When a quieter month comes, contribute what you can and make up the difference when income recovers. Our guide on [managing irregular income in Nigeria](/how-to-manage-irregular-income-in-nigeria/) goes deeper on this approach.
+For irregular income earners, the approach is slightly different. Rather than committing to a fixed monthly amount, contribute a percentage of whatever comes in. When a higher-income month arrives, make larger contributions. When a quieter month comes, contribute what you can and make up the difference when income recovers. Our guide on [managing irregular income in Nigeria](/how-to-manage-irregular-income-in-nigeria/) goes deeper on this approach, and [how to save for rent on irregular income](/how-to-save-for-rent-on-irregular-income-in-nigeria/) applies it to the biggest yearly bill most people face.
 
 The key principle remains the same: direct money toward a specific named goal before it disappears into general spending.
 

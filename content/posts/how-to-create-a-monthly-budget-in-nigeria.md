@@ -170,7 +170,7 @@ When a higher-income month comes in, you can decide intentionally how to direct 
 
 The goal for irregular income earners is not to budget what you hope to earn. It is to budget what you can reasonably count on, and then handle the rest with intention when it arrives.
 
-For a more detailed look at this approach, see our guide on [how to manage irregular income in Nigeria](/how-to-manage-irregular-income-in-nigeria/).
+For a more detailed look at this approach, see our guide on [how to manage irregular income in Nigeria](/how-to-manage-irregular-income-in-nigeria/). The same slow-month baseline works for a yearly bill: see [how to save for rent on irregular income](/how-to-save-for-rent-on-irregular-income-in-nigeria/).
 
 ## Frequently Asked Questions
 
@@ -186,4 +186,4 @@ For a more detailed look at this approach, see our guide on [how to manage irreg
 
 ## Put the method to work in specific months
 
-If commuting is one of your biggest expenses, use [our Lagos transport budget calculation](/how-to-budget-transport-costs-in-lagos-on-a-salary/). For seasonal costs, build a separate [December spending envelope](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) rather than pulling money from rent or January essentials.
+If commuting is one of your biggest expenses, use [our Lagos transport budget calculation](/how-to-budget-transport-costs-in-lagos-on-a-salary/) — and if you drive, check the cheaper [E10 petrol pilot](/what-is-e10-petrol-in-nigeria/) before assuming fuel must cost more. For seasonal costs, build a separate [December spending envelope](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) rather than pulling money from rent or January essentials. If a percentage rule is your starting point, read [why 50/30/20 doesn't work on a naira salary](/why-50-30-20-does-not-work-on-a-naira-salary/) before forcing your costs into it, then run your own numbers in our [budget calculator](/tools/budget-calculator/).

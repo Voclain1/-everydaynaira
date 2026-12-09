@@ -179,7 +179,7 @@ CBN guidance says your bank should acknowledge your complaint and give you a tra
 
 **Follow up with the bank in writing.** Send an email referencing your original complaint number and asking for a status update. A written trail is useful if you later need to escalate externally.
 
-**Ask for a written explanation.** If the bank says they have investigated and found the debit was valid, ask them to explain in writing exactly why they reached that conclusion. You have a right to understand the basis of their decision.
+**Ask for a written explanation.** If the bank says they have investigated and found the debit was valid, ask them to explain in writing exactly why they reached that conclusion. You have a right to understand the basis of their decision. One outcome to check for: the bank may have restricted the account while investigating. If your money will not move, see [what happens when a bank puts a PND restriction on your account](/what-happens-when-a-bank-puts-a-pnd-restriction-on-your-account-in-nigeria/).
 
 **Escalate within the bank.** Ask to speak with or write to the complaints or escalations team, not just general customer service. Some banks have a dedicated complaints officer or consumer protection desk.
 

@@ -1,6 +1,7 @@
 ---
 slug: "where-to-keep-short-term-savings-in-nigeria"
 title: "Where to Keep Short-Term Savings in Nigeria, Updated for the CBN Hold"
+seoTitle: "Where to Keep Short-Term Savings in Nigeria"
 description: "You have money you will need in a few weeks or months — rent, school fees, a shop restock. Here is where to keep it in Nigeria now that the CBN has held rates at 23%: savings accounts, money-market funds and Treasury bills, explained in plain words."
 tagline: "Short-term money needs a safe home, not a gamble. Here is how the three main options work, who each one fits, and how fast you can get your money back."
 focusKeyword: "where to keep short-term savings in Nigeria"
@@ -124,7 +125,7 @@ No. Keep the money you may need at short notice in the bank. Move only the part 
 
 Short-term money has one job: be there when you need it. A savings account does that best, and it pays at least 6.9% a year while the CBN holds the rate at 23%. A money-market fund pays more — around 16.5% to 17.1% in the week we checked — but you wait one to three working days for your money. A Treasury bill pays around 15.4% to 15.9% at the November auction, but your money is locked until it matures.
 
-None of them beats inflation by a wide margin. So do not chase the highest number. Ask one question instead: when do I need this money? If the answer is this week, keep it in the bank. If the answer is in three months, a fund or a bill can earn you more. Split the money by the date, not by the rate.
+None of them beats inflation by a wide margin. So do not chase the highest number. Ask one question instead: when do I need this money? If the answer is this week, keep it in the bank. If the answer is in three months, a fund or a bill can earn you more. Split the money by the date, not by the rate. For savings with no near deadline — emergency money and longer goals — start with the general guide on [where to keep your savings in Nigeria](/where-to-keep-your-savings-in-nigeria/).
 
 ---
 

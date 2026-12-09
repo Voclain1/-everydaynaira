@@ -80,6 +80,7 @@ Family support, school fees, health bills, church or social obligations, and eme
 This is why many people try 50/30/20 once, fail by the second month, and conclude that they are “bad at budgeting.”
 Often, the problem is not discipline.
 The problem is that the original split was not built around their actual cost structure.
+This guide explains how to adapt the rule. For the worked naira bands that replace it when needs alone take most of the salary, read [why 50/30/20 doesn't work on a naira salary](/why-50-30-20-does-not-work-on-a-naira-salary/).
 *Also read [**How to Save Money on a Low Income in Nigeria**](/how-to-save-money-in-nigeria-as-a-salary-earner-practical-guide/)*
 
 ## A more realistic way to adapt the 50/30/20 rule in Nigeria

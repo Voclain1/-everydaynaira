@@ -8,9 +8,9 @@ keyTakeaways: ["A failed ATM withdrawal at your own bank's machine should revers
 sources: ["cbn-complaints-page", {publisher: "Central Bank of Nigeria", title: "Guidelines on the Operations of Automated Teller Machines (ATMs) in Nigeria", url: "https://cbnwincenbankwebprod-dnfwb6hwduemgbf7.westeurope-01.azurewebsites.net/Out/2026/CCD/ATM Guidelines.pdf"}, {publisher: "TheCable", title: "CBN asks banks to expand ATMs deployment, resolve failed transactions instantly", url: "https://www.thecable.ng/cbn-asks-banks-to-expand-atms-deployment-resolve-failed-transactions-instantly/"}]
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-11-24T12:00:00+01:00"
-category: "debt"
+category: "banking"
 author: "benedict"
-tags: ["Debt", "Explainer"]
+tags: ["Banking", "Explainer"]
 image: "/images/posts/how-long-does-a-bank-transfer-reversal-take-in-nigeria.webp"
 imageAlt: "A Nigerian woman checking her bank balance on her phone after a failed transfer"
 ---
