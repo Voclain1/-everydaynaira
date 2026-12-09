@@ -446,18 +446,18 @@ over-the-shoulder view of a Nigerian beginner at a home desk looking at a laptop
 
 ## Mutual Funds in Nigeria Explained: Types, Costs and Risks
 
-Save as `image-inbox/mutual-funds-in-nigeria-explained.png` · alt text: "A Nigerian woman at a kitchen table reviewing a plain fund folder beside a phone and calculator"
+Save as `image-inbox/mutual-funds-in-nigeria-explained.png` · alt text: "A Nigerian woman in a bright Lagos living room adding naira notes to a glass savings jar beside her phone"
 
 ```
-a Nigerian woman at a kitchen table reviewing a plain unlabelled folder beside a smartphone with blurred screen and a calculator, side-on in natural window light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+a Nigerian woman in a bright, tidy modern Lagos apartment living room placing folded naira notes into a clear glass savings jar on a coffee table, smartphone with blurred screen beside the jar, colourful ankara cushions and a green houseplant behind her, soft morning window light, seen side-on. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
 
 ## FGN Savings Bond Explained: Minimum, Interest and How to Buy
 
-Save as `image-inbox/fgn-savings-bond-in-nigeria-explained.png` · alt text: "A Nigerian man at a plain office desk reviewing a bond folder beside a phone"
+Save as `image-inbox/fgn-savings-bond-in-nigeria-explained.png` · alt text: "A Nigerian man at a bright office desk checking his laptop beside a small Nigerian flag and naira notes"
 
 ```
-side-on view of a Nigerian man at a plain office desk reviewing an unlabelled folder, smartphone face-down beside it, bright daylight, no logos anywhere. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+a Nigerian man in smart traditional wear at a bright, tidy modern office desk in Abuja checking a laptop with a blurred screen, a small plain green-and-white Nigerian desk flag and a neat stack of naira notes beside the laptop, large window with soft daylight and blurred city buildings behind him, seen side-on. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
 
 ## Eurobond and Dollar Mutual Funds in Nigeria Explained
@@ -478,10 +478,10 @@ a young Nigerian woman at home on a sofa checking a smartphone with a blurred sc
 
 ## Shares vs Mutual Funds in Nigeria: Which Fits You?
 
-Save as `image-inbox/shares-vs-mutual-funds-in-nigeria.png` · alt text: "A Nigerian saver at a home table comparing two plain folders beside a calculator and phone"
+Save as `image-inbox/shares-vs-mutual-funds-in-nigeria.png` · alt text: "A Nigerian saver's hands choosing between a phone and calculator on one side and a glass jar of naira notes on the other"
 
 ```
-overhead view of a Nigerian saver's hands comparing two plain unlabelled folders on a home table beside a calculator and smartphone with blurred screen, natural daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+overhead view of a Nigerian saver's hands hovering between two choices on a bright tidy table with a colourful ankara cloth runner: on the left a smartphone with blurred screen beside a calculator, on the right a clear glass jar holding folded naira notes, soft daylight from a window. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
 
 ## Dividends in Nigeria: How Shareholders Get Paid

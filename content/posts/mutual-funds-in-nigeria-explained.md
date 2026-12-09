@@ -12,7 +12,7 @@ category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/mutual-funds-in-nigeria-explained.webp"
-imageAlt: "A Nigerian woman at a kitchen table reviewing a plain fund folder beside a phone and calculator"
+imageAlt: "A Nigerian woman in a bright Lagos living room adding naira notes to a glass savings jar beside her phone"
 ---
 
 A mutual fund is not one product. It is a way of pooling money, and what the pool buys can be calm or very risky. This guide explains the types, costs and risks in simple words. If you are starting from zero, read [how to start investing in Nigeria with small money](/how-to-start-investing-in-nigeria-with-small-money/) first.

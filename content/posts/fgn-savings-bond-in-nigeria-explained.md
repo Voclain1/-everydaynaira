@@ -12,7 +12,7 @@ category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/fgn-savings-bond-in-nigeria-explained.webp"
-imageAlt: "A Nigerian man at a plain office desk reviewing a bond folder beside a phone"
+imageAlt: "A Nigerian man at a bright office desk checking his laptop beside a small Nigerian flag and naira notes"
 ---
 
 The FGN Savings Bond lets you lend to the Federal Government from ₦5,000. This guide explains the minimum, interest, tax and how to buy, using the Debt Management Office (DMO) December 2026 offer as a dated example. For the shorter option, read [treasury bills in Nigeria explained](/treasury-bills-in-nigeria-explained/).
