@@ -12,7 +12,7 @@ category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/shares-vs-mutual-funds-in-nigeria.webp"
-imageAlt: "A Nigerian saver's hands choosing between a phone and calculator on one side and a glass jar of naira notes on the other"
+imageAlt: "A Nigerian woman on a Lagos balcony weighing a single seedling against a basket of several small plants"
 ---
 
 A trader in Onitsha and a nurse in Ibadan may both have ₦100,000 to invest, yet the right route may differ. This guide compares shares and mutual funds in simple words, without telling you which to buy. If you are new, start with [how to start investing in Nigeria with small money](/how-to-start-investing-in-nigeria-with-small-money/).

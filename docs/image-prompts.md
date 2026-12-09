@@ -478,10 +478,10 @@ a young Nigerian woman at home on a sofa checking a smartphone with a blurred sc
 
 ## Shares vs Mutual Funds in Nigeria: Which Fits You?
 
-Save as `image-inbox/shares-vs-mutual-funds-in-nigeria.png` · alt text: "A Nigerian saver's hands choosing between a phone and calculator on one side and a glass jar of naira notes on the other"
+Save as `image-inbox/shares-vs-mutual-funds-in-nigeria.png` · alt text: "A Nigerian woman on a Lagos balcony weighing a single seedling against a basket of several small plants"
 
 ```
-overhead view of a Nigerian saver's hands hovering between two choices on a bright tidy table with a colourful ankara cloth runner: on the left a smartphone with blurred screen beside a calculator, on the right a clear glass jar holding folded naira notes, soft daylight from a window. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+side-on view of a Nigerian woman in a patterned headwrap seated at a small table on a bright Lagos apartment balcony, thoughtfully weighing two choices: one hand beside a single small green seedling in a plain terracotta pot, the other hand beside a woven basket holding several different small green plants, corrugated rooftops, palm trees and laundry softly blurred behind her, soft daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
 
 ## Dividends in Nigeria: How Shareholders Get Paid
