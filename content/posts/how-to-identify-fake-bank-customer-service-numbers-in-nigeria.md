@@ -102,3 +102,7 @@ An account number alone is different from giving a password or OTP. Still review
 ## Further protection
 
 For a broader set of fraud warning signs, see [our guide to common online scams in Nigeria](/online-scams-in-nigeria/). If an institution fails to investigate an account-security complaint, [the CBN complaint process](/how-to-report-a-bank-to-cbn-in-nigeria/) explains how to preserve a formal case record.
+
+Related guide: [how virtual dollar cards work and what they cost](/virtual-dollar-card-in-nigeria/).
+
+Related guide: [what to do in the first hour if your phone is stolen](/phone-stolen-in-nigeria-first-hour-money-checklist/).

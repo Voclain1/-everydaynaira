@@ -126,3 +126,5 @@ Start today, even if the first step is small. List the loans. Call the most urge
 ---
 
 *This guide is general information, not legal or financial advice. Loan terms, fees and regulations change. Check your own loan agreement and the lender's official channels, and consider speaking to a qualified professional if you need advice about your specific situation.*
+
+Related guide: [how to pay off multiple loan apps without borrowing again](/how-to-pay-off-multiple-loan-apps-in-nigeria/).

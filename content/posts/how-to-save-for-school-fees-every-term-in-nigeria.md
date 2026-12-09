@@ -118,3 +118,5 @@ No. They are known future expenses. Treat them as a sinking-fund target.
 ## The bottom line
 
 **Find the complete term cost, count real paydays and fund the shortfall deliberately.** A school-fee plan is more effective when it begins immediately after the previous term rather than when a reminder arrives.
+
+Related guide: [recovering your money in January after December](/january-money-recovery-plan-nigeria/).

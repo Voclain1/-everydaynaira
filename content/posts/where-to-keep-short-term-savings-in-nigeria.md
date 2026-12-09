@@ -130,3 +130,5 @@ None of them beats inflation by a wide margin. So do not chase the highest numbe
 ---
 
 *This guide is general information, not personalised financial advice. Rates change often — the figures here are from November 2026 and will move. Check the current rate with your bank or fund manager before you decide, and consider speaking to a qualified professional if you need advice about your specific situation.*
+
+Related guide: [Treasury bills in Nigeria, explained simply](/treasury-bills-in-nigeria-explained/).

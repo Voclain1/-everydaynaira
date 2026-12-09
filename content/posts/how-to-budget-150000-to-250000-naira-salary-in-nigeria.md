@@ -147,3 +147,5 @@ If your income arrives unpredictably rather than monthly, our [daily and weekly 
 ## Test the largest variable costs
 
 If your daily commute is taking a large share of salary, use [the Lagos work-transport calculation](/how-to-budget-transport-costs-in-lagos-on-a-salary/) to quantify the true monthly expense. The [December budget guide](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) can help prevent seasonal spending from undermining rent and school-fee reserves.
+
+Related guide: [PAYE in Nigeria: how much tax comes out of your salary](/paye-in-nigeria-2027-how-much-tax-from-your-salary/).

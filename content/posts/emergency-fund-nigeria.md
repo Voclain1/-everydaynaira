@@ -185,3 +185,5 @@ Use our [emergency fund calculator](/tools/emergency-fund-calculator/) to find o
 ## When your income has no reliable payday
 
 The general reserve principles still apply, but the contribution method should change. See [how irregular earners can build an emergency fund](/how-to-build-an-emergency-fund-with-irregular-income-in-nigeria/) using smaller slow-week deposits and larger top-ups in better weeks.
+
+Related guide: [money market funds vs a savings account](/money-market-funds-vs-savings-account-in-nigeria/).

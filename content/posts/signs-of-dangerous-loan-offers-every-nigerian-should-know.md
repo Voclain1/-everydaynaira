@@ -266,3 +266,5 @@ Check the cost in full. Verify who you are borrowing from. Read what happens if 
 ## Verify the actual lender
 
 Before installing a lending app, use our [FCCPC lender approval verification checklist](/how-to-check-if-a-loan-app-is-approved-in-nigeria/). If a collector threatens to contact your family or misuse your phone contacts, follow [the loan-app harassment complaint guide](/how-to-report-loan-app-harassment-in-nigeria/).
+
+Related guide: [checking the FCCPC-approved loan app register](/fccpc-approved-loan-apps-how-to-check-the-register/).

@@ -120,3 +120,7 @@ If your BVN or NIN has been compromised, do four things, in this order. Tell you
 Do not share your OTP, PIN or password with anyone who calls you. Do not pay anyone who promises to fix it for a fee.
 
 Act fast, act in order, and keep every paper. That is how you take your identity back.
+
+Related guide: [how to open a dollar account in Nigeria](/how-to-open-a-dollar-account-in-nigeria/).
+
+Related guide: [the first-hour money checklist if your phone is stolen](/phone-stolen-in-nigeria-first-hour-money-checklist/).

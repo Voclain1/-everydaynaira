@@ -115,3 +115,5 @@ Because the two rates are set differently. Your savings floor is 30% of the MPR 
 The Central Bank held its rate at 23%, unanimously, at its last scheduled meeting of 2026. For your savings, the floor stays at 6.9% a year — ₦34,500 on ₦500,000 left untouched for a year, before deductions, and still behind inflation. For your loan, nothing changes, and even a future cut would take time to reach your repayments.
 
 The headline is not the decision that matters most. The numbers that matter are on your own statement: the rate your bank actually pays you, the charges it actually takes, and the total you would actually repay on any loan. Check those, and the CBN's next decision will be something you can respond to, rather than something you have to guess about.
+
+Related guide: [how Treasury bills work and what they earn](/treasury-bills-in-nigeria-explained/).

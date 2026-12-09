@@ -254,3 +254,5 @@ If your bank resolves it, great. If they do not, escalate to the CBN. The proces
 And once this is behind you, use it as a reason to tighten a few habits — transaction alerts, daily limits, keeping your OTP private — so you are better protected going forward.
 
 [*Read more on how to protect yourself from falling to scams online*](/money-safety/)
+
+Related guide: [how to confirm a credit alert is real](/fake-credit-alert-in-nigeria/).

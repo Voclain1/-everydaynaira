@@ -187,3 +187,7 @@ For a more detailed look at this approach, see our guide on [how to manage irreg
 ## Put the method to work in specific months
 
 If commuting is one of your biggest expenses, use [our Lagos transport budget calculation](/how-to-budget-transport-costs-in-lagos-on-a-salary/) — and if you drive, check the cheaper [E10 petrol pilot](/what-is-e10-petrol-in-nigeria/) before assuming fuel must cost more. For seasonal costs, build a separate [December spending envelope](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) rather than pulling money from rent or January essentials. If a percentage rule is your starting point, read [why 50/30/20 doesn't work on a naira salary](/why-50-30-20-does-not-work-on-a-naira-salary/) before forcing your costs into it, then run your own numbers in our [budget calculator](/tools/budget-calculator/).
+
+Related guide: [how to budget on a ₦70,000–₦100,000 salary](/how-to-budget-on-70000-to-100000-naira-salary-in-nigeria/).
+
+Related guide: [how to claim rent relief through your HR](/rent-relief-new-tax-law-how-to-claim/).
