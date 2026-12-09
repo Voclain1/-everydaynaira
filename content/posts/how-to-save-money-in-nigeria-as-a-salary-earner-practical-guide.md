@@ -183,6 +183,9 @@ Third, save whatever you can, no matter how small. ₦2,000 a month is not life-
 
 Progress from a constrained position is still progress.
 
+
+Once saving is steady, [how to start investing in Nigeria with small money](/how-to-start-investing-in-nigeria-with-small-money/) shows the next step, and [compound interest explained](/compound-interest-explained-nigeria/) shows why starting early matters.
+
 ## Frequently Asked Questions
 
 **How much of my salary should I save each month?** There is no single rule that works for everyone. A commonly referenced guideline is saving at least 10 to 20 percent of your income, but what matters more is saving something consistently. If 5 percent is all you can manage right now, start there and increase as your situation allows.

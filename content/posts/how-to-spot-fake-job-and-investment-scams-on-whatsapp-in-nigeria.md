@@ -115,6 +115,9 @@ Before you pay anything, run these five checks — a real offer passes them; a s
 
 Our [online scams guide](/online-scams-in-nigeria/) covers the other common formats — the names change, the structure rarely does.
 
+
+For the full checklist, read [investment scams in Nigeria: red flags and the SEC check](/investment-scams-in-nigeria-red-flags/).
+
 ## Frequently asked questions
 
 ### Is every job advertised on WhatsApp a scam?

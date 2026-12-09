@@ -97,6 +97,9 @@ Treasury bills are low risk, but low risk is not no risk:
 
 Match the tenor to your goal: money for rent due in four months does not belong in a 364-day bill.
 
+
+If you prefer a bond you hold for longer, see the [FGN Savings Bond explained](/fgn-savings-bond-in-nigeria-explained/). Some savers also ask about [ETFs in Nigeria](/etfs-in-nigeria-explained/), which work very differently from treasury bills.
+
 ## FAQs
 
 ### How much do I need to start buying treasury bills in Nigeria?

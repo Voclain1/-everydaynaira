@@ -162,6 +162,9 @@ Do not immediately conclude that every month will be like this one. Rebuild rese
 
 Good months are how you survive bad months. They are also how you grow. But only if the money is used with intention rather than relief.
 
+
+Some people also earn investment income, such as dividends. [Dividends in Nigeria: how shareholders get paid](/dividends-in-nigeria-how-shareholders-get-paid/) explains when that money arrives and why it is not guaranteed.
+
 ## A Simple Example Budget
 
 Consider someone whose income ranges between ₦100,000 and ₦300,000 monthly, with a realistic low of around ₦120,000.

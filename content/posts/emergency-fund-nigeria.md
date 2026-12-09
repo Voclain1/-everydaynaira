@@ -172,6 +172,9 @@ If you start building general savings alongside your emergency fund, keep them i
 
 **What should I do after I use my emergency fund?** Once you have used part or all of your emergency fund to cover a real emergency, prioritise rebuilding it as soon as your finances stabilise. Treat it the same way you treated building it the first time — with a fixed monthly contribution — until the fund is back to your target level.
 
+
+Keep emergency money separate from investing. For long-term goals, [compound interest explained](/compound-interest-explained-nigeria/) shows how small regular amounts can grow over time.
+
 ## Final takeaway
 
 An emergency fund is not a luxury for people who are already comfortable. It is a basic financial buffer that makes a real difference when things go wrong.

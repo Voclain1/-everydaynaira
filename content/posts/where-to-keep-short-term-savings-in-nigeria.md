@@ -95,6 +95,9 @@ If you are still building the saving habit, our guide to [how to save money as a
 
 
 
+
+For longer goals, compare [mutual funds in Nigeria](/mutual-funds-in-nigeria-explained/) and the [FGN Savings Bond](/fgn-savings-bond-in-nigeria-explained/) before you decide where the money should sit.
+
 ## Frequently asked questions
 
 ### Where is the safest place to keep money I need next month?
