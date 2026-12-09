@@ -31,6 +31,8 @@ export const metadata: Metadata = {
   title: { default: `${SITE.name} - ${SITE.tagline}`, template: `%s - ${SITE.name}` },
   description: SITE.description,
   applicationName: SITE.name,
+  icons: { apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }] },
+  appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "default" },
   alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: SITE.name }] } },
   openGraph: { type: "website", siteName: SITE.name, locale: SITE.locale, images: [{ url: "/og/home/", width: 1200, height: 630, alt: SITE.tagline }] },
   twitter: { card: "summary_large_image", images: ["/og/home/"] },
