@@ -310,3 +310,7 @@ Share this article with someone who might need it. Scam awareness spreads faster
 ## When fraud has already happened
 
 For urgent next steps after paying a fraudulent seller, use [the scam-transfer action plan](/what-to-do-after-sending-money-to-an-online-scammer-in-nigeria/). To protect yourself from fake support teams that promise reversals, read [how to spot impersonated bank customer service](/how-to-identify-fake-bank-customer-service-numbers-in-nigeria/).
+
+Related guide: [virtual dollar cards in Nigeria, explained](/virtual-dollar-card-in-nigeria/).
+
+Related guide: [how to spot a fake credit alert](/fake-credit-alert-in-nigeria/).

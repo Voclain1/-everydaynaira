@@ -136,3 +136,5 @@ You can still plan lower-cost visits or celebrations and begin a named holiday s
 ## The bottom line
 
 **December spending should be a deliberate envelope, not everything left in the bank account.** Protect January's essentials first, then celebrate within the money truly available. Travelling by road this season? Check whether the cheaper [E10 petrol now on pilot sale](/what-is-e10-petrol-in-nigeria/) is available on your route — and whether your car should use it.
+
+Related guide: [the January money recovery plan](/january-money-recovery-plan-nigeria/).

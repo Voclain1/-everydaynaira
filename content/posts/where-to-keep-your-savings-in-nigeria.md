@@ -140,3 +140,5 @@ The place you choose shapes whether your savings survive. A separate bank accoun
 The simplest starting point for most people: open a dedicated savings account that is completely separate from your spending account. Move savings there as soon as income arrives. Avoid keeping a debit card linked to it if you can.
 From there, match the tool to the purpose. Emergency money should stay accessible. Goal money can afford to be locked. Money you tend to spend should be placed somewhere with real friction.
 The goal is to make saving easier to stick to — not through willpower alone, but through a setup that works with your real habits.
+
+Related guide: [where your money should sit: money market fund or savings account](/money-market-funds-vs-savings-account-in-nigeria/).

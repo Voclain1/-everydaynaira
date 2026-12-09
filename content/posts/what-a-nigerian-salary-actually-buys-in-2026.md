@@ -137,3 +137,7 @@ Only as a starting point, and only if your essentials fit inside 50%. For most m
 A salary is not a number. It is a set of choices, made in a particular city, for a particular household, at particular prices. ₦70,000 demands survival discipline. ₦100,000 buys a buffer. ₦200,000 buys a rent reserve. ₦300,000 buys the chance to save seriously — if you protect the savings line first.
 
 Start where you are: write down your real take-home pay, build your own version of the table, and check it weekly.
+
+Related guide: [budgeting on ₦70,000–₦100,000 a month](/how-to-budget-on-70000-to-100000-naira-salary-in-nigeria/).
+
+Related guide: [how much PAYE tax comes out of your salary](/paye-in-nigeria-2027-how-much-tax-from-your-salary/).

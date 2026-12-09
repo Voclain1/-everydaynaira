@@ -162,3 +162,5 @@ Start now, keep the reserve visible and review it before the next renewal sneaks
 ## Other deadlines that deserve separate money
 
 If you are also paying school fees, calculate a distinct [termly school-fee reserve](/how-to-save-for-school-fees-every-term-in-nigeria/). Keeping them separately labelled avoids spending next term's fees to complete this month's rent savings. And if your income does not arrive as a fixed salary, use the slow-month method in [how to save for rent on irregular income](/how-to-save-for-rent-on-irregular-income-in-nigeria/).
+
+Related guide: [rent relief under the new tax law](/rent-relief-new-tax-law-how-to-claim/).

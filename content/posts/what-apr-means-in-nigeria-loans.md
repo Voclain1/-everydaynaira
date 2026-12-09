@@ -166,3 +166,5 @@ APR is one of those finance terms that looks complicated but actually has a stra
 But do not let APR carry all the weight. The most important question to ask any lender is not just "what is your APR?" It is: "if I borrow this amount and repay as scheduled, exactly how much will I pay back in total?"
 
 That question, combined with a clear understanding of the fee structure and the penalty terms, puts you in a much stronger position than most borrowers. And that is what comparing loans wisely actually looks like. If you are weighing up whether to borrow at all, our guide on [salary advance vs personal loan](/salary-advance-vs-personal-loan-which-one-should-you-take/) may also help you decide.
+
+Related guide: [paying off multiple loan apps in the right order](/how-to-pay-off-multiple-loan-apps-in-nigeria/).

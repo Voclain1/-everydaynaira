@@ -233,3 +233,5 @@ Your own bank's ATM is free. A different bank's ATM charges ₦100 per ₦20,000
 
 **What should I do if I keep getting debits I cannot identify?**
 Check your transaction history for the source description. If you still cannot identify it, contact your bank immediately. Unrecognized recurring debits may indicate an unauthorized subscription or, in more serious cases, fraud. Act quickly — disputes are easier to resolve when they are raised promptly
+
+Related guide: [how to open a dollar account in Nigeria](/how-to-open-a-dollar-account-in-nigeria/).

@@ -112,3 +112,5 @@ Preserve messages and the contract, make a complaint through verified channels a
 ## The bottom line
 
 The right test is **identity → register → full loan cost → data privacy → complaint route**. A legitimate-looking interface is not evidence; the regulator's current records and the actual contract are the starting point.
+
+Related guide: [how to check the FCCPC register before you borrow](/fccpc-approved-loan-apps-how-to-check-the-register/).

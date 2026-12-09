@@ -324,3 +324,106 @@ Save as `image-inbox/how-to-plan-december-holiday-spending-on-a-nigerian-salary.
 candid editorial photograph in an everyday Nigerian household dining room, two adult family members planning year-end spending using plain notebook and unbranded grocery shopping bags, subtle simple seasonal home decoration in background, muted natural window light, realistic unposed expressions, no readable text. Documentary editorial photograph of everyday Nigerian life. Natural soft directional daylight, full-frame 35mm lens, f/2.0 realistic depth of field, natural skin texture, five realistic fingers per hand, restrained true-to-life colour and fine grain. Subject centred with quiet visual space. No readable text, logos, invented currency, watermarks or theatrical HDR lighting. 16:10 landscape.
 ```
 
+## PAYE in Nigeria 2027: How Much Tax Comes Out of Your Salary?
+
+Save as `image-inbox/paye-in-nigeria-2027-how-much-tax-from-your-salary.png` · alt text: "A Nigerian office worker in Lagos checking a salary payslip beside a calculator and notebook"
+
+```
+over-the-shoulder view of a Nigerian office worker at a desk in a modest Lagos office checking a printed salary payslip with all text blurred, a calculator and ruled notebook beside it, soft window daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Rent Relief Under the New Tax Law: How to Claim It Through Your HR
+
+Save as `image-inbox/rent-relief-new-tax-law-how-to-claim.png` · alt text: "A Nigerian tenant handing rent documents to an HR officer at a bright office desk"
+
+```
+side-on view of a Nigerian tenant handing a plain folder of rent documents to an HR officer across a desk in a bright office, paperwork blurred and unreadable, natural window light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## How to Open a Dollar Account in Nigeria (Domiciliary vs Virtual)
+
+Save as `image-inbox/how-to-open-a-dollar-account-in-nigeria.png` · alt text: "Nigerian customer speaking with a bank officer at a desk in a bright branch, documents on the table"
+
+```
+a Nigerian customer seated across from a bank officer at a plain desk in a bright bank branch, identity documents and a form with blurred text on the desk between them, no logos anywhere, seen from the side. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Virtual Dollar Card in Nigeria: How to Get One and What It Really Costs
+
+Save as `image-inbox/virtual-dollar-card-in-nigeria.png` · alt text: "Young Nigerian freelancer paying online on a laptop at home, phone beside the keyboard"
+
+```
+a young Nigerian freelancer at a small desk at home paying online on a laptop with a blurred screen, smartphone face-up beside the keyboard showing nothing readable, warm evening window light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## How to Budget on a ₦70,000–₦100,000 Salary in Nigeria
+
+Save as `image-inbox/how-to-budget-on-70000-to-100000-naira-salary-in-nigeria.png` · alt text: "Nigerian worker at a small table at home writing a monthly budget in a notebook beside a phone"
+
+```
+a Nigerian worker at a small table in a modest one-room apartment writing a monthly budget in a ruled notebook, smartphone and a few naira notes beside the notebook, seen over the shoulder in soft daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## January Money Recovery Plan: School Fees, Rent and Transport After December
+
+Save as `image-inbox/january-money-recovery-plan-nigeria.png` · alt text: "A Nigerian parent at a kitchen table in January sorting school bills, rent notes and transport money"
+
+```
+a Nigerian parent at a kitchen table sorting plain envelopes and school bills with blurred text, a child's school bag on a chair nearby and a small pile of transport money, calm morning light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Treasury Bills in Nigeria Explained Simply: How to Buy and What You Earn
+
+Save as `image-inbox/treasury-bills-in-nigeria-explained.png` · alt text: "A Nigerian saver reviewing a treasury bill statement on a phone beside a calendar and notebook"
+
+```
+a Nigerian saver at a home desk reviewing a blurred statement on a smartphone beside a plain wall calendar with unreadable pages and an open notebook, soft daylight from a window. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Money Market Funds vs Savings Account in Nigeria: Where Should Your Money Sit?
+
+Save as `image-inbox/money-market-funds-vs-savings-account-in-nigeria.png` · alt text: "Two glass jars with different coloured lids on a Nigerian kitchen table beside a phone"
+
+```
+two plain glass jars with different coloured lids on a Nigerian kitchen table, one holding folded naira notes and the other coins, a smartphone with a blurred screen beside them, natural window light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## FCCPC-Approved Loan Apps: How to Check the Register Before You Borrow
+
+Save as `image-inbox/fccpc-approved-loan-apps-how-to-check-the-register.png` · alt text: "A Nigerian borrower checking a loan app name against the FCCPC register on a phone before tapping borrow"
+
+```
+close view of a Nigerian borrower's hands holding a smartphone showing a blurred unreadable list, a notebook and pen on the table beside it, at home in soft daylight, thumb paused before tapping. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## How to Pay Off Multiple Loan Apps Without Borrowing Again
+
+Save as `image-inbox/how-to-pay-off-multiple-loan-apps-in-nigeria.png` · alt text: "A Nigerian borrower crossing paid loan apps off a notebook list beside a phone and calculator"
+
+```
+over-the-shoulder view of a Nigerian borrower crossing lines off a handwritten list in a notebook with all writing blurred, smartphone and calculator beside the notebook on a home table. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Fake Credit Alert in Nigeria: How to Confirm Money Truly Entered
+
+Save as `image-inbox/fake-credit-alert-in-nigeria.png` · alt text: "A Nigerian shop seller checking her banking app balance before handing goods to a customer"
+
+```
+a Nigerian market shop seller behind her stall counter checking her smartphone with a blurred screen before handing over a bag of goods, colourful fabric and provisions around her, bright daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Phone Stolen in Nigeria? The First-Hour Money Checklist
+
+Save as `image-inbox/phone-stolen-in-nigeria-first-hour-money-checklist.png` · alt text: "A Nigerian woman using a borrowed phone to block her SIM and bank account after her phone was stolen"
+
+```
+side-on view of a worried Nigerian woman speaking on a borrowed phone at a small neighbourhood shop counter, her handbag clutched under one arm, late afternoon street light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## What Is E10 Petrol in Nigeria? The Cheaper Fuel, Explained Simply
+
+Save as `image-inbox/what-is-e10-petrol-in-nigeria.png` · alt text: "Attendant fuelling a saloon car at a Nigerian filling station pump"
+
+```
+a filling station attendant in plain unbranded overalls fuelling a saloon car at an unbranded pump in Nigeria, hose in hand, a yellow danfo blurred in the background, bright morning daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
