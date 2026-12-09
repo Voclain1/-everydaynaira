@@ -421,15 +421,12 @@ export function PayeCalculator({ n = 5 }: { n?: number }) {
     const annualPension = pension === "yes" ? annualGross * 0.08 : 0;
     const rentRelief = Math.min(parseMoney(rent) * 0.2, 500_000);
     const chargeable = Math.max(annualGross - annualPension - rentRelief, 0);
-    let remaining = chargeable;
-    let annualTax = 0;
-    const rows = PAYE_BANDS.map((band) => {
-      const amount = Math.min(Math.max(remaining, 0), band.width);
-      remaining -= amount;
-      const tax = amount * band.rate;
-      annualTax += tax;
-      return { label: band.label, rate: band.rate, amount, tax };
+    const rows = PAYE_BANDS.map((band, i) => {
+      const bandStart = PAYE_BANDS.slice(0, i).reduce((sum, b) => sum + b.width, 0);
+      const amount = Math.min(Math.max(chargeable - bandStart, 0), band.width);
+      return { label: band.label, rate: band.rate, amount, tax: amount * band.rate };
     }).filter((row) => row.amount > 0);
+    const annualTax = rows.reduce((sum, row) => sum + row.tax, 0);
     const monthlyTax = annualTax / 12;
     const monthlyPension = annualPension / 12;
     return {
