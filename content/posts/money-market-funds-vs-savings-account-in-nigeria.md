@@ -87,6 +87,9 @@ Read [where to keep your savings in Nigeria](/where-to-keep-your-savings-in-nige
 
 Warning: if anyone offers a "money market fund" with a fixed, very high, guaranteed return and no verifiable SEC registration, walk away.
 
+
+A money market fund is only one type of fund. [Mutual funds in Nigeria explained](/mutual-funds-in-nigeria-explained/) covers the other types, [ETFs in Nigeria explained](/etfs-in-nigeria-explained/) covers exchange-traded baskets, and [shares vs mutual funds](/shares-vs-mutual-funds-in-nigeria/) compares owning shares directly with owning a fund.
+
 ## FAQs
 
 ### Is a money market fund safer than a savings account?

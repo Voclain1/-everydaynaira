@@ -88,6 +88,9 @@ A rate hold is not a moment for dramatic moves. It is a moment for a short check
 
 **5. Watch the next decision, not this one.** The committee will meet again, and the next move could be a cut. If that happens, the savings floor will fall with it — that is the moment to re-check your rate.
 
+
+Rates also affect share prices over time; [Nigerian stocks for beginners](/nigerian-stocks-for-beginners-how-to-buy-shares/) explains the basics before you buy anything.
+
 ## Frequently asked questions
 
 ### What is the MPR?

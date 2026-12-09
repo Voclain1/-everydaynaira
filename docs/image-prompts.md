@@ -427,3 +427,83 @@ Save as `image-inbox/what-is-e10-petrol-in-nigeria.png` · alt text: "Attendant 
 ```
 a filling station attendant in plain unbranded overalls fuelling a saloon car at an unbranded pump in Nigeria, hose in hand, a yellow danfo blurred in the background, bright morning daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## How to Start Investing in Nigeria With Small Money
+
+Save as `image-inbox/how-to-start-investing-in-nigeria-with-small-money.png` · alt text: "A Nigerian salary earner at a home table planning first investments with a notebook, calculator and phone"
+
+```
+a Nigerian salary earner at a small home table planning first investments, open notebook with blurred writing, calculator and smartphone with blurred screen beside a few naira notes, over-the-shoulder in soft daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Nigerian Stocks for Beginners: How Buying Shares Works
+
+Save as `image-inbox/nigerian-stocks-for-beginners-how-to-buy-shares.png` · alt text: "A Nigerian beginner at a home desk checking a blurred share price screen on a laptop beside a notebook"
+
+```
+over-the-shoulder view of a Nigerian beginner at a home desk looking at a laptop with a blurred unreadable chart screen, notebook and pen beside it, calm evening light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Mutual Funds in Nigeria Explained: Types, Costs and Risks
+
+Save as `image-inbox/mutual-funds-in-nigeria-explained.png` · alt text: "A Nigerian woman at a kitchen table reviewing a plain fund folder beside a phone and calculator"
+
+```
+a Nigerian woman at a kitchen table reviewing a plain unlabelled folder beside a smartphone with blurred screen and a calculator, side-on in natural window light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## FGN Savings Bond Explained: Minimum, Interest and How to Buy
+
+Save as `image-inbox/fgn-savings-bond-in-nigeria-explained.png` · alt text: "A Nigerian man at a plain office desk reviewing a bond folder beside a phone"
+
+```
+side-on view of a Nigerian man at a plain office desk reviewing an unlabelled folder, smartphone face-down beside it, bright daylight, no logos anywhere. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Eurobond and Dollar Mutual Funds in Nigeria Explained
+
+Save as `image-inbox/eurobond-and-dollar-mutual-funds-in-nigeria.png` · alt text: "A Nigerian freelancer at a home desk in evening light checking a blurred fund screen on a laptop"
+
+```
+a Nigerian freelancer at a small home desk in warm evening light checking a laptop with a blurred unreadable screen, smartphone beside the keyboard, seen over the shoulder. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## ETFs in Nigeria Explained Simply: How They Work
+
+Save as `image-inbox/etfs-in-nigeria-explained.png` · alt text: "A young Nigerian woman at home checking a blurred investment screen on her phone beside a notebook"
+
+```
+a young Nigerian woman at home on a sofa checking a smartphone with a blurred screen, open notebook with blurred writing on her lap, soft daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Shares vs Mutual Funds in Nigeria: Which Fits You?
+
+Save as `image-inbox/shares-vs-mutual-funds-in-nigeria.png` · alt text: "A Nigerian saver at a home table comparing two plain folders beside a calculator and phone"
+
+```
+overhead view of a Nigerian saver's hands comparing two plain unlabelled folders on a home table beside a calculator and smartphone with blurred screen, natural daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Dividends in Nigeria: How Shareholders Get Paid
+
+Save as `image-inbox/dividends-in-nigeria-how-shareholders-get-paid.png` · alt text: "An older Nigerian shareholder at a home table checking a blurred phone screen beside a plain envelope and calculator"
+
+```
+an older Nigerian man at a home table checking a smartphone with blurred screen beside a plain envelope and calculator, side-on in soft daylight. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Compound Interest Explained: How Small Money Grows in Nigeria
+
+Save as `image-inbox/compound-interest-explained-nigeria.png` · alt text: "Hands watering a small green plant on a Nigerian windowsill beside stacked coins and a notebook"
+
+```
+close view of hands watering a small green plant in a plain pot on a Nigerian windowsill, stacked coins and an open notebook with blurred writing beside it, morning light. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Investment Scams in Nigeria: Red Flags and the SEC Check
+
+Save as `image-inbox/investment-scams-in-nigeria-red-flags.png` · alt text: "A Nigerian woman at a market stall pausing to check a blurred phone screen before paying"
+
+```
+a Nigerian woman at a market stall pausing with one hand raised while checking her smartphone with a blurred screen before paying, colourful provisions around her, bright daylight, side-on. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```

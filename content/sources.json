@@ -306,5 +306,232 @@
     "publisher": "Central Bank of Nigeria",
     "title": "Consumer Protection: Fraud and Scam Awareness",
     "url": "https://www.cbn.gov.ng/supervision/cpdfraudandscam.html"
+  },
+  "businessday-share-tax-2026": {
+      "publisher": "BusinessDay",
+      "title": "Selling your shares at a profit? The taxman wants a cut",
+      "url": "https://businessday.ng/newsletter/tax-360/article/selling-your-shares-at-a-profit-the-taxman-wants-a-cut/"
+  },
+  "cscs-faqs": {
+      "publisher": "CSCS Plc",
+      "title": "Frequently Asked Questions",
+      "url": "https://www.cscs.ng/faqs/"
+  },
+  "cscs-investors-faqs": {
+      "publisher": "CSCS Plc",
+      "title": "Investors FAQs",
+      "url": "https://www.cscs.ng/investors-faqs/"
+  },
+  "dmo-fgn-savings-bond-october-2026": {
+      "date": "2026-10-05",
+      "publisher": "Debt Management Office Nigeria",
+      "title": "Offer for Subscription: Federal Government of Nigeria Savings Bond (October 2026)",
+      "url": "https://dmo.gov.ng/6092-fgn-savings-bond-offer-for-subscription-october-2026/file"
+  },
+  "ngx-becoming-an-investor": {
+      "publisher": "Nigerian Exchange Group",
+      "title": "Becoming an Investor",
+      "url": "https://doclib.ngxgroup.com/investors-site/becoming-an-investor"
+  },
+  "ngx-equities-market-structure": {
+      "publisher": "Nigerian Exchange Group",
+      "title": "Equities Market Structure",
+      "url": "https://doclib.ngxgroup.com/products-site/equities-site/Pages/Equities-Market-Structure.aspx"
+  },
+  "ngx-revised-trading-schedule-2026": {
+      "date": "2026-04-21",
+      "publisher": "NGX Regulation Limited",
+      "title": "Notification of Extension of Trading Hours on Nigerian Exchange Limited",
+      "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Circular%20-%20Revised%20Trading%20Schedule.pdf"
+  },
+  "sec-collective-investment-schemes": {
+      "publisher": "Securities and Exchange Commission, Nigeria",
+      "title": "Protecting Investors in SEC Approved Collective Investment Schemes",
+      "url": "https://sec.gov.ng/documents/1125/Protecting_Investors_in_SEC_Approved_Collective_Investment_Schemes-Effiok_E_Effiok.pdf"
+  },
+  "sec-faqs-for-investors": {
+      "date": "2023-11-16",
+      "publisher": "Securities and Exchange Commission, Nigeria",
+      "title": "FAQs for Investors",
+      "url": "https://www.sec.gov.ng/about/resources/frequently-asked-questions/faqs-for-investors/"
+  },
+  "sec-unregistered-schemes-notice-2026": {
+      "date": "2026-05-08",
+      "publisher": "Securities and Exchange Commission, Nigeria",
+      "title": "Public notice - unregistered online investment schemes",
+      "url": "https://www.sec.gov.ng/for-investors/keep-track-of-circulars/public-notice-unregistered-online-investment-schemes/"
+  },
+  "arm-mutual-funds-fact-sheet-march-2026": {
+      "date": "2026-03",
+      "publisher": "ARM Investment Managers",
+      "title": "ARM Mutual Funds Fact Sheet March 2026",
+      "url": "https://www.arm.com.ng/wp-content/uploads/2026/06/ARM-Mutual-Funds-Fact-Sheet-March-2026.pdf"
+  },
+  "dmo-circulars-and-releases": {
+      "publisher": "Debt Management Office Nigeria",
+      "title": "Circulars & Releases",
+      "url": "https://dmo.gov.ng/news-and-events/circulars-releases"
+  },
+  "dmo-fgn-savings-bond-december-2026": {
+      "date": "2026-12-07",
+      "publisher": "Debt Management Office Nigeria",
+      "title": "FGN Savings Bond Offer for Subscription December, 2026",
+      "url": "https://dmo.gov.ng/6184-fgn-savings-bond-offer-for-subscription-december-2026/file"
+  },
+  "dmo-subscription-portal-faq": {
+      "publisher": "Debt Management Office Nigeria",
+      "title": "DMO Portal - FAQ",
+      "url": "https://subscribedmo.dmo.gov.ng/faq"
+  },
+  "ngx-fgn-savings-bond-november-2026-listing": {
+      "date": "2026-11-27",
+      "publisher": "Nigerian Exchange Limited",
+      "title": "Listing of FGN Savings Bonds Issued in November 2026",
+      "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Market%20Bulletin%20-%20FGN%20Savings%20Bond%20-%20November%202026.pdf"
+  },
+  "sec-nav-unit-price-faq": {
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "FAQs on Net Asset Value and Unit Price",
+      "url": "https://www.sec.gov.ng/about/resources/frequently-asked-questions/faqs-on-net-asset-value-and-unit-price/"
+  },
+  "sec-protecting-investors-cis": {
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "Protecting Investors in SEC Approved Collective Investment Schemes",
+      "url": "https://sec.gov.ng/documents/1125/Protecting_Investors_in_SEC_Approved_Collective_Investment_Schemes-Effiok_E_Effiok.pdf"
+  },
+  "sec-unregistered-online-schemes-notice": {
+      "date": "2026-05-08",
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "Public notice - unregistered online investment schemes",
+      "url": "https://www.sec.gov.ng/for-investors/keep-track-of-circulars/public-notice-unregistered-online-investment-schemes/"
+  },
+  "stanbic-ibtc-balanced-fund": {
+      "publisher": "Stanbic IBTC Asset Management",
+      "title": "Stanbic IBTC Balanced Fund",
+      "url": "https://www.stanbicibtcassetmanagement.com/nigeriaassetmanagement/individual-investor/products-and-services/mutual-funds/Stanbic-IBTC-Balanced-Fund"
+  },
+  "alpha-morgan-dollar-fund-faq": {
+      "publisher": "Alpha Morgan Capital Managers",
+      "title": "Frequently Asked Questions: Alpha Morgan Dollar Fund",
+      "url": "https://alphamorgan.com/wp-content/uploads/2024/12/FAQs-Alpha-Morgan-Dollar-Fund-1.pdf"
+  },
+  "arm-eurobond-fund": {
+      "publisher": "ARM Investment Managers",
+      "title": "ARM Eurobond Fund",
+      "url": "https://www.arm.com.ng/arm-eurobond-fund/"
+  },
+  "dmo-eurobonds-nov-2026": {
+      "date": "24 November 2026",
+      "publisher": "Debt Management Office Nigeria",
+      "title": "Nigeria's Eurobonds Closing Prices and Yields as at Tuesday, November 24, 2026",
+      "url": "https://www.dmo.gov.ng/6168-nigeria-s-eurobonds-closing-prices-and-yields-as-at-tuesday-november-24-2026/file"
+  },
+  "ngx-etf-faqs": {
+      "publisher": "Nigerian Exchange Limited",
+      "title": "Exchange Traded Funds (ETFs) Frequently Asked Questions",
+      "url": "https://ngxgroup.com/ngx-download/ngx-etfs-faqs/?wpdmdl=30680&refresh=6ab18eee5c8c81790021358"
+  },
+  "ngx-etfs-top-performing-2025": {
+      "date": "3 July 2025",
+      "publisher": "Nigerian Exchange Group",
+      "title": "Here are 11 top performing ETFs driving investor returns",
+      "url": "https://ngxgroup.com/herere-11-top-performing-etfs-driving-investor-returns/"
+  },
+  "ngx-listed-etps": {
+      "publisher": "Nigerian Exchange Limited",
+      "title": "Listed ETPs",
+      "url": "https://ngxgroup.com/exchange/trade/exchange-traded-funds/listed-etp/"
+  },
+  "ngx-trading-license-holders": {
+      "publisher": "Nigerian Exchange Limited",
+      "title": "Trading License Holders",
+      "url": "https://ngxgroup.com/exchange/trade/licensed-trading-members/"
+  },
+  "sec-faqs-cis": {
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "Frequently Asked Questions",
+      "url": "https://www.sec.gov.ng/about/resources/frequently-asked-questions/"
+  },
+  "stanbic-ibtc-dollar-fund": {
+      "publisher": "Stanbic IBTC Asset Management",
+      "title": "Stanbic IBTC Dollar Fund",
+      "url": "https://www.stanbicibtcassetmanagement.com/nigeriaassetmanagement/individual-investor/products-and-services/mutual-funds/fixed-income-funds/stanbic-ibtc-dollar-fund/stanbic-ibtc-dollar-fund"
+  },
+  "united-capital-eurobond-fact-sheet-sep-2026": {
+      "date": "September 2026",
+      "publisher": "United Capital Asset Management",
+      "title": "United Capital Nigerian Eurobond Fund fact sheet, September 2026",
+      "url": "https://unitedcapitalplcgroup.com/factsheet/september-2026/United-Capital-Nigerian-Eurobond-Fund.pdf"
+  },
+  "legal500-wht-regulations-2024": {
+      "date": "11 July 2024",
+      "publisher": "Legal 500",
+      "title": "An Overview Of The Nigerian Withholding Tax Regulations Of 2024",
+      "url": "https://www.legal500.com/intelligence/nigeria/tax/an-overview-of-the-nigerian-withholding-tax-regulations-of-2024"
+  },
+  "ngx-aradel-dividend-2026": {
+      "date": "30 October 2026",
+      "publisher": "Aradel Holdings Plc via Nigerian Exchange Limited",
+      "title": "Aradel Holdings Plc Proposes ₦7.00 Interim Dividend Per Share to Shareholders",
+      "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48339_ARADEL_HOLDINGS_PLC-CORPORATE_ACTION_ANNOUNCEMENT_ON_INTERIM_DIVIDEND_CORPORATE_ACTIONS_OCTOBER_2026.pdf"
+  },
+  "ngx-becoming-investor": {
+      "date": "Updated 24 September 2026",
+      "publisher": "Nigerian Exchange Limited",
+      "title": "Becoming an Investor",
+      "url": "https://ngxgroup.com/exchange/trade/becoming-an-investor/"
+  },
+  "ngx-trading-market-structure": {
+      "date": "Updated 12 May 2026",
+      "publisher": "Nigerian Exchange Limited",
+      "title": "Trading Market Structure",
+      "url": "https://ngxgroup.com/exchange/trade/equities/trading-market-structure/"
+  },
+  "nrs-withholding-tax": {
+      "publisher": "Nigeria Revenue Service",
+      "title": "Withholding Tax",
+      "url": "https://www.nrs.gov.ng/page/withholding-tax"
+  },
+  "pwc-wht-regulations-2024": {
+      "date": "July 2024",
+      "publisher": "PwC Nigeria",
+      "title": "Highlights of the Deduction at Source (Withholding) Regulations 2024",
+      "url": "https://www.pwc.com/ng/en/assets/pdf/highlights-of-the-deduction-at-source-withholding-regulations%202024..pdf"
+  },
+  "sec-cis-protection": {
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "Protecting Investors in SEC Approved Collective Investment Schemes",
+      "url": "https://sec.gov.ng/documents/1125/Protecting_Investors_in_SEC_Approved_Collective_Investment_Schemes-Effiok_E_Effiok.pdf"
+  },
+  "sec-edmms-revamped-2024": {
+      "date": "24 June 2024",
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "Revamped E-Dividend Mandate Management System Portal",
+      "url": "https://www.sec.gov.ng/for-investors/keep-track-of-circulars/revamped-e-dividend-mandate-management-system-portal/"
+  },
+  "cfpb-compound-interest": {
+      "publisher": "Consumer Financial Protection Bureau",
+      "title": "How does compound interest work?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/"
+  },
+  "von-nbs-inflation-oct-2026": {
+      "publisher": "Voice of Nigeria",
+      "title": "Nigeria’s Headline Inflation Falls to 14.06% in October",
+      "url": "https://von.gov.ng/nigerias-headline-inflation-falls-to-14-06-in-october/"
+  },
+  "sec-public-notice-unregistered-online-investment-schemes-2026-05-08": {
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "Public notice - unregistered online investment schemes",
+      "url": "https://www.sec.gov.ng/for-investors/keep-track-of-circulars/public-notice-unregistered-online-investment-schemes/"
+  },
+  "sec-faqs-ponzi-vs-registered-fund-managers": {
+      "publisher": "Securities and Exchange Commission Nigeria",
+      "title": "FAQs on Differentiating Ponzi/Pyramid Schemes from Registered Fund/Portfolio Managers",
+      "url": "https://www.sec.gov.ng/about/resources/frequently-asked-questions/faqs-on-differentiating-ponzipyramid-schemes-from-registered-fundportfolio-managers/"
+  },
+  "efcc-red-alert-on-scam": {
+      "publisher": "Economic and Financial Crimes Commission",
+      "title": "Red Alert on Scam",
+      "url": "https://www.efcc.gov.ng/images/pdfs/RED_ALERT_ON_SCAM.pdf"
   }
 }

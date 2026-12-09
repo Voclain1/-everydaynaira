@@ -168,6 +168,9 @@ Review it once a week or once a month. Over time, it tells you whether the hustl
 
 If you are building up savings from your side hustle income, it also helps to think early about where that money should sit. A separate savings account keeps it distinct from business reserves and personal spending. The guide on [where to keep your savings in Nigeria](/where-to-keep-your-savings-in-nigeria/) covers some practical options worth considering.
 
+
+If part of your pay later goes into shares, [dividends in Nigeria](/dividends-in-nigeria-how-shareholders-get-paid/) explains how shareholders get paid.
+
 ## A Simple Rule to Remember
 
 **Do not pay yourself from sales. Pay yourself from what remains after the business has been protected.**

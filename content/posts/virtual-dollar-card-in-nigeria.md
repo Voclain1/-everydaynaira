@@ -76,6 +76,9 @@ Finally, remember that a fintech balance is not the same as a bank domiciliary a
 
 Start with your real use. Write down what you will pay for in the next three months, how much each payment is, and whether the merchant charges in dollars. Then compare two or three providers on creation fee, monthly fee, funding cost, exchange rate shown in the app, cross-border fee and decline fee.
 
+
+Paying in dollars is not the same as investing in dollars. [Eurobond and dollar mutual funds in Nigeria](/eurobond-and-dollar-mutual-funds-in-nigeria/) explains the investing route and its risks.
+
 ## FAQs
 
 ### Is a virtual dollar card free?

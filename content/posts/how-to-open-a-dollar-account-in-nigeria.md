@@ -80,6 +80,9 @@ Be careful with people who offer to "help" you open an account by phone. A real 
 
 Choose a domiciliary account if you receive foreign income often, need a bank record, want the option of cash dollars, or plan to hold larger amounts. Choose a virtual account or card if speed matters most and your main need is online payment in dollars.
 
+
+A dollar account is for holding dollars. If you want dollar-linked investing instead, read [eurobond and dollar mutual funds in Nigeria](/eurobond-and-dollar-mutual-funds-in-nigeria/) and check the currency risks first.
+
 ## FAQs
 
 ### Can I open a dollar account without a BVN?

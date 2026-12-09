@@ -122,6 +122,11 @@ Use this as a simple decision guide:
 **Are you saving on an irregular income?** Automate what you can, even small amounts. The unpredictability of income makes it harder to save large amounts at once, but consistent small contributions add up. Our guide to [saving money on a low or irregular income](/how-to-save-money-in-nigeria-as-a-salary-earner-practical-guide/) covers practical strategies for this situation.
 **Do you have a monthly budget in place?** Your savings work better when they are part of a plan. If you have not yet set up a monthly budget, that foundation makes every savings decision easier. See our step-by-step [budgeting guide for Nigerians](/how-to-create-a-monthly-budget-in-nigeria/).
 
+
+If you are ready to move beyond keeping money and start putting small amounts to work, read [how to start investing in Nigeria with small money](/how-to-start-investing-in-nigeria-with-small-money/).
+
+For money you can leave for years, [Nigerian stocks for beginners](/nigerian-stocks-for-beginners-how-to-buy-shares/) explains how buying shares works, and [shares vs mutual funds](/shares-vs-mutual-funds-in-nigeria/) helps you compare the two routes.
+
 ## Frequently Asked Questions
 
 **Is it safe to keep savings in a Nigerian bank?** Deposits in banks licensed by the Central Bank of Nigeria are covered by the Nigeria Deposit Insurance Corporation (NDIC). If a bank fails, depositors are covered up to ₦5 million per depositor per commercial bank, and up to ₦2 million at microfinance, primary mortgage, and payment service banks (limits set in 2024). It is one of the safest options available. If your savings exceed ₦5 million, spreading them across more than one bank keeps more of the money insured.

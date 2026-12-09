@@ -295,6 +295,9 @@ Keep a record of every report you make, including dates and reference numbers.
 
 **I reported a scam but nothing seems to be happening. What should I do?** Fraud investigations can take time. Keep your documentation ready and follow up. You can escalate bank complaints to the CBN if the bank is not responding satisfactorily. For EFCC complaints, you can follow up through their official channels. Persistence matters.
 
+
+Investment offers deserve extra care. [Investment scams in Nigeria: red flags and the SEC check](/investment-scams-in-nigeria-red-flags/) shows how to verify an operator before you send money.
+
 ## Conclusion
 
 Scams in Nigeria in 2026 are more sophisticated than they were even three years ago, but the core of every scam is still the same: someone is trying to rush you into an action before you can think clearly.
