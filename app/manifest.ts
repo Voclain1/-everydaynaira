@@ -3,9 +3,8 @@ import { SITE } from "@/lib/site";
 
 /**
  * Web app manifest: the PWA groundwork for the EverydayNaira app.
- * Icons: the site only ships an SVG icon today, so the manifest points
- * at it; PNG icons at 192px and 512px are a follow-up (binary files
- * cannot be added through the current tooling).
+ * Icons: PNG at 192px and 512px (plus a maskable 512px) rendered from
+ * app/icon.svg, which stays listed for browsers that prefer SVG.
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
@@ -18,6 +17,14 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: "#f3f2ed",
     theme_color: "#f3f2ed",
     icons: [
+      { src: "/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+      {
+        src: "/icon-maskable-512.png",
+        sizes: "512x512",
+        type: "image/png",
+        purpose: "maskable",
+      },
       { src: "/icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" },
     ],
   };
