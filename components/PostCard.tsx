@@ -34,7 +34,7 @@ export function PostCard({ post, variant = "default" }: { post: Post; variant?: 
         <h3 className="list-title mt-2 group-hover:underline decoration-lime-deep decoration-2 underline-offset-4">{post.title}</h3>
         <p className="mt-3 pb-5 line-clamp-3 text-sm leading-relaxed text-ink-2 sm:text-[0.95rem]">{post.tagline || post.description}</p>
         <p className="mt-auto flex items-center gap-2 border-t border-line pt-4 text-sm font-semibold">
-          Read the guide <Arrow />
+          <span className="marker" aria-hidden /> Read the guide <Arrow />
         </p>
       </div>
     </Link>

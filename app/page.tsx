@@ -147,7 +147,7 @@ export default function Home() {
 
       {/* ---------- Don't miss: attention / urgent ---------- */}
       <section className="border-b border-line bg-paper-2/60">
-        <div className="wrap py-10 md:py-12">
+        <div className="wrap py-10 md:py-16">
           <SectionHeading kicker="Attention" title="Don't miss" href="/money-safety/" linkLabel="All money safety" />
           <div className="mt-8 grid gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4">
             {dontMiss.map((p) => (
@@ -172,7 +172,7 @@ export default function Home() {
 
       {/* ---------- Latest: freshness first ---------- */}
       <section className="border-b border-line">
-        <div className="wrap py-10 md:py-20">
+        <div className="wrap py-10 md:py-16">
           <SectionHeading kicker="Freshness" title="Latest" href="/guides/" linkLabel={`Browse all ${posts.length} guides`} />
           <div className="mt-8 grid gap-x-12 lg:grid-cols-2">
             {latest.map((p) => (
@@ -196,7 +196,7 @@ export default function Home() {
         if (!featured) return null;
         return (
           <section key={category} className="border-b border-line">
-            <div className="wrap py-10 md:py-20">
+            <div className="wrap py-10 md:py-16">
               <SectionHeading
                 kicker={`Section — ${counts[category]} guides`}
                 title={topic.name}
@@ -259,16 +259,8 @@ export default function Home() {
 
       {/* ---------- Start here: relevance for new readers ---------- */}
       <section className="border-b border-line bg-paper-2/60">
-        <div className="wrap py-10 md:py-20">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-2">New here?</p>
-              <h2 className="display mt-2 text-[clamp(2rem,4vw,3rem)]">Start with these</h2>
-            </div>
-            <Link href="/start-here/" className="btn btn-ghost">
-              See the full path <Arrow />
-            </Link>
-          </div>
+        <div className="wrap py-10 md:py-16">
+          <SectionHeading kicker="New here?" title="Start with these" href="/start-here/" linkLabel="See the full path" />
           <div className="mt-10">
             {beginner.map((p) => (
               <PostCard key={p.slug} post={p} variant="row" />
@@ -279,7 +271,7 @@ export default function Home() {
 
       {/* ---------- Trust ---------- */}
       <section className="border-b border-line">
-        <div className="wrap grid gap-8 py-10 md:grid-cols-[1fr_2fr] md:gap-10 md:py-20">
+        <div className="wrap grid gap-8 py-10 md:grid-cols-[1fr_2fr] md:gap-10 md:py-16">
           <h2 className="display text-[clamp(2rem,3.6vw,2.8rem)]">Written to be simple, honest, and useful.</h2>
           <div className="grid gap-8 sm:grid-cols-3">
             {[

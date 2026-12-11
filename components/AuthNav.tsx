@@ -2,40 +2,85 @@
 
 import Link from "next/link";
 import { useAuth } from "@/lib/supabase/use-auth";
+import { IconDashboard, IconUser } from "./Icons";
 
 /**
- * Header auth slot: "Sign in" when logged out, "Dashboard" when logged in.
+ * Header auth slot — always visible at every width, labels included:
+ * "Dashboard" (primary, with a grid icon) when logged in,
+ * "Sign in" (ghost, with a user icon) + "Sign up" (primary) when logged out.
+ * Buttons stay compact below sm (tighter padding, smaller text) so the
+ * whole mobile header — logo mark, search, auth, hamburger — fits a
+ * 360px-wide phone without wrapping or overflowing.
  * It always renders — when Supabase is not configured yet there is no
- * session, so it shows "Sign in", which leads to a page that explains
- * accounts are not set up yet. It renders nothing only while the session
- * is still being checked.
+ * session, so it shows the logged-out pair, which leads to pages that
+ * explain accounts are not set up yet. While the session is still being
+ * checked it renders a same-size placeholder button, not null, so the
+ * header does not jump when the session resolves.
  */
 export function AuthNav() {
   const { loading, user } = useAuth();
-  if (loading) return null;
+  if (loading) {
+    return (
+      <span aria-hidden className="btn btn-primary pointer-events-none !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
+        <IconDashboard size={17} />
+        <span className="invisible">Dashboard</span>
+      </span>
+    );
+  }
   if (user) {
     return (
-      <Link href="/dashboard/" className="btn btn-ghost hidden !py-2.5 sm:inline-flex">
+      <Link href="/dashboard/" className="btn btn-primary !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
+        <IconDashboard size={17} />
         Dashboard
       </Link>
     );
   }
   return (
-    <Link href="/sign-in/" className="btn btn-ghost hidden !py-2.5 sm:inline-flex">
-      Sign in
-    </Link>
+    <span className="flex items-center gap-1.5 sm:gap-2">
+      <Link href="/sign-in/" className="btn btn-ghost !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
+        <IconUser size={17} />
+        Sign in
+      </Link>
+      <Link href="/sign-up/" className="btn btn-primary !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
+        Sign up
+      </Link>
+    </span>
   );
 }
 
-/** Same link for the mobile menu, where the desktop slot is hidden. */
+/** Same links for the mobile menu, where the desktop slot sits beside the hamburger. */
 export function AuthNavMobile() {
   const { loading, user } = useAuth();
-  if (loading) return null;
+  if (loading) {
+    return (
+      <li aria-hidden>
+        <span className="btn btn-primary pointer-events-none mt-4 w-full justify-center">Dashboard</span>
+      </li>
+    );
+  }
+  if (user) {
+    return (
+      <li>
+        <Link href="/dashboard/" className="btn btn-primary mt-4 w-full justify-center">
+          <IconDashboard size={17} />
+          Dashboard
+        </Link>
+      </li>
+    );
+  }
   return (
-    <li>
-      <Link href={user ? "/dashboard/" : "/sign-in/"} className="block py-2.5 text-lg font-semibold">
-        {user ? "Dashboard" : "Sign in"}
-      </Link>
-    </li>
+    <>
+      <li>
+        <Link href="/sign-in/" className="btn btn-ghost mt-4 w-full justify-center">
+          <IconUser size={17} />
+          Sign in
+        </Link>
+      </li>
+      <li>
+        <Link href="/sign-up/" className="btn btn-primary mt-3 w-full justify-center">
+          Sign up
+        </Link>
+      </li>
+    </>
   );
 }
