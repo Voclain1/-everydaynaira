@@ -115,6 +115,22 @@
     color: var(--color-paper);
   }
 
+  /* Header / nav links: one rhythm for every top-level link, with the
+     active page underlined in lime like the rest of the site. */
+  .nav-link {
+    font-size: 0.98rem;
+    font-weight: 500;
+  }
+  .nav-link:hover {
+    color: var(--color-ink-2);
+  }
+  .nav-link[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: var(--color-lime-deep);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+  }
+
   .field {
     width: 100%;
     background: var(--color-card);
