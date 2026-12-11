@@ -152,6 +152,8 @@ async function sendOne(
         TTL: "86400",
       },
       body: new Uint8Array(body),
+      // One hung push endpoint must not stall the whole send.
+      signal: AbortSignal.timeout(15000),
     });
     if (response.status === 200 || response.status === 201 || response.status === 202) {
       return "sent";
@@ -218,7 +220,11 @@ export async function POST(request: Request) {
     .from("push_subscriptions")
     .select("id, endpoint, p256dh, auth");
   if (error) {
-    return NextResponse.json({ error: "Could not read subscriptions." }, { status: 500 });
+    console.error("push notify: could not read subscriptions", error);
+    return NextResponse.json(
+      { error: "Could not read subscriptions.", detail: error.message },
+      { status: 500 },
+    );
   }
   const subscriptions = (data ?? []) as SubscriptionRow[];
   const payload = JSON.stringify({ title, body: bodyText, url });
