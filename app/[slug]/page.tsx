@@ -16,6 +16,7 @@ import { Toc } from "@/components/Toc";
 import { JsonLd } from "@/components/JsonLd";
 import { Arrow } from "@/components/Arrow";
 import { NewsletterBand, NewsletterForm } from "@/components/Newsletter";
+import { PushPrompt } from "@/components/PushPrompt";
 import { CalculatorEmbed } from "@/components/CalculatorEmbed";
 
 /** Comments load lazily so article pages keep their fast first paint. */
@@ -229,15 +230,24 @@ function PostView({ post }: { post: Post }) {
             </div>
           </div>
 
+          <div className="mt-10 max-w-[68ch]">
+            <PushPrompt />
+          </div>
+
           <Comments slug={post.slug} />
         </div>
 
         <aside className="hidden xl:block">
-          <div className="sticky top-28 border border-ink bg-card p-5">
-            <p className="font-semibold leading-snug">Get one practical money tip every week.</p>
-            <p className="mt-2 text-sm text-ink-2">Free. No spam.</p>
-            <div className="mt-4 [&_form>div]:!flex-col [&_button]:w-full">
-              <NewsletterForm source={`post-${post.slug}`} />
+          <div className="sticky top-28">
+            <div className="border border-ink bg-card p-5">
+              <p className="font-semibold leading-snug">Get one practical money tip every week.</p>
+              <p className="mt-2 text-sm text-ink-2">Free. No spam.</p>
+              <div className="mt-4 [&_form>div]:!flex-col [&_button]:w-full">
+                <NewsletterForm source={`post-${post.slug}`} />
+              </div>
+            </div>
+            <div className="mt-6">
+              <PushPrompt />
             </div>
           </div>
         </aside>
