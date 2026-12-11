@@ -89,6 +89,64 @@
     flex: none;
   }
 
+  /* ---------- Shared post-list scale ---------- */
+  /* One scale for post titles in every list context (homepage rows,
+     "Don't miss", section features, PostCard grids, hub lists). The
+     single post-page H1 keeps its own display size; only list
+     headings use these, so lists read like a premium index. */
+  .list-title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+  }
+  @media (min-width: 640px) {
+    .list-title {
+      font-size: 1.125rem;
+      line-height: 1.3;
+    }
+  }
+  .list-title-sm {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+  }
+  @media (min-width: 640px) {
+    .list-title-sm {
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+  }
+  .list-title-featured {
+    font-size: clamp(1.35rem, 4.5vw, 1.9rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+  }
+
+  /* ---------- Shared post meta line ---------- */
+  /* Type / Category / date / read time, same order, separators and
+     sizes in every list, card, hub and on the post page. */
+  .post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.5rem;
+    row-gap: 0.25rem;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--color-ink-2);
+  }
+  @media (min-width: 640px) {
+    .post-meta {
+      font-size: 0.875rem;
+    }
+  }
+  .post-meta .post-meta-item {
+    white-space: nowrap;
+  }
+
   .btn {
     display: inline-flex;
     align-items: center;

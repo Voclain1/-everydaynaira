@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getAllPosts, getPost, type Post } from "@/lib/content";
-import { TOPICS, topicByCategory } from "@/lib/topics";
+import { TOPICS } from "@/lib/topics";
 import { Arrow } from "@/components/Arrow";
 import { EditionDate } from "@/components/EditionDate";
 import { PostCard, PostCover } from "@/components/PostCard";
+import { PostMeta, postShortDate } from "@/components/PostMeta";
 import { NewsletterBand } from "@/components/Newsletter";
 import { RecommendedForYou } from "@/components/RecommendedForYou";
 
@@ -12,8 +13,6 @@ export const metadata: Metadata = {
   title: { absolute: "EverydayNaira | Money Guides for Nigerians" },
   alternates: { canonical: "/" },
 };
-
-const NEW_SINCE = "2026-11-19";
 
 const TOOLS = [
   { id: "budget-calculator", name: "Budget calculator", body: "Enter your income and see a suggested monthly breakdown based on your real expenses." },
@@ -49,61 +48,13 @@ const DONT_MISS = [
 // WSJ order: the most urgent / most-read sections first, then the rest.
 const SECTION_ORDER = ["banking", "budgeting", "savings", "money-safety", "debt", "income"];
 
-function contentType(post: Post): string {
-  const tags = post.tags.map((t) => t.toLowerCase());
-  if (tags.some((t) => t.includes("how-to"))) return "How-to";
-  if (tags.includes("explainer")) return "Explainer";
-  return "Guide";
-}
-
-function isNew(post: Post): boolean {
-  return post.date >= NEW_SINCE || post.updated >= NEW_SINCE;
-}
-
-function isUpdated(post: Post): boolean {
-  return post.updated > post.date && !isNew(post);
-}
-
-function shortDate(iso: string): string {
-  return new Date(iso).toLocaleDateString("en-NG", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "Africa/Lagos",
-  });
-}
-
-function Meta({ post, showCategory = true }: { post: Post; showCategory?: boolean }) {
-  const topic = topicByCategory(post.category);
-  return (
-    <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-2 sm:text-sm">
-      <span className="font-semibold uppercase tracking-wide text-ink">{contentType(post)}</span>
-      {showCategory ? (
-        <>
-          <span className="text-ink-3">/</span>
-          <span>{topic.name}</span>
-        </>
-      ) : null}
-      <span className="text-ink-3">/</span>
-      <span>{shortDate(post.updated)}</span>
-      <span className="text-ink-3">/</span>
-      <span>{post.readingMinutes} min read</span>
-      {isNew(post) ? (
-        <span className="inline-block border border-ink bg-lime px-1.5 py-0.5 text-[0.65rem] font-bold uppercase tracking-wide text-ink">New</span>
-      ) : isUpdated(post) ? (
-        <span className="inline-block border border-line bg-card px-1.5 py-0.5 text-[0.65rem] font-bold uppercase tracking-wide text-ink-2">Updated</span>
-      ) : null}
-    </p>
-  );
-}
-
 function HeadlineRow({ post }: { post: Post }) {
   return (
     <Link href={`/${post.slug}/`} className="group grid grid-cols-[6rem_1fr] gap-3 border-t border-line py-4 first:border-t-0 first:pt-0 sm:grid-cols-[9rem_1fr] sm:gap-4 sm:py-5">
       <PostCover post={post} className="aspect-[16/10] border border-line" />
       <div className="min-w-0">
-        <Meta post={post} />
-        <h3 className="mt-2 text-lg font-semibold leading-snug tracking-[-0.02em] group-hover:underline decoration-lime-deep decoration-2 underline-offset-4">
+        <PostMeta post={post} />
+        <h3 className="list-title mt-2 group-hover:underline decoration-lime-deep decoration-2 underline-offset-4">
           {post.title}
         </h3>
         <p className="mt-2 line-clamp-2 text-[0.95rem] leading-relaxed text-ink-2">{post.tagline || post.description}</p>
@@ -157,7 +108,7 @@ export default function Home() {
             {posts.length} guides <span className="text-ink-3">·</span> {TOPICS.length} sections
             <span className="hidden sm:inline">
               {" "}<span className="text-ink-3">·</span> {TOOLS.length} calculators <span className="text-ink-3">·</span> Updated{" "}
-              {shortDate(byUpdated[0]?.updated ?? lead.updated)}
+              {postShortDate(byUpdated[0]?.updated ?? lead.updated)}
             </span>
           </p>
         </div>
@@ -176,7 +127,7 @@ export default function Home() {
               <p className="mt-4 max-w-prose text-base leading-relaxed text-ink-2 sm:text-lg">{lead.tagline || lead.description}</p>
             </Link>
             <div className="mt-5">
-              <Meta post={lead} />
+              <PostMeta post={lead} />
             </div>
           </article>
 
@@ -205,10 +156,10 @@ export default function Home() {
                   <PostCover post={p} className="aspect-[16/10] border border-line" />
                 </Link>
                 <div className="mt-4">
-                  <Meta post={p} />
+                  <PostMeta post={p} />
                 </div>
                 <Link href={`/${p.slug}/`} className="group block">
-                  <h3 className="mt-2.5 text-[1.05rem] font-semibold leading-[1.35] tracking-[-0.02em] group-hover:underline decoration-lime-deep decoration-2 underline-offset-4 sm:text-lg sm:leading-snug">
+                  <h3 className="list-title mt-2.5 group-hover:underline decoration-lime-deep decoration-2 underline-offset-4">
                     {p.title}
                   </h3>
                 </Link>
@@ -257,8 +208,8 @@ export default function Home() {
                 <Link href={`/${featured.slug}/`} className="group block border border-ink bg-card">
                   <PostCover post={featured} aspect={16 / 9} className="aspect-[16/9] border-b border-ink" />
                   <div className="p-5 sm:p-8">
-                    <Meta post={featured} showCategory={false} />
-                    <h3 className="mt-2 text-[clamp(1.45rem,5.5vw,2.2rem)] font-bold leading-[1.15] tracking-[-0.035em] group-hover:underline decoration-lime-deep decoration-[3px] underline-offset-[6px]">
+                    <PostMeta post={featured} showCategory={false} />
+                    <h3 className="list-title-featured mt-2 group-hover:underline decoration-lime-deep decoration-[3px] underline-offset-[6px]">
                       {featured.title}
                     </h3>
                     <p className="mt-3 max-w-prose text-base leading-relaxed text-ink-2 sm:mt-4 sm:text-lg">{featured.tagline || featured.description}</p>
