@@ -104,11 +104,11 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
           <button
             type="button"
             onClick={() => setSearch(true)}
-            className="flex h-11 w-11 items-center justify-center border border-line bg-card text-sm text-ink-2 hover:border-ink sm:w-auto sm:gap-3 sm:px-3"
+            className="flex h-10 w-10 items-center justify-center border border-line bg-card text-sm text-ink-2 hover:border-ink sm:h-11 sm:w-11 sm:gap-3 sm:px-3 xl:w-auto"
             aria-label="Search guides"
           >
             <IconSearch size={17} />
@@ -118,7 +118,7 @@ export function Header() {
           <AuthNav />
           <button
             type="button"
-            className="flex h-11 w-11 items-center justify-center border border-ink lg:hidden"
+            className="flex h-10 w-10 items-center justify-center border border-ink sm:h-11 sm:w-11 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Close menu" : "Open menu"}

@@ -197,7 +197,7 @@ export function Comments({ slug }: { slug: string }) {
     <section
       ref={sectionRef}
       aria-labelledby="comments-heading"
-      className="mt-16 max-w-[68ch] border-t-2 border-ink pt-8"
+      className="mt-12 max-w-[68ch] border-t-2 border-ink pt-8"
     >
       <h2 id="comments-heading" className="text-lg font-bold tracking-[-0.02em]">
         Comments{comments && comments.length > 0 ? ` (${comments.length})` : ""}

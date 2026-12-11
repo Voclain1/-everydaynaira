@@ -101,7 +101,7 @@ function PostView({ post }: { post: Post }) {
               </Link>
               <h1 className="display mt-5 text-[clamp(2.3rem,5vw,4rem)] !leading-[1.02]">{post.title}</h1>
               {post.tagline && <p className="mt-6 max-w-[42rem] text-[1.2rem] leading-relaxed text-ink-2">{post.tagline}</p>}
-              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-ink-2">
+              <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-2">
                 <Link href="/authors/" className="flex items-center gap-3 text-ink">
                   <Image src={author.image} alt={author.name} width={80} height={80} className="h-10 w-10 shrink-0 object-cover object-top" />
                   <span>
@@ -110,19 +110,22 @@ function PostView({ post }: { post: Post }) {
                   </span>
                 </Link>
                 <span className="hidden h-8 w-px bg-line sm:block" aria-hidden />
-                <span>
+                <span className="whitespace-nowrap">
                   {updated ? "Updated " : "Published "}
                   <time dateTime={updated ? post.updated : post.date}>{formatDate(updated ? post.updated : post.date)}</time>
                 </span>
-                <span>{post.readingMinutes} min read</span>
-                <SaveGuideButton slug={post.slug} />
-                <ShareButtons compact title={post.title} url={url} description={post.tagline || post.description} />
+                <span className="text-ink-3" aria-hidden>/</span>
+                <span className="whitespace-nowrap">{post.readingMinutes} min read</span>
                 {post.reviewed && (
-                  <Link href="/fact-checking-policy/" className="flex items-center gap-2 text-ink hover:underline underline-offset-4">
+                  <Link href="/fact-checking-policy/" className="flex items-center gap-2 whitespace-nowrap text-ink hover:underline underline-offset-4">
                     <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 8.5l3 3 7-7" /></svg>
                     Fact-checked <time dateTime={post.reviewed}>{formatDate(post.reviewed)}</time>
                   </Link>
                 )}
+              </div>
+              <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-line pt-5">
+                <SaveGuideButton slug={post.slug} />
+                <ShareButtons compact title={post.title} url={url} description={post.tagline || post.description} />
               </div>
             </div>
             <PostCover post={post} priority aspect={4 / 3} className="aspect-[4/3] border border-ink bg-paper" />
@@ -172,14 +175,14 @@ function PostView({ post }: { post: Post }) {
           <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
 
           {post.calculator && (
-            <div className="mt-16">
+            <div className="mt-12">
               <p className="mb-4 flex items-center gap-3 font-medium"><span className="marker" /> Run your own numbers</p>
               <CalculatorEmbed id={post.calculator} />
             </div>
           )}
 
           {post.sources.length > 0 && (
-            <section aria-labelledby="sources" className="mt-16 max-w-[68ch] border-t-2 border-ink pt-6">
+            <section aria-labelledby="sources" className="mt-12 max-w-[68ch] border-t-2 border-ink pt-6">
               <h2 id="sources" className="text-lg font-bold tracking-[-0.02em]">Sources</h2>
               <ol className="mt-5 space-y-4">
                 {post.sources.map((s, i) => (
@@ -220,7 +223,7 @@ function PostView({ post }: { post: Post }) {
             This guide is educational and is not personalised financial advice. Fees, rates and rules change; confirm current details with your bank or the relevant regulator. <Link href="/disclaimer/" className="link">Disclaimer</Link>.
           </p>
 
-          <div className="mt-10 max-w-[68ch] border border-line bg-card p-6">
+          <div className="mt-12 max-w-[68ch] border border-line bg-card p-6">
             <p className="font-semibold">Share this guide</p>
             <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
               Know someone this would help? Send it their way.
@@ -230,7 +233,7 @@ function PostView({ post }: { post: Post }) {
             </div>
           </div>
 
-          <div className="mt-10 max-w-[68ch]">
+          <div className="mt-12 max-w-[68ch]">
             <PushPrompt />
           </div>
 
@@ -239,7 +242,7 @@ function PostView({ post }: { post: Post }) {
 
         <aside className="hidden xl:block">
           <div className="sticky top-28">
-            <div className="border border-ink bg-card p-5">
+            <div className="border border-line bg-card p-6">
               <p className="font-semibold leading-snug">Get one practical money tip every week.</p>
               <p className="mt-2 text-sm text-ink-2">Free. No spam.</p>
               <div className="mt-4 [&_form>div]:!flex-col [&_button]:w-full">
@@ -345,7 +348,7 @@ function HubView({ topic }: { topic: Topic }) {
             <PostCover post={featured} aspect={1.35} className="aspect-[1.35] self-center border-b border-ink md:border-b-0" />
             <div className="flex flex-col p-6 sm:p-10">
               <p className="text-sm text-ink-2">Start here in {topic.name.toLowerCase()}</p>
-              <h2 className="mt-3 text-[clamp(1.7rem,3vw,2.4rem)] font-bold leading-[1.08] tracking-[-0.035em] group-hover:underline decoration-lime-deep decoration-[3px] underline-offset-[6px]">{featured.title}</h2>
+              <h2 className="list-title-featured mt-3 group-hover:underline decoration-lime-deep decoration-[3px] underline-offset-[6px]">{featured.title}</h2>
               <p className="mt-4 text-lg leading-relaxed text-ink-2">{featured.tagline || featured.description}</p>
               <span className="mt-auto flex items-center gap-2 pt-8 font-semibold">Read the guide <Arrow /></span>
             </div>
