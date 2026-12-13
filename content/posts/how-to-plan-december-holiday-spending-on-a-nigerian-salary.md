@@ -47,7 +47,7 @@ Do not treat all the money in your bank account as available for December simply
 | Contingency | ₦10,000 |
 | **Holiday spending envelope** | **₦130,000** |
 
-These numbers describe **one made-up plan**, not average Nigerian holiday spending.
+These numbers describe **one made-up plan**, not average Nigerian holiday spending. And check the December cooking bill too: gas rose 10% at the refinery on 10 December, so see what a [cooking gas refill costs now](/cooking-gas-price-nigeria/) before you set the food budget.
 
 If you cannot safely afford ₦130,000 after meeting regular obligations, reduce the plan until it fits. A smaller celebration that doesn't create January debt may be the better outcome.
 
@@ -73,7 +73,7 @@ For example, a return intercity ticket may look affordable until you include the
 
 Make two columns: **travel** and **stay local**. Include the expected costs of each. The right answer depends on your responsibilities, not only on the lowest price.
 
-Do not budget from an outdated fare or assume the return price will stay unchanged.
+Do not budget from an outdated fare or assume the return price will stay unchanged. This December, bus and flight fares are up but train fares are half price from 17 December — see our guide to [Christmas travel fares in Nigeria](/christmas-travel-fares-nigeria-2026/) before you book.
 
 ## Handle family expectations kindly but clearly
 
