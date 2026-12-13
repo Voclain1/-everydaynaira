@@ -1,13 +1,13 @@
 ---
 title: "Stamp Duty on Bank Transfer in Nigeria Explained"
-seoTitle: "Stamp Duty on Bank Transfers in Nigeria"
+seoTitle: "Stamp Duty: ₦50 on Transfers Explained"
 slug: "stamp-duty-on-bank-transfer-in-nigeria-explained"
 date: "2026-04-26T09:06:35+01:00"
-updated: "2026-11-19T15:20:00+01:00"
+updated: "2026-12-13T22:00:00+01:00"
 category: "banking"
 tags: ["Explainer"]
 author: "benedict"
-description: "Since January 2026, the ₦50 stamp duty on transfers of ₦10,000 or more is paid by the sender. Here's what changed, why, and how to track it on your statement."
+description: "Since January 2026 the sender pays the ₦50 stamp duty on transfers of ₦10,000 or more. Who is exempt, why it appears on your statement, and how to challenge a wrong deduction."
 tagline: "That ₦50 stamp duty line on your statement moved sides in 2026. This guide explains who pays it now, which transfers are exempt, how it adds to your transfer fee, and what to do if it looks wrong."
 focusKeyword: "stamp duty"
 keyTakeaways: ["Stamp duty on qualifying bank transfers is a government charge, not a fee the bank keeps.", "Since 1 January 2026, under the Nigeria Tax Act 2025, the ₦50 duty on electronic transfers of ₦10,000 or more is paid by the sender.", "Transfers below ₦10,000, qualifying salary payments and eligible self-transfers are exempt under the relevant rules.", "Bank transfer charges are separate: the published CBN 2020 electronic-transfer caps are ₦10, ₦25 and ₦50 by band; an April 2026 revision was an exposure draft, not a verified final replacement.", "Challenge duplicate duty, deductions below the threshold or other apparent errors with your bank."]

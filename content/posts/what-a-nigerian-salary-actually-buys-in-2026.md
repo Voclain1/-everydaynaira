@@ -1,14 +1,15 @@
 ---
 slug: "what-a-nigerian-salary-actually-buys-in-2026"
 title: "What a Nigerian Salary Actually Buys in 2026"
-description: "What does a Nigerian salary actually buy in 2026? Worked ₦70,000, ₦100,000, ₦200,000 and ₦300,000 monthly budgets, with the gap between pay and prices laid out plainly."
+seoTitle: "Minimum Wage ₦70,000: What It Buys in 2026"
+description: "Nigeria's minimum wage is ₦70,000 a month (Lagos pays ₦85,000). Worked budgets show what ₦70k, ₦100k, ₦200k and ₦300k salaries actually buy in 2026."
 tagline: "Payday feels good for about ten minutes. Then transport, food, rent and data do the maths for you."
 focusKeyword: "what does a Nigerian salary buy in 2026"
 keyTakeaways: ["The national minimum wage is ₦70,000 a month, while one published model put a basic urban lifestyle at about ₦372,300 a month — the gap, not the salary alone, is the story.", "All four budgets in this guide are worked planning scenarios, not national cost-of-living statistics; your city, household size and commute change every amount.", "At ₦70,000 the job is survival: protect food, transport and a small buffer before anything else.", "At ₦200,000 and above, a monthly rent reserve and a real savings line are what separate a budget that works from one that collapses in January.", "Falling inflation is good news, but food prices are still rising faster than overall prices, so food is where most budgets break first."]
 sources: [{publisher: "National Bureau of Statistics (reported by Tekedia)", title: "Consumer Price Index, September 2026", date: "October 2026"}, {publisher: "NBG Africa", title: "What Does a Nigerian Salary Actually Buy in 2026?", url: "https://nbgafrica.com/what-does-a-nigerian-salary-buy-in-2026/"}, "cbn-finlit"]
 calculator: "budget-calculator"
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-11-24T12:00:00+01:00"
+updated: "2026-12-13T22:00:00+01:00"
 category: "budgeting"
 author: "benedict"
 tags: ["Budgeting", "Explainer"]
