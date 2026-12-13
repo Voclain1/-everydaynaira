@@ -22,6 +22,7 @@ import { Footer } from "@/components/Footer";
 import { CookieConsent } from "@/components/CookieConsent";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { InstallPrompt } from "@/components/InstallPrompt";
+import { PushPopup } from "@/components/PushPopup";
 import { JsonLd } from "@/components/JsonLd";
 import { ThirdParty } from "@/components/ThirdParty";
 import { SITE, absUrl } from "@/lib/site";
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ServiceWorkerRegister />
         <InstallPrompt />
         <CookieConsent />
+        <PushPopup />
       </body>
     </html>
   );

@@ -15,7 +15,7 @@ import { ShareButtons } from "@/components/ShareButtons";
 import { Toc } from "@/components/Toc";
 import { JsonLd } from "@/components/JsonLd";
 import { Arrow } from "@/components/Arrow";
-import { NewsletterBand, NewsletterForm } from "@/components/Newsletter";
+import { NewsletterBand, NewsletterForm, NewsletterInsert } from "@/components/Newsletter";
 import { PushPrompt } from "@/components/PushPrompt";
 import { CalculatorEmbed } from "@/components/CalculatorEmbed";
 
@@ -81,6 +81,47 @@ export default async function Page({ params }: Params) {
 /* ============================================================ */
 /*                            POST                              */
 /* ============================================================ */
+
+type ArticleSegment = { html: string; insertAfter?: "newsletter" | "push" };
+
+/**
+ * Split a guide's rendered HTML so subscription inserts can sit inside
+ * the article: newsletter after the second paragraph, push after about
+ * 60% of the paragraphs. Organic readers rarely reach the end of a
+ * guide, so the asks meet them while they are still reading.
+ *
+ * Rendered blocks are newline-separated and top-level paragraphs start
+ * a line, so counting those lines never splits inside a list or table.
+ * Short guides get no inserts, and the two inserts are always at least
+ * four paragraphs apart, never adjacent and never after the last two
+ * paragraphs (the end-of-article prompt already covers the finish).
+ */
+function articleSegments(html: string): ArticleSegment[] {
+  const lines = html.split("\n");
+  const paragraphLines = lines
+    .map((line, index) => (/^<p[\s>]/.test(line) ? index : -1))
+    .filter((index) => index >= 0);
+  const total = paragraphLines.length;
+  if (total < 5) return [{ html }];
+
+  const cuts: { afterLine: number; insert: "newsletter" | "push" }[] = [
+    { afterLine: paragraphLines[1], insert: "newsletter" },
+  ];
+  if (total >= 10) {
+    const pushAfterParagraph = Math.min(total - 2, Math.max(Math.ceil(total * 0.6), 6));
+    cuts.push({ afterLine: paragraphLines[pushAfterParagraph - 1], insert: "push" });
+  }
+
+  const segments: ArticleSegment[] = [];
+  let start = 0;
+  for (const cut of cuts) {
+    segments.push({ html: lines.slice(start, cut.afterLine + 1).join("\n"), insertAfter: cut.insert });
+    start = cut.afterLine + 1;
+  }
+  segments.push({ html: lines.slice(start).join("\n") });
+  return segments;
+}
+
 function PostView({ post }: { post: Post }) {
   const topic = topicByCategory(post.category);
   const author = AUTHORS[post.author];
@@ -172,7 +213,21 @@ function PostView({ post }: { post: Post }) {
             </details>
           )}
 
-          <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+          {articleSegments(post.html).map((segment, index) => (
+            <div key={index}>
+              <div className="prose" dangerouslySetInnerHTML={{ __html: segment.html }} />
+              {segment.insertAfter === "newsletter" && (
+                <div className="my-10 max-w-[68ch]">
+                  <NewsletterInsert source={`in-article-${post.slug}`} />
+                </div>
+              )}
+              {segment.insertAfter === "push" && (
+                <div className="my-10 max-w-[68ch]">
+                  <PushPrompt />
+                </div>
+              )}
+            </div>
+          ))}
 
           {post.calculator && (
             <div className="mt-12">
