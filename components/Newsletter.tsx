@@ -79,3 +79,28 @@ export function NewsletterBand() {
     </section>
   );
 }
+
+/**
+ * In-article newsletter insert, placed after the second paragraph of a
+ * guide. Organic readers who never reach the end of an article still
+ * meet the signup while the guide has their attention. Same card
+ * styling as the sidebar box and PushPrompt.
+ */
+export function NewsletterInsert({ source }: { source: string }) {
+  return (
+    <aside aria-label="Newsletter signup" className="border border-line bg-card p-6">
+      <p className="flex items-center gap-3 text-sm text-ink-2">
+        <span className="marker" aria-hidden /> Free, every week
+      </p>
+      <p className="mt-3 text-lg font-bold leading-snug tracking-[-0.02em]">
+        Get one practical money tip every week.
+      </p>
+      <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
+        One short email with a practical money idea or a new guide. No spam, unsubscribe anytime.
+      </p>
+      <div className="mt-4">
+        <NewsletterForm source={source} />
+      </div>
+    </aside>
+  );
+}

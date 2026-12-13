@@ -24,7 +24,7 @@ type PushState = "checking" | "unsupported" | "unconfigured" | "off" | "on" | "d
  * browser has no push support or the VAPID key is not set yet, the same
  * graceful pattern Sprint 6 uses for unconfigured Supabase.
  */
-export function PushToggle({ compact = false }: { compact?: boolean }) {
+export function PushToggle({ compact = false, onSubscribed }: { compact?: boolean; onSubscribed?: () => void }) {
   const { user } = useAuth();
   const [state, setState] = useState<PushState>("checking");
   const [busy, setBusy] = useState(false);
@@ -96,6 +96,7 @@ export function PushToggle({ compact = false }: { compact?: boolean }) {
       }
       setState("on");
       setMessage("Notifications on. We will tell you when a new guide is published.");
+      onSubscribed?.();
     } catch {
       setMessage("Could not switch notifications on. Please try again.");
     } finally {
