@@ -1,13 +1,14 @@
 ---
 slug: "what-happens-when-a-bank-puts-a-pnd-restriction-on-your-account-in-nigeria"
 title: "What Happens When a Bank Puts a PND Restriction on Your Account in Nigeria"
-description: "Your transfer failed and your money will not move. This guide explains what a PND restriction means in plain words, why a bank places one, what you can and cannot do, and the steps to get it lifted."
+seoTitle: "PND Restriction: Why & How to Remove It"
+description: "Can't transfer or withdraw? A PND (Post No Debit) restriction may be on your bank or OPay account. See why it happens, how to check, and the steps to get it lifted."
 tagline: "A PND does not mean your money is gone. It means the bank has stopped money from leaving your account — and you have the right to know why."
 focusKeyword: "bank PND restriction Nigeria"
 keyTakeaways: ["A PND (Post No Debit) stops money from leaving your account — no transfers, withdrawals or card payments — but money can usually still come in.", "A stricter version, Post No Debit or Credit, stops money coming in as well; ask your bank which one is on your account.", "The most common reason today is a missing or mismatched BVN or NIN, but fraud reports, court orders and law-enforcement instructions can also cause a restriction.", "Only your bank can tell you the exact reason and only your bank can lift it — ask in writing, provide the documents asked for, and keep copies of everything.", "If the bank will not explain or act, complain in writing first, then escalate to the CBN Consumer Protection Department."]
 sources: ["cbn-how-to-complain", "cbn-complaints-page", "cbn-consumer-protection-regs", "cbn-finlit", "nibss", "efcc"]
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-11-24T12:00:00+01:00"
+updated: "2026-12-13T22:00:00+01:00"
 category: "banking"
 author: "benedict"
 tags: ["Banking", "Explainer"]
@@ -85,6 +86,10 @@ Your case may take longer, especially if a fraud report or court order is involv
 ### Is a PND the same as my account being closed?
 
 No. A PND stops money from leaving, but the account is still open and the balance is still yours. A closed account is different — the bank has ended it entirely. If your bank says your account is closed, ask for that in writing, and ask what happens to the money in it.
+
+### How do I check if my OPay account is on PND, and how do I remove it?
+
+The signs are the same as with any bank: transfers and withdrawals fail even though you can see your balance, and money may still come in. OPay is a licensed microfinance bank, so a PND on an OPay account works the same way — only OPay can tell you the exact reason and lift it. Check your app notifications first, then contact OPay support through the app and ask, in writing, whether a Post No Debit restriction is on your account and what document will remove it. The most common fix is completing or correcting your BVN/NIN verification. Never pay anyone who promises to "unlock" your OPay account for a fee, and never share your PIN or OTP.
 
 ### Can money still come into my account during a PND?
 

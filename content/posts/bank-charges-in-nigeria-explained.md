@@ -1,13 +1,13 @@
 ---
 title: "Understanding All the Bank Charges on Your Bank Account in Nigeria"
-seoTitle: "Bank Charges in Nigeria: Fees Explained"
+seoTitle: "Bank Charges in Nigeria: Full Fee List"
 slug: "bank-charges-in-nigeria-explained"
 date: "2026-04-18T23:17:59+01:00"
-updated: "2026-11-19T15:20:00+01:00"
+updated: "2026-12-13T22:00:00+01:00"
 category: "banking"
 tags: ["Explainer"]
 author: "benedict"
-description: "Your bank balance keeps shrinking and you're not sure why. This guide explains every common bank charge in Nigeria — what it is and how to avoid it."
+description: "Transfer fees ₦10–₦50, other-bank ATM ₦100, stamp duty ₦50, SMS and maintenance charges — every common Nigerian bank charge explained, and how to pay less."
 tagline: "Understand the common bank charges on your account in Nigeria, what they mean, and why banks deduct them. Learn which fees are normal, which ones deserve attention, and how to reduce unnecessary charges."
 focusKeyword: "bank charges in Nigeria"
 keyTakeaways: ["Most bank charges in Nigeria are legitimate, but often poorly explained.", "The CBN published revised charges in April 2026 as an exposure draft, not a verified final replacement: check the current CBN circular and your bank tariff before treating draft fees as effective.", "The published 2020 electronic-transfer caps are ₦10, ₦25 and ₦50 by amount band; later confirmed ATM and tax changes apply separately.", "VAT (7.5%) and stamp duty (₦50 on transfers of ₦10,000 or more, generally paid by the sender since January 2026) are government charges, not bank profit.", "Your own bank\u0027s ATM is free; other banks\u0027 ATMs cost ₦100 per ₦20,000 withdrawn, with a disclosed surcharge at off-site machines.", "Unclear or repeated deductions can be disputed through your bank and escalated to the CBN."]

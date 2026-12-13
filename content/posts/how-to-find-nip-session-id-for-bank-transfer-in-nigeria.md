@@ -1,13 +1,14 @@
 ---
 slug: "how-to-find-nip-session-id-for-bank-transfer-in-nigeria"
 title: "How to Find Your NIP Session ID for a Nigerian Bank Transfer"
-description: "Need a NIP session ID to trace a failed or missing Nigerian bank transfer? Learn what it is, where to look and what to ask your bank."
+seoTitle: "Find Your NIP Session ID & Track Transfer"
+description: "Debited but the receiver was not credited? Find your NIP session ID on your receipt, track the transfer, and know exactly what to ask your bank for a trace."
 tagline: "The payment reference on your receipt may not be the full interbank session ID. Keep the clues you have and request a trace."
 focusKeyword: "how to find NIP session ID Nigeria"
 keyTakeaways: ["NIP is the NIBSS Instant Payment system commonly used for Nigerian interbank transfers.","A transaction reference, receipt number and NIP session ID may be different identifiers.","Check your bank's full transaction receipt or ask its official support to provide the payment's NIP session ID.","Never use someone else's purported 'NIBSS lookup' page to enter passwords, BVN, card details or OTPs.","If your account was debited without recipient credit, open a formal trace or failed-transfer complaint."]
 sources: ["nibss-nip","cbn-complaints-page","nibss-payment-failure"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-11-19T17:00:00+01:00"
+updated: "2026-12-13T22:00:00+01:00"
 category: "banking"
 tags: ["NIP","Bank transfer","Troubleshooting"]
 author: "benedict"

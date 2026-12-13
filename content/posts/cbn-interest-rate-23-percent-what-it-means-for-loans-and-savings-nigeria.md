@@ -1,13 +1,13 @@
 ---
 title: "What the CBN Holding Interest Rates at 23% Means for Your Loan and Savings in Nigeria"
-seoTitle: "CBN Interest Rate 23%: What It Means for Loans and Savings in Nigeria"
+seoTitle: "CBN Interest Rate 23%: Loans & Savings"
 slug: "cbn-interest-rate-23-percent-what-it-means-for-loans-and-savings-nigeria"
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-11-24T12:00:00+01:00"
+updated: "2026-12-13T22:00:00+01:00"
 category: "banking"
 tags: ["Banking", "Explainer"]
 author: "benedict"
-description: "The CBN has held its benchmark interest rate at 23%. This guide explains what that means for your savings interest, your loan rate, and what to check at your own bank."
+description: "The CBN held the monetary policy rate (MPR) at 23% in November 2026. See what it means for your savings (6.9% floor), your loan rate, and what to check at your bank."
 tagline: "The Central Bank has kept its benchmark rate at 23%. Your savings floor stays at 6.9% a year, and your loan rate probably will not move either — here is why, and what to do about it."
 focusKeyword: "CBN interest rate 23% Nigeria"
 keyTakeaways: ["The CBN held its benchmark rate, the MPR, at 23% on 24 November 2026 after its 308th Monetary Policy Committee meeting.", "Ordinary savings accounts must pay at least 30% of the MPR, so the savings floor stays at 6.9% a year — ₦34,500 on ₦500,000 left untouched for a year, before deductions.", "Your loan rate is not the MPR. Banks add their own spread, so lending rates sit well above 23% and did not fall immediately after the September cut.", "A rate hold changes nothing by itself. The useful move is to check the actual rate your own bank pays you and the actual total cost of any loan you are considering."]
