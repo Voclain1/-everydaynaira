@@ -507,3 +507,19 @@ Save as `image-inbox/investment-scams-in-nigeria-red-flags.png` · alt text: "A 
 ```
 a Nigerian woman at a market stall pausing with one hand raised while checking her smartphone with a blurred screen before paying, colourful provisions around her, bright daylight, side-on. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## Cooking Gas Price in Nigeria: What a Refill Costs Now, Before Christmas
+
+Save as `image-inbox/cooking-gas-price-nigeria.png` · alt text: "Nigerian woman refilling a cooking gas cylinder at a gas plant"
+
+```
+a Nigerian woman in a colourful ankara dress standing side-on at an outdoor LPG gas refill plant in the morning, watching an attendant fill her tall 12.5kg cooking gas cylinder standing on a platform scale, a filling hose connected to the cylinder valve, large white storage tank and other cylinders softly out of focus behind, no readable signs or price boards. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Christmas Travel in Nigeria: Bus and Flight Fares Are Up, but Train Fares Are Half Price from 17 December
+
+Save as `image-inbox/christmas-travel-fares-nigeria-2026.png` · alt text: "Nigerian family with travel bags walking to a train at a station"
+
+```
+wide platform view at a modern Nigerian train station, a family walking with rolling suitcases toward a waiting green and white train, other travellers with bags softly out of focus, long station canopy and bright daylight, no readable signs or destination boards. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```

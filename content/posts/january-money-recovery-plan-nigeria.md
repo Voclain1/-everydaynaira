@@ -15,7 +15,7 @@ image: "/images/posts/january-money-recovery-plan-nigeria.webp"
 imageAlt: "A Nigerian parent at a kitchen table in January sorting school bills, rent notes and transport money"
 ---
 
-December was sweet. Christmas rice, new clothes for the children, transport to the village, small gifts here and there. Now January has come with its own bills, and January does not smile.
+December was sweet. Christmas rice, new clothes for the children, transport to the village (see what [Christmas travel fares](/christmas-travel-fares-nigeria-2026/) did this year), small gifts here and there. Now January has come with its own bills, and January does not smile.
 
 School is resuming. Rent may be due. Transport to work starts again every single day. If your account is looking thin, you are not alone — but panic will not pay any bill. What you need is a recovery plan: a clear list, the right order of payment, and a few careful weeks. This guide shows how. For the December side of the story, read [how to plan December holiday spending on a Nigerian salary](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) before next Christmas comes.
 
@@ -46,7 +46,7 @@ Not every bill has the same weight. Pay in this order:
 1. **School fees and rent with hard deadlines.** A child sent home from school or a landlord at your door creates bigger trouble. If you cannot pay in full, pay part and agree the rest — see Step 3.
 2. **Transport to work.** If you cannot get to work, you cannot earn. Protect the money that keeps income coming. Our guide on [how to budget transport costs in Lagos on a salary](/how-to-budget-transport-costs-in-lagos-on-a-salary/) helps you plan this properly.
 3. **Food and basic household needs.** Cook at home, buy in bulk where it is cheaper, and keep meals simple for a few weeks.
-4. **Bills that keep the home running.** Light, water, cooking gas and a small amount of data for work and school messages.
+4. **Bills that keep the home running.** Light, water, cooking gas and a small amount of data for work and school messages. Cooking gas rose again in December — our guide to the [cooking gas price in Nigeria](/cooking-gas-price-nigeria/) shows what a refill costs now.
 5. **Everything else.** New clothes, eating out, parties, upgrades and soft life spending wait until the recovery is done.
 
 This order is not about shame. It is about keeping your family housed, your children in school and your job safe while money is tight.
