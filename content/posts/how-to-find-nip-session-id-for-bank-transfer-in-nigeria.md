@@ -8,7 +8,7 @@ focusKeyword: "how to find NIP session ID Nigeria"
 keyTakeaways: ["NIP is the NIBSS Instant Payment system commonly used for Nigerian interbank transfers.","A transaction reference, receipt number and NIP session ID may be different identifiers.","Check your bank's full transaction receipt or ask its official support to provide the payment's NIP session ID.","Never use someone else's purported 'NIBSS lookup' page to enter passwords, BVN, card details or OTPs.","If your account was debited without recipient credit, open a formal trace or failed-transfer complaint."]
 sources: ["nibss-nip","cbn-complaints-page","nibss-payment-failure"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-12-13T22:00:00+01:00"
+updated: "2026-12-15T22:00:00+01:00"
 category: "banking"
 tags: ["NIP","Bank transfer","Troubleshooting"]
 author: "benedict"
@@ -21,6 +21,22 @@ A seller says the bank transfer never arrived. Your app shows *successful*. Cust
 **NIP** means **NIBSS Instant Payment**, an account-based real-time transfer service operated by the Nigeria Inter-Bank Settlement System. A transaction passing through this system can have technical identifiers used to reconcile sending and receiving institutions. The [NIBSS description of NIP](https://nibss-plc.com.ng/nibss-instant-payment/) explains the service, but your own bank determines what identifiers its app or receipt actually displays.
 
 This guide is about **finding the trace identifier**, not guessing whether the transfer failed. For the dispute procedure, read [transfer failed but account debited](/bank-transfer-failed-but-debited-in-nigeria/).
+
+## What is a session ID in bank transfer?
+
+Think of a session ID as the tracking number for your transfer. When money moves from your bank to another bank, the payment gets its own ID so both banks can find that exact transfer later — the same way a waybill number lets a courier find your parcel.
+
+You normally never need it. You only hear about it when something goes wrong: you were debited, the other person says nothing arrived, and support asks, "What is the session ID?" That is the number they use to trace your money between the two banks. If your receipt does not show it, your bank can give it to you — the steps are below.
+
+### What does NIP mean in banking?
+
+NIP stands for **NIBSS Instant Payment**. NIBSS is the company that connects Nigerian banks to each other, and NIP is the system most instant transfers between banks travel on. So when you send money from, say, your GTB account to someone's OPay or Access account and it lands in seconds, it most likely went through NIP. The session ID is simply that transfer's tracking number on the NIP system.
+
+### What is "NIP inward mirror account" on my statement?
+
+You may see a narration like this on your bank statement or alert history and wonder whose account that is. Honest answer: banks label statement narrations in their own way, and we could not find an official public definition of that exact label — so we will not guess one for you.
+
+What you can take from it: "inward" points to money coming in, and the narration is your bank's internal label for how the credit was recorded, not a person who sent you money. If you need to know who sent it, or you are tracing a transfer that has not landed, ask your bank for the sender's details and the session ID for that transaction. Those are the details that actually help; the narration alone does not.
 
 ## First, don't confuse these numbers
 

@@ -7,7 +7,7 @@ focusKeyword: "FGN savings bond explained"
 keyTakeaways: ["The FGN Savings Bond is Federal Government debt sold in monthly offers, usually in 2-year and 3-year tenors.", "The December 2026 offer set a ₦5,000 minimum, in multiples of ₦1,000, up to a ₦50,000,000 maximum.", "Interest, called the coupon, is paid quarterly, and the principal is repaid in one bullet payment at maturity.", "The December 2026 offer states the income is exempt for tax purposes under section 162(1)(n) of the Nigeria Tax Act, 2025.", "Rates change with each monthly offer, and selling early on the exchange can give you more or less than you paid."]
 sources: ["dmo-fgn-savings-bond-december-2026", "dmo-subscription-portal-faq", "dmo-circulars-and-releases", "ngx-fgn-savings-bond-november-2026-listing"]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-15T22:00:00+01:00"
 category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
@@ -16,6 +16,16 @@ imageAlt: "A Nigerian man at a bright office desk checking his laptop beside a s
 ---
 
 The FGN Savings Bond lets you lend to the Federal Government from ₦5,000. This guide explains the minimum, interest, tax and how to buy, using the Debt Management Office (DMO) December 2026 offer as a dated example. For the shorter option, read [treasury bills in Nigeria explained](/treasury-bills-in-nigeria-explained/).
+
+## FGN Savings Bond this month: the latest offer (checked 15 December 2026)
+
+Here is where things stand right now, so you do not chase an offer that has already closed:
+
+- The **December 2026 offer closed on 11 December 2026**. It paid **13.905% per year on the 2-year bond** (due 16 December 2028) and **14.905% per year on the 3-year bond** (due 16 December 2029), with settlement on 16 December 2026. Those figures are from the DMO's December 2026 offer document.
+- As at **15 December 2026**, the DMO had not yet published the next monthly offer on its [circulars and releases page](https://dmo.gov.ng/news-and-events/circulars-releases), so there are no January 2027 rates to quote you yet. Anyone quoting you a "January rate" today is guessing.
+- Offers usually open early in the month and stay open for only a few days. If you want in on the next one, check the DMO page in the first week of January, read the offer document yourself, and subscribe through the DMO platform or a listed distribution agent.
+
+We update this section each month when the DMO publishes a new offer, with the date checked, so you can always see whether the figures here are current or last month's.
 
 ## What is the FGN Savings Bond?
 
