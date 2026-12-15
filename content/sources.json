@@ -569,5 +569,17 @@
       "publisher": "ThisDay",
       "title": "FG Approves 50% Rail Fare Cut For Christmas, New Year",
       "url": "https://thisday.com.ng/fg-approves-50-rail-fare-cut-for-christmas-new-year/"
+  },
+  "businessday-nbs-inflation-november-2026": {
+      "date": "15 December 2026",
+      "publisher": "National Bureau of Statistics via BusinessDay",
+      "title": "Food inflation rises to 17.94% as monthly prices rebound in November",
+      "url": "https://businessday.ng/news-2/article/food-inflation-rises-to-17-94-as-monthly-prices-rebound-in-november/"
+  },
+  "reuters-nigeria-inflation-november-2026": {
+      "date": "15 December 2026",
+      "publisher": "Reuters via ATN Africa",
+      "title": "Nigeria inflation eases to 13.92% in November as monthly pace quickens",
+      "url": "https://atnafrica.com/news/8234"
   }
 }

@@ -523,3 +523,11 @@ Save as `image-inbox/christmas-travel-fares-nigeria-2026.png` · alt text: "Nige
 ```
 wide platform view at a modern Nigerian train station, a family walking with rolling suitcases toward a waiting green and white train, other travellers with bags softly out of focus, long station canopy and bright daylight, no readable signs or destination boards. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## Nigeria Inflation in November 2026: Prices Are Rising More Slowly — So Why Is Food Still Costly?
+
+Save as `image-inbox/nigeria-inflation-november-2026.png` · alt text: "Nigerian market woman weighing tomatoes for a customer at an open-air market stall"
+
+```
+a Nigerian market woman weighing tomatoes on a scale for a customer at an open-air market stall, baskets of tomatoes and a basket of rice beside her, colourful market stalls softly out of focus behind, morning light, no readable signs or price boards. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
