@@ -7,7 +7,7 @@ focusKeyword: "how to save for school fees in Nigeria every term"
 keyTakeaways: ["Calculate the full next-term cost, including known levies, books, uniforms and transport.","Subtract money already saved, then divide by actual paydays left before fees are due.","Keep school-fee savings separate from emergency and annual-rent reserves.","Use conservative income assumptions for trading or freelance income.","If there is a shortfall, discuss documented instalment options with the school early before choosing costly credit."]
 sources: ["cbn-finlit","efina-a2f-2023"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-11-19T17:00:00+01:00"
+updated: "2026-12-15T22:00:00+01:00"
 category: "savings"
 tags: ["School fees","Saving","Family budget"]
 author: "benedict"
@@ -20,6 +20,19 @@ A school term starts in eight weeks. The fee invoice says ₦120,000, but you al
 The practical answer is to **work backwards from the school’s payment date**. School fees are predictable expenses, not genuine emergencies, even when the amount changes from term to term.
 
 Every naira figure below is a **planning example**, not an estimate of average school fees across Nigeria. Use your school's latest invoice and your own household records.
+
+## Save for school fees in Nigeria: your January school fees plan
+
+If you are reading this in December, January term is closer than it feels. Christmas spending is loud, then school resumes and the invoice is suddenly due. That is exactly how school fees catch good parents off guard — not because the amount is a surprise, but because December ate the money meant for it.
+
+So let us make your school fees plan now, while you can still do something about it:
+
+1. **Ask the school for the January total this week.** Tuition, levies, books, uniforms, transport — the full figure, not just tuition.
+2. **Count the paydays you truly have left.** Maybe your December salary and one January payment. Be honest; do not count money that may not come.
+3. **Move the school fees money aside first.** Before Christmas shopping, not after. What is left after shopping is rarely enough.
+4. **Divide what is left to save by those paydays.** That is your amount per payday, using the formula below.
+
+Want the maths done for you? Put your target and your deadline into our [savings goal calculator](/tools/savings-goal-calculator/) and it will show you what to put aside each time money comes in.
 
 ## Work out the full next-term target
 
@@ -110,6 +123,14 @@ Ask whether advance payments are accepted, how they are recorded and whether you
 ### Should I buy uniforms before the new term?
 
 Only after the school confirms current requirements and sizes. Buying the wrong thing early is not a saving.
+
+### How do I save for school fees in Nigeria if January is already close?
+
+Start with what you have, even if it is small. Confirm the full January total with the school, count your real paydays before resumption, and save a fixed amount from each one. If the gap is still too big, talk to the school early about paying in instalments — schools are far more flexible before the deadline than after it.
+
+### What is a school fees plan?
+
+It is simply your written plan for the next term: the full amount due, the date it is due, how much you have saved already, and how much you will put aside from every payday until then. No special account needed — just numbers you can see and follow.
 
 ### Are school fees the same as an emergency?
 

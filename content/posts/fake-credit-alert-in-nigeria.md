@@ -7,7 +7,7 @@ focusKeyword: "fake credit alert Nigeria how to confirm"
 keyTakeaways: ["An SMS alert or transfer screenshot can be faked; neither is proof of payment.", "Only money showing in your own bank app, USSD balance, or statement counts.", "Check the amount, sender name, account, and new balance before you release anything.", "Ask for the session ID or reference if a real transfer seems delayed.", "If you are caught, keep evidence and report to your bank and the police fast."]
 sources: [{publisher: "Pulse Nigeria", title: "How to Detect Fake Bank Alerts in Nigeria (Don't Get Scammed)", url: "https://www.pulse.ng/story/fake-bank-alerts-2025070711330123130"}, {publisher: "The Gazette", title: "Fake Bank Alerts in Nigeria: How to Spot and Protect", url: "https://thegazette.ng/fake-bank-alerts-nigeria/"}, {publisher: "Central Bank of Nigeria", title: "Complaint Lodgment", url: "https://www.cbn.gov.ng/FinInc/FinLit/LodgeComplaint.html"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-15T22:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "How-To Guide"]
@@ -57,6 +57,20 @@ Know your balance before the sale where you can. If your balance was ₦40,000 a
 **If nothing shows yet:** Stay calm and polite. Real transfers can sometimes be delayed. Say: "It has not shown on my side yet. Let me keep your goods aside while we wait a few minutes." Ask the customer for the session ID or transaction reference from their receipt. That reference helps banks trace a transfer. Our guide explains [how to find the NIP session ID for a bank transfer in Nigeria](/how-to-find-nip-session-id-for-bank-transfer-in-nigeria/). If the sender was debited but you were not credited, this guide on [bank transfer failed but debited in Nigeria](/bank-transfer-failed-but-debited-in-nigeria/) explains the next steps.
 
 A real customer can wait a few minutes. A scammer usually cannot, because waiting exposes the trick.
+
+## Alert from a sender name you don't recognise
+
+Sometimes the alert looks almost right — but the sender name is one you have never seen before. It is not your bank's usual alert name, and it is not the customer either. It might look like a business name, a payment company, or just something strange.
+
+Do not talk yourself into trusting it. A sender name on a text message is easy to copy or make up, and a real payment does not become real because the name looks official. Treat an alert from a name you don't recognise exactly like any other alert: it is a claim, not proof.
+
+Here is what to do:
+
+1. **Open your own banking app yourself** — not any link in the message — and check your balance and recent transactions.
+2. **Look for the money, not the name.** Has your balance truly gone up by the exact amount? Does the credit show the customer as the sender?
+3. **If nothing shows, nothing has entered.** Keep your goods, stay polite, and ask the customer to wait while you check again, or to share the session ID from their receipt so the banks can trace it.
+
+Real alerts from your bank also come in a pattern you know: the same sender name, in the same message thread as your past alerts. If this one sits in a different thread or the name is slightly different from your bank's usual one, slow down and check your account before anything leaves your hand.
 
 ## Warning signs to slow down
 
@@ -116,6 +130,10 @@ Not yet. A screenshot can be edited, old, or from a transfer that later failed. 
 ### What if the transfer is truly delayed?
 
 Ask the customer to wait, keep the goods aside, and get the session ID or transaction reference. Check again after a short wait. If the sender was debited and you were not credited, both sides should contact their banks with the reference.
+
+### The alert came from a sender name I don't recognise. Should I trust it?
+
+No — not on its own. Sender names on text messages can be copied or invented, so an unfamiliar or official-looking name proves nothing. Open your banking app yourself and confirm the money is in your account, with the right amount and sender, before you release goods or cash.
 
 ### How can I tell from the alert itself that it is fake?
 
