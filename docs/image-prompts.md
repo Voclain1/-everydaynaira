@@ -531,3 +531,27 @@ Save as `image-inbox/nigeria-inflation-november-2026.png` · alt text: "Nigerian
 ```
 a Nigerian market woman weighing tomatoes on a scale for a customer at an open-air market stall, baskets of tomatoes and a basket of rice beside her, colourful market stalls softly out of focus behind, morning light, no readable signs or price boards. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## Senate Orders CBN to Audit 2 Years of Bank Charges — Will You Get a Refund?
+
+Save as `image-inbox/bank-charges-audit-cbn-refund-nigeria.png` · alt text: "Nigerian man checking bank deductions on his phone at home"
+
+```
+a Nigerian man in a plain shirt sitting at a small table at home in soft window light, looking at his phone with a puzzled expression, a bank card and a notebook beside him, phone screen not readable, calm domestic background softly out of focus, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Christmas Giveaway Scams in Nigeria: The Messages to Ignore This December
+
+Save as `image-inbox/christmas-giveaway-scams-nigeria.png` · alt text: "Nigerian woman looking suspiciously at a giveaway message on her phone"
+
+```
+a Nigerian woman in a colourful dress at home with subtle Christmas decorations softly out of focus behind her, holding her phone at arm's length and looking at it with suspicion, screen not readable, warm evening light, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Christmas Food Prices in Nigeria 2026: Rice, Garri and Chicken Cost More — Here Is the Market Maths
+
+Save as `image-inbox/christmas-food-prices-nigeria-2026.png` · alt text: "Nigerian woman pricing bags of rice at a busy Lagos market stall"
+
+```
+a Nigerian woman in ankara with a head tie standing at a busy open-air Lagos market stall stacked with large plain sacks of rice and garri, talking with the trader while holding a woven shopping bag, baskets of tomatoes and peppers nearby, bright morning light, no readable signs, price boards or brand names on sacks. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```

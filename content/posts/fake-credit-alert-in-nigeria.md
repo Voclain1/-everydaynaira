@@ -143,6 +143,8 @@ You often cannot, and that is the point. Wrong sender names, missing references,
 
 Save all evidence, report to your bank through official channels, and file a police report the same day if you can. Speed helps tracing, even though recovery is not guaranteed.
 
+December brings another trap: fake Christmas giveaways using bank and fintech names. Read [Christmas giveaway scams to ignore](/christmas-giveaway-scams-nigeria/) before you tap any free-money link.
+
 ## The bottom line
 
 A credit alert is only a claim until the money shows in your own account. Check the amount, sender, account, and new balance in your app or by USSD before you release goods or cash. If it has not entered, it has not entered — no matter how real the beep sounded.

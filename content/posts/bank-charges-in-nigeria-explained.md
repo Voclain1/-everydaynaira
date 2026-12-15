@@ -223,6 +223,8 @@ If your bank cannot explain the deduction or confirms that it was applied in err
 **Step 5: Escalate to the CBN if your bank does not resolve it**
 The Central Bank of Nigeria has a Consumer Protection Department that handles unresolved banking complaints. Email [cpd@cbn.gov.ng](mailto:cpd@cbn.gov.ng) or write to any CBN branch, attaching your bank's complaint reference number. The CBN expects you to give your bank about two weeks first. This is your right as a bank customer.
 
+One update to watch: in December 2026 the Senate ordered the CBN to audit two years of bank charges. See [will you get a refund from the bank charges audit?](/bank-charges-audit-cbn-refund-nigeria/) for what was ordered and what to do now.
+
 ## Conclusion
 
 The charges on your bank account are real, but they are not mysterious once you understand what each one is for. Transfer fees, VAT, stamp duty, SMS alerts, ATM charges, account maintenance — each has an explanation, and most are either regulated or disclosed somewhere in your bank's fee schedule.
