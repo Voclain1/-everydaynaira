@@ -22,7 +22,7 @@ That is what a bank restriction feels like. Nobody called to explain. This guide
 
 ## PND meaning in banking: what is PND?
 
-PND means Post No Debit. In plain words, PND in banking means the bank has placed an instruction on your account that stops money from leaving it. It is a bank instruction that stops money from leaving an account. "Debit" is just the bank's word for money going out. So a Post No Debit means: no money goes out.
+PND means Post No Debit. In plain words, PND in banking means your bank has put a block on your account so money cannot leave it. "Debit" is just the bank's word for money going out. So Post No Debit simply means: no money goes out.
 
 While a PND is on your account, you usually cannot send a transfer, withdraw cash, pay with your card, or pay a bill from that account. But in most cases, money can still come in. Your salary can still land. A friend can still send you money. You can still open the app and see your balance. That is the main difference between a PND and a full account freeze.
 
@@ -85,15 +85,15 @@ Your case may take longer, especially if a fraud report or court order is involv
 
 ### What does PND mean in banking?
 
-PND means Post No Debit. It is an instruction on your bank account that stops money from going out — no transfers, no ATM withdrawals, no card payments. In most cases money can still come in, unless the restriction is Post No Debit or Credit, which stops money coming in as well.
+PND means Post No Debit. Think of it as a lock on money going out of your account — no transfers, no ATM withdrawals, no card payments. Money can usually still come in. The exception is Post No Debit or Credit, which blocks money coming in too.
 
 ### What is a post no debit restriction?
 
-It is the same thing as a PND. "Post no debit" is the full name; PND is the short form banks use. If your bank or app says your account has a post no debit restriction, it means debits (money going out) are blocked until the bank lifts it.
+It is the same thing as a PND. "Post no debit" is the full name, and PND is the short form your bank uses. So if your app says you have a post no debit restriction, it means money cannot go out of your account until the bank removes the block.
 
 ### My app says "debit restricted" — is that a PND?
 
-Usually, yes. "Debit restricted" is how many banking apps describe a Post No Debit restriction: your balance is there, but you cannot send or withdraw money. Ask your bank to confirm the exact restriction and the reason, in writing.
+Usually, yes. "Debit restricted" is how many banking apps describe a Post No Debit restriction. Your balance is sitting there, but you cannot send or withdraw it — frustrating, we know. Ask your bank to confirm exactly what restriction is on your account and why, and get the answer in writing.
 
 
 ### Is a PND the same as my account being closed?

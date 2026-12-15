@@ -25,10 +25,10 @@ Here is how to document a complaint, contact the right institution and decide wh
 
 If you only came for the contact details, here they are:
 
-- **CBN complaint email:** **cpd@cbn.gov.ng** — the Consumer Protection Department address the CBN publishes for complaint escalation.
-- **CBN complaint portal:** the official [CBN Consumer Complaints Management System portal](https://complaintsportal.cbn.gov.ng/), where you can submit and track a complaint online.
+- **CBN complaint email:** **cpd@cbn.gov.ng** — this is the Consumer Protection Department address the CBN gives out for complaints it needs to look into.
+- **CBN complaint portal:** the official [CBN Consumer Complaints Management System portal](https://complaintsportal.cbn.gov.ng/). You can send your complaint there and follow it up online.
 
-One important step first: complain to your own bank before you escalate to the CBN, and keep the complaint reference number your bank gives you. The CBN generally expects you to give your bank about two weeks to resolve an ordinary complaint. The steps below show how to do this properly so your escalation carries weight. Never include your PIN, password or OTP in any complaint.
+But wait — one step comes first. Complain to your own bank before you go to the CBN, and keep the reference number your bank gives you. The CBN generally expects you to give your bank about two weeks to sort out an ordinary complaint. The steps below show you how to do it well, so that if you do need the CBN, your complaint lands with real weight. And please, never put your PIN, password or OTP in any complaint.
 
 ## Before you report a bank to the CBN
 
