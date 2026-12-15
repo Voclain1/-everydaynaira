@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { PushToggle } from "@/components/PushToggle";
-import { CONSENT_EVENT, getConsent } from "@/components/CookieConsent";
+import { CONSENT_EVENT, SETTINGS_EVENT } from "@/components/CookieConsent";
 
 const DISMISSED_KEY = "everydaynaira-push-popup-dismissed";
 const SUBSCRIBED_KEY = "everydaynaira-push-popup-subscribed";
@@ -12,6 +12,16 @@ const VAPID_PUBLIC_KEY = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY ?? "";
 const SHOW_DELAY_MS = 45_000;
 /** A dismissal buys a week of quiet, not a permanent ban. */
 const COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000;
+
+/**
+ * Height of the cookie banner if it is on screen, else 0. The popup sits
+ * above it by this much so both stay fully usable — the banner's buttons
+ * are never covered, and ignoring the banner no longer hides the popup.
+ */
+function cookieBannerHeight(): number {
+  const banner = document.querySelector('[aria-label="Cookie consent"]');
+  return banner ? banner.getBoundingClientRect().height : 0;
+}
 
 async function isEligible(): Promise<boolean> {
   if (window.localStorage.getItem(SUBSCRIBED_KEY)) return false;
@@ -40,13 +50,17 @@ async function isEligible(): Promise<boolean> {
  * — dismissed means a 7-day cooldown, subscribed (or already subscribed,
  * or notifications denied) means it never shows again.
  *
- * It never stacks on the other fixed prompts: it waits until the cookie
- * consent choice has been made (the 45s clock still runs from arrival),
- * and if the install prompt is on screen it retries shortly after.
- * Fixed positioning, so showing or dismissing it shifts no content.
+ * It never covers the other fixed prompts: if the cookie banner is still
+ * unsettled at 45s the popup shows above it (bottom offset by the
+ * banner's height) instead of giving up — first-time readers who ignore
+ * the banner are exactly who enforcement must reach, and the cookie
+ * choice stays visible and clickable underneath. If the install prompt
+ * is on screen it retries shortly after. Fixed positioning, so showing
+ * or dismissing it shifts no content.
  */
 export function PushPopup() {
   const [visible, setVisible] = useState(false);
+  const [bannerOffset, setBannerOffset] = useState(0);
   const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -55,33 +69,53 @@ export function PushPopup() {
     const startedAt = Date.now();
 
     const maybeShow = async () => {
-      if (cancelled || !getConsent()) return;
+      if (cancelled) return;
       // Don't stack on the install prompt; check again shortly.
       if (document.querySelector('[aria-label="Install EverydayNaira"]')) {
         timers.push(setTimeout(() => void maybeShow(), 15_000));
         return;
       }
-      if ((await isEligible()) && !cancelled) setVisible(true);
+      if ((await isEligible()) && !cancelled) {
+        setBannerOffset(cookieBannerHeight());
+        setVisible(true);
+      }
     };
 
     timers.push(setTimeout(() => void maybeShow(), SHOW_DELAY_MS));
-    // If the reader settles the cookie banner after the 45s mark, show
-    // soon after; if they settle it early, the original timer still
-    // governs, so the popup never arrives before ~45s on site.
+    // Settling the cookie banner removes it, so a visible popup drops
+    // back to its normal spot. The 45s timer governs showing either
+    // way, so the popup never arrives before ~45s on site; consent
+    // after the mark needs no action because the popup is already up
+    // (or already answered).
     const onConsent = () => {
       const remaining = SHOW_DELAY_MS - (Date.now() - startedAt);
-      if (remaining <= 0) timers.push(setTimeout(() => void maybeShow(), 5_000));
+      if (remaining > 0) return;
+      timers.push(setTimeout(() => setBannerOffset(cookieBannerHeight()), 50));
+    };
+    // Re-opening cookie settings brings the banner back; lift a visible
+    // popup above it again the same way.
+    const onSettings = () => {
+      timers.push(setTimeout(() => setBannerOffset(cookieBannerHeight()), 50));
     };
     window.addEventListener(CONSENT_EVENT, onConsent);
+    window.addEventListener(SETTINGS_EVENT, onSettings);
     return () => {
       cancelled = true;
       timers.forEach(clearTimeout);
       window.removeEventListener(CONSENT_EVENT, onConsent);
+      window.removeEventListener(SETTINGS_EVENT, onSettings);
     };
   }, []);
 
   useEffect(() => {
     if (visible) dialogRef.current?.focus();
+  }, [visible]);
+
+  useEffect(() => {
+    if (!visible) return;
+    const onResize = () => setBannerOffset(cookieBannerHeight());
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
   }, [visible]);
 
   const dismiss = () => {
@@ -114,6 +148,7 @@ export function PushPopup() {
       aria-modal="false"
       aria-labelledby="push-popup-title"
       tabIndex={-1}
+      style={bannerOffset > 0 ? { bottom: bannerOffset + 12 } : undefined}
       className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-ink bg-card p-6 outline-none sm:inset-x-auto sm:bottom-6 sm:right-6 sm:w-[22rem] sm:border-2"
     >
       <button
