@@ -7,7 +7,7 @@ focusKeyword: "how to report a bank to CBN in Nigeria"
 keyTakeaways: ["Raise the complaint with your bank or regulated provider first; keep its reference number and proof.","The CBN generally directs customers to allow about two weeks for ordinary complaint resolution, subject to issue-specific timelines.","Send a clear evidence-backed escalation to the CBN Consumer Protection Department or use its official complaint portal.","Never disclose your PIN, password or OTP when making a complaint.","Specify the exact remedy you are requesting: refund, correction, explanation or release of a wrongful restriction."]
 sources: ["cbn-complaints-page","cbn-how-to-complain","cbn-consumer-protection-regs","cbn-complaints-portal"]
 date: "2026-11-19T16:47:00+01:00"
-updated: "2026-11-19T16:47:00+01:00"
+updated: "2026-12-15T22:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
 author: "benedict"
@@ -20,6 +20,15 @@ A bank keeps telling you the same thing: *Please wait for feedback.* You have wa
 You do not have to keep starting from zero. There is a formal complaint route for customers of financial institutions regulated by the Central Bank of Nigeria (CBN).
 
 Here is how to document a complaint, contact the right institution and decide whether it is time to take the matter to the regulator. This article is about **complaint handling**, not an assurance that every disputed transaction must be refunded.
+
+## CBN complaint email and portal — the contact details
+
+If you only came for the contact details, here they are:
+
+- **CBN complaint email:** **cpd@cbn.gov.ng** — this is the Consumer Protection Department address the CBN gives out for complaints it needs to look into.
+- **CBN complaint portal:** the official [CBN Consumer Complaints Management System portal](https://complaintsportal.cbn.gov.ng/). You can send your complaint there and follow it up online.
+
+But wait — one step comes first. Complain to your own bank before you go to the CBN, and keep the reference number your bank gives you. The CBN generally expects you to give your bank about two weeks to sort out an ordinary complaint. The steps below show you how to do it well, so that if you do need the CBN, your complaint lands with real weight. And please, never put your PIN, password or OTP in any complaint.
 
 ## Before you report a bank to the CBN
 

@@ -3,7 +3,7 @@ title: "Understanding All the Bank Charges on Your Bank Account in Nigeria"
 seoTitle: "Bank Charges in Nigeria: Full Fee List"
 slug: "bank-charges-in-nigeria-explained"
 date: "2026-04-18T23:17:59+01:00"
-updated: "2026-12-13T22:00:00+01:00"
+updated: "2026-12-15T22:00:00+01:00"
 category: "banking"
 tags: ["Explainer"]
 author: "benedict"
@@ -30,6 +30,26 @@ This guide breaks down the common charges that reduce your bank balance in Niger
 If the debit relates to a transfer that never arrived, start with [failed transfers and reversal steps](/bank-transfer-failed-but-debited-in-nigeria/). For small recurring message deductions, use the dedicated [SMS alert charges guide](/sms-alert-charges-in-nigeria/), and for unresolved bank complaints follow [the CBN escalation checklist](/how-to-report-a-bank-to-cbn-in-nigeria/).
 
 Nigerian banks are permitted to charge you for several services — including transfers, ATM withdrawals at other banks, card issuance, SMS alerts, and current account maintenance. These charges are partly regulated by the Central Bank of Nigeria (CBN) and partly determined by individual bank policies. VAT is added on top of most service charges. Some deductions are normal. Others need a closer look. You have the right to ask questions and dispute unexplained charges.
+
+## Bank charges at a glance (checked December 2026)
+
+Here is the quick version, so you can check any deduction on your account in seconds:
+
+| Charge | What you pay | Notes |
+| --- | --- | --- |
+| Transfer to another bank (app/USSD) | Up to ₦10 (≤₦5,000), ₦25 (₦5,001–₦50,000), ₦50 (above ₦50,000) | The most your bank should charge, per the 2020 CBN Guide; sending to the same bank is generally free |
+| Stamp duty on transfers | ₦50 on transfers of ₦10,000 or more | Government charge, paid by the sender since January 2026 |
+| ATM — your own bank | Free | Branch or off-site |
+| ATM — another bank | ₦100 per ₦20,000 withdrawn | Machines outside a bank branch can add an extra charge of up to ₦500 — they must tell you first |
+| Card maintenance — current account | No regular fee | Naira cards, 2020 CBN Guide |
+| Card maintenance — savings account | Up to ₦50 quarterly | Naira cards, 2020 CBN Guide |
+| New, replaced or renewed naira card | ₦1,000 one-off | 2020 CBN Guide; ask your bank if this has changed |
+| SMS alerts | A small charge per message, to cover the bank's cost | Email alerts are free under the 2020 guide |
+| Account maintenance — current account | Up to ₦1 per ₦1,000 on certain debits | Savings accounts don't pay this one |
+| USSD banking session | ₦6.98 per session (up to 120 seconds) | Deducted from airtime since 3 June 2025 |
+| VAT on bank fees | 7.5% of the bank's fee | Government tax — the bank just collects it |
+
+**What about statements, business accounts and student accounts?** There is no single fixed price we can honestly give you for bank statements, business-account fees or student-account maintenance — each bank sets its own, and it depends on your account package. So ask your bank for its current price list (they call it a tariff sheet), and challenge any deduction you cannot find on it. One more thing: you may have seen new charge figures from a CBN document in April 2026. That was only a draft for discussion, and we have not seen proof it became final. That is why the table above sticks to the published 2020 limits, plus the later changes that were confirmed. We explain each charge properly below.
 
 ## Common bank charges in Nigeria and what they mean
 
