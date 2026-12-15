@@ -68,7 +68,7 @@ But not every seller will add the full ₦100, and not all of them will add it o
 
 **5. Make the gas last.** Cover your pot when you cook — food cooks faster and uses less gas. Use a pressure cooker for beans and tough meat if you have one. Do not leave the burner on high when the food is already boiling. Small habits like these can save you one refill in a month.
 
-**6. Plan it inside your December budget.** Gas is now a big bill, like transport and food. Put it inside your plan before the money finishes. Our guide on [planning December spending](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) and the [January Money Recovery Plan](/january-money-recovery-plan-nigeria/) will help you arrange it, and the free [budget calculator](/tools/budget-calculator/) can show you where the money is going.
+**6. Plan it inside your December budget.** Gas is now a big bill, like transport and food. Put it inside your plan before the money finishes. Our guide on [November inflation and food prices](/nigeria-inflation-november-2026/), [planning December spending](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) and the [January Money Recovery Plan](/january-money-recovery-plan-nigeria/) will help you arrange it, and the free [budget calculator](/tools/budget-calculator/) can show you where the money is going.
 
 ## The bottom line
 

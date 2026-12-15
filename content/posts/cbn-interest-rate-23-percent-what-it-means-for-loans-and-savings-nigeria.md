@@ -58,7 +58,7 @@ First, your bank may pay more than the floor. The 6.9% is a minimum, not a fixed
 
 Second, interest is paid before deductions. [Bank charges](/bank-charges-in-nigeria-explained/) and small fees such as [SMS alert charges](/sms-alert-charges-in-nigeria/) come out of the same account your interest goes into, and on a small balance they can eat a noticeable share of it.
 
-Third, inflation. Headline inflation was 14.06% in October 2026, down from 14.63% in September and 15.39% in August, according to the National Bureau of Statistics. Money earning 6.9% is growing in naira but shrinking in what it can buy — roughly 7 percentage points behind inflation over the year. That is not a reason to stop saving, but do not treat a savings account as an investment. Its job is safety and access.
+Third, inflation. Headline inflation was 14.06% in October 2026, down from 14.63% in September and 15.39% in August, according to the National Bureau of Statistics — see [what November inflation means for your market list](/nigeria-inflation-november-2026/). Money earning 6.9% is growing in naira but shrinking in what it can buy — roughly 7 percentage points behind inflation over the year. That is not a reason to stop saving, but do not treat a savings account as an investment. Its job is safety and access.
 
 ## What it means for your loan
 
