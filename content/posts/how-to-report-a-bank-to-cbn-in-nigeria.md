@@ -125,6 +125,8 @@ Keep a single timeline of updates. When the bank contacts you with an offer or e
 - **Sensitive credentials in an email:** no genuine complaint needs your OTP or password.
 - **Submitting through imitation websites:** check the URL character by character.
 
+Related: the Senate has ordered a CBN audit of two years of bank charges — see [what the audit means for refunds](/bank-charges-audit-cbn-refund-nigeria/) before you complain.
+
 ## Frequently asked questions
 
 ### Can I complain directly to the CBN without contacting my bank?

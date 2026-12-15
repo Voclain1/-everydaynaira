@@ -86,6 +86,8 @@ Will the CBN cut the rate soon? The falling headline rate gives them room, but t
 
 **5. Keep some money working.** If you have savings sitting idle, ask what interest it is earning. Money that earns far below 13.92% is shrinking in real terms.
 
+And in the market right now? See [Christmas food prices in Nigeria 2026](/christmas-food-prices-nigeria-2026/) — rice and garri jumped in December even as inflation eased.
+
 ## The bottom line
 
 Nigeria's inflation fell to **13.92% in November 2026**, the sixth straight fall and the lowest this year. That is real progress. But food inflation is still **17.94%**, and prices rose faster inside November than in October. So your market list will not feel cheap this Christmas.

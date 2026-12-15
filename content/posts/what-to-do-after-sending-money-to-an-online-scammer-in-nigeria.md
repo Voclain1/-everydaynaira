@@ -84,6 +84,8 @@ After the first scam, fraudsters may claim they can unlock your money if you pay
 
 Be cautious of people pretending to be bank or government investigators on WhatsApp. See [fake bank customer-service warning signs](/how-to-identify-fake-bank-customer-service-numbers-in-nigeria/).
 
+If the scam came dressed as a Christmas prize, our guide on [Christmas giveaway scams in Nigeria](/christmas-giveaway-scams-nigeria/) shows how the OTP trap works and how to lock your account fast.
+
 ## Frequently asked questions
 
 ### Can a bank reverse a successful scam transfer?
