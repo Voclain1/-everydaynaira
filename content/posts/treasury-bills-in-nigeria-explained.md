@@ -5,9 +5,9 @@ description: "Treasury bills in Nigeria explained simply: 91, 182 and 364-day te
 tagline: "A treasury bill is a short loan you give the Federal Government. You buy it at a discount, and the government pays you the full face value when it matures."
 focusKeyword: "treasury bills Nigeria how to buy"
 keyTakeaways: ["Treasury bills are short-term Federal Government debt sold in 91, 182 and 364-day tenors.", "The primary auction minimum is ₦50,001,000, but banks sell smaller amounts in the secondary market.", "The stop rate is a discount rate, so your true yield on the money you actually pay is higher.", "Since an October 2025 tax directive, 10% withholding tax applies to treasury bill interest, despite older pages that still say tax-free.", "Rates change at every auction, so always check the latest result before you buy."]
-sources: [{publisher: "Nairametrics", title: "Investors commit N1.48 trillion to 364-day NTBs as CBN allots N1.39 trillion", url: "https://nairametrics.com/2026/12/03/investors-commit-n1-48-trillion-to-364-day-ntbs-as-cbn-allots-n1-39-trillion/"}, {publisher: "Stanbic IBTC Bank", title: "Treasury Bills", url: "https://www.stanbicibtcbank.com/nigeriabank/corporate-and-investment/global-markets/Products-and-Services/Treasury-Bills"}, {publisher: "Legal 500", title: "FIRS Imposes 10% Withholding Tax On Interest From Short-Term Instruments", url: "https://www.legal500.com/intelligence/nigeria/tax/firs-imposes-10-withholding-tax-on-interest-from-short-term-instruments"}]
+sources: [{publisher: "Nairametrics", title: "CBN raises 364-day Treasury Bills rate to 17.75%, highest since January 2026", url: "https://nairametrics.com/2026/12/10/cbn-raises-364-day-treasury-bills-rate-to-17-75-highest-since-january-2026/"}, {publisher: "Nairametrics", title: "Investors commit N1.48 trillion to 364-day NTBs as CBN allots N1.39 trillion", url: "https://nairametrics.com/2026/12/03/investors-commit-n1-48-trillion-to-364-day-ntbs-as-cbn-allots-n1-39-trillion/"}, {publisher: "Stanbic IBTC Bank", title: "Treasury Bills", url: "https://www.stanbicibtcbank.com/nigeriabank/corporate-and-investment/global-markets/Products-and-Services/Treasury-Bills"}, {publisher: "Legal 500", title: "FIRS Imposes 10% Withholding Tax On Interest From Short-Term Instruments", url: "https://www.legal500.com/intelligence/nigeria/tax/firs-imposes-10-withholding-tax-on-interest-from-short-term-instruments"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-15T12:00:00+01:00"
 category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
@@ -35,7 +35,7 @@ Treasury bills come in three main tenors. Tenor simply means how long your money
 | 182 days | 6 months | Money for a goal later in the year |
 | 364 days | 12 months | Money you can leave for a full year |
 
-At the CBN auction on 2 December 2026, the stop rates were 16.29% for 91-day bills, 16.35% for 182-day bills and 16.99% for 364-day bills, as reported by [Nairametrics](https://nairametrics.com/2026/12/03/investors-commit-n1-48-trillion-to-364-day-ntbs-as-cbn-allots-n1-39-trillion/). Please note the date. These rates change at every auction, and the next auction can give a higher or lower rate. Never treat an old rate as today's rate.
+**Latest rates (checked 15 December 2026):** at the CBN auction on 9 December 2026, stop rates rose to **16.34% for 91-day bills, 16.59% for 182-day bills and 17.75% for 364-day bills** — the one-year rate at an 11-month high, as reported by [Nairametrics](https://nairametrics.com/2026/12/10/cbn-raises-364-day-treasury-bills-rate-to-17-75-highest-since-january-2026/) from the official auction results. A week earlier, on 2 December, they were 16.29%, 16.35% and 16.99%. Please note the dates: rates change at every auction, and the next one can give a higher or lower rate. Never treat an old rate as today's rate — always confirm the current rate with your bank before you buy.
 
 Rates also move with the CBN policy rate; see [what the CBN interest rate means for loans and savings](/cbn-interest-rate-23-percent-what-it-means-for-loans-and-savings-nigeria/).
 

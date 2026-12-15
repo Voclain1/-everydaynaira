@@ -7,7 +7,7 @@ focusKeyword: "what to do if BVN compromised Nigeria"
 keyTakeaways: ["Tell your bank first — before anything else. Speed matters more than anything you do later.", "A BVN or NIN alone cannot empty your account, but together with your phone, PIN or OTP, it can open doors for a fraudster.", "Never share your OTP, PIN or password with anyone who calls or messages you. No real bank or official will ask for them.", "If a loan or account was opened in your name, report it in writing to the bank and the police, and keep every receipt and reference number.", "Report misuse of your personal data to the NDPC, and keep checking your statements for at least three months."]
 sources: ["cbn-fraud-and-scam", "ndpc-breach-portal", "efcc", "ncc-fraud", "nibss", {publisher: "Pulse Nigeria", title: "CBN BVN Rules From May 1: 8 Key Changes That Could Affect Your Bank Account", url: "https://www.pulse.ng/story/cbn-bvn-rules-2026041008592002699"}]
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-11-24T12:00:00+01:00"
+updated: "2026-12-15T12:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "How-to guide"]
@@ -28,6 +28,21 @@ Your BVN is your Bank Verification Number. It is an 11-digit number that ties al
 Your NIN is your National Identification Number. It is also 11 digits. NIMC, the National Identity Management Commission, gives it to you.
 
 Your BVN alone cannot empty your account. The danger is what a fraudster can do when they combine it with other things: your phone number, your date of birth, your OTP, or your PIN. That combination can open accounts in your name. So the goal now is simple. Cut off the other pieces.
+
+## Can someone use my NIN to withdraw my money?
+
+This is the question that keeps people awake at night, so let us answer it plainly: **no — your NIN alone cannot withdraw money from your account.** The same is true of your BVN alone. Think of your NIN and BVN like your house address. Knowing the address tells someone where you live, but it does not give them your key.
+
+To actually move your money, a fraudster needs a key as well — your PIN, your password, your card details, or the OTP code sent to your phone. That is why scam calls always push for the code. The number alone is not enough for them, and they know it.
+
+So protect the keys, not just the numbers:
+
+- **Never read out an OTP, PIN or password** to anyone who calls or messages you — not even someone who already knows your NIN or BVN and sounds official.
+- **Do not tap links** in texts or WhatsApp messages that ask you to "confirm" your NIN or BVN.
+- **Turn on transaction alerts** so you see any movement on your account the moment it happens.
+- **If you already shared your NIN or BVN** and you are worried, call your bank yourself (the number on your card or inside the app) and ask them to flag your profile and check for new accounts. That one call does more than a week of worrying.
+
+One honest warning: while your NIN alone cannot empty your account, it can be misused with other details to try to open accounts or take loans in your name. That is why the steps below still matter — tell your bank first, then check, then report.
 
 ## How does this usually happen?
 
@@ -96,6 +111,10 @@ Ask the lender for the details: when was the account opened, and what phone numb
 We could not verify a single hotline or portal that clears a false loan from your name in one step. The real process is slower: report in writing, to the lender, the police, and the regulator, and follow up until you have a written answer.
 
 ## Frequently asked questions
+
+### Can someone use my NIN or BVN to withdraw money from my account?
+
+No. Your NIN or BVN alone cannot move money out of your account — it is like an address without a key. A fraudster also needs your PIN, password, card details or OTP. Protect those, and if you are worried, call your bank and ask for a flag on your profile.
 
 ### Can someone empty my account with only my BVN?
 

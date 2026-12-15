@@ -7,7 +7,7 @@ focusKeyword: "emergency fund irregular income Nigeria"
 keyTakeaways: ["Calculate your genuine essential monthly living costs before choosing a savings target.","Make baseline contributions small enough to survive weak-income weeks.","Top up from extra net income in stronger weeks instead of increasing fixed spending.","Protect business stock, supplier money and known bills before moving funds to personal savings.","Keep emergency money accessible and separate from planned expenses such as rent and school fees."]
 sources: ["cbn-finlit","efina-beyond-access"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-11-19T17:00:00+01:00"
+updated: "2026-12-15T12:00:00+01:00"
 category: "savings"
 tags: ["Emergency fund","Irregular income","Savings"]
 author: "benedict"
@@ -19,7 +19,7 @@ A freelance job pays well in September. October is quiet. A trader has five stro
 
 Use a **two-speed system**: a small contribution that works in slow periods and extra deposits when you actually receive more money. A huge target that requires every week to be perfect is not a useful plan.
 
-Our main [emergency-fund guide](/emergency-fund-nigeria/) explains what the fund is for. This guide concentrates on the cash-flow problem facing traders, freelancers, artisans and other irregular earners.
+New to emergency funds? Start with our main [emergency fund in Nigeria guide](/emergency-fund-nigeria/) — it explains what the fund is, how much to aim for, and where to keep it, with a calculator to set your target. This guide is the companion for one specific problem: the cash-flow wahala facing traders, freelancers, artisans and other irregular earners whose income does not arrive on a fixed payday.
 
 ## Calculate a survival budget first
 

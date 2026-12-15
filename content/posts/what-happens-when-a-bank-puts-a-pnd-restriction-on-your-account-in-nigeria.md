@@ -8,7 +8,7 @@ focusKeyword: "bank PND restriction Nigeria"
 keyTakeaways: ["A PND (Post No Debit) stops money from leaving your account — no transfers, withdrawals or card payments — but money can usually still come in.", "A stricter version, Post No Debit or Credit, stops money coming in as well; ask your bank which one is on your account.", "The most common reason today is a missing or mismatched BVN or NIN, but fraud reports, court orders and law-enforcement instructions can also cause a restriction.", "Only your bank can tell you the exact reason and only your bank can lift it — ask in writing, provide the documents asked for, and keep copies of everything.", "If the bank will not explain or act, complain in writing first, then escalate to the CBN Consumer Protection Department."]
 sources: ["cbn-how-to-complain", "cbn-complaints-page", "cbn-consumer-protection-regs", "cbn-finlit", "nibss", "efcc"]
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-12-15T22:00:00+01:00"
+updated: "2026-12-15T12:00:00+01:00"
 category: "banking"
 author: "benedict"
 tags: ["Banking", "Explainer"]
@@ -93,7 +93,15 @@ It is the same thing as a PND. "Post no debit" is the full name, and PND is the 
 
 ### My app says "debit restricted" — is that a PND?
 
-Usually, yes. "Debit restricted" is how many banking apps describe a Post No Debit restriction. Your balance is sitting there, but you cannot send or withdraw it — frustrating, we know. Ask your bank to confirm exactly what restriction is on your account and why, and get the answer in writing.
+Usually, yes. "Debit restricted" (some apps write "debit restriction" or "account restricted") is how many banking apps describe a Post No Debit restriction. Your balance is sitting there, but you cannot send or withdraw it — frustrating, we know.
+
+Here is how to remove a debit restriction, step by step:
+
+1. **Ask your bank for the exact reason, in writing.** Use the app chat, email, or the branch — but get it written down, not just spoken. Common reasons are an unlinked or mismatched NIN/BVN, an incomplete account upgrade, a fraud report, or a court or law-enforcement instruction.
+2. **Fix that one thing.** Link or correct your NIN/BVN if that is the issue, or bring the document the bank asked for. Do not guess — fixing the wrong thing wastes days.
+3. **Ask for written confirmation** that the restriction has been lifted, then test with a small transfer (say ₦1,000 to a family member) before you rely on the account for salary or rent.
+
+If the bank will not explain or will not lift it after you have fixed the reason, complain in writing to the bank first, then escalate — our [guide to reporting your bank to the CBN](/how-to-report-a-bank-to-cbn-in-nigeria/) shows how. And never pay anyone who promises to "unlock" a debit-restricted account for a fee; only your bank can lift it.
 
 
 ### Is a PND the same as my account being closed?
