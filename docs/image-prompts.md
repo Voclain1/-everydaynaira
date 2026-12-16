@@ -555,3 +555,19 @@ Save as `image-inbox/christmas-food-prices-nigeria-2026.png` · alt text: "Niger
 ```
 a Nigerian woman in ankara with a head tie standing at a busy open-air Lagos market stall stacked with large plain sacks of rice and garri, talking with the trader while holding a woven shopping bag, baskets of tomatoes and peppers nearby, bright morning light, no readable signs, price boards or brand names on sacks. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## ₦70,000 Transport Allowance Has Started — Who Gets It, and Is December's Coming Before Christmas?
+
+Save as `image-inbox/70000-transport-allowance-federal-workers-nigeria.png` · alt text: "Nigerian federal worker checking a payment alert on her phone on her way to work"
+
+```
+a Nigerian woman in smart office clothes standing at a busy Lagos bus stop in morning light, looking at her phone with a relieved smile, handbag on her shoulder, yellow buses softly out of focus behind her, phone screen not readable, no readable text, signs or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## NELFUND Student Loan: Is the Deadline 31 December or 31 January? Read This Before You Wait
+
+Save as `image-inbox/nelfund-student-loan-deadline-how-to-apply.png` · alt text: "Nigerian university student applying for a student loan on a laptop in a hostel room"
+
+```
+a Nigerian university student in a plain t-shirt sitting at a small desk in a modest hostel room, typing on a laptop with notebooks and a phone beside it, soft window light, laptop screen not readable, calm background softly out of focus, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```

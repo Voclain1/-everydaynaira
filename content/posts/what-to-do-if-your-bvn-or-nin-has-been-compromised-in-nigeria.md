@@ -7,7 +7,7 @@ focusKeyword: "what to do if BVN compromised Nigeria"
 keyTakeaways: ["Tell your bank first — before anything else. Speed matters more than anything you do later.", "A BVN or NIN alone cannot empty your account, but together with your phone, PIN or OTP, it can open doors for a fraudster.", "Never share your OTP, PIN or password with anyone who calls or messages you. No real bank or official will ask for them.", "If a loan or account was opened in your name, report it in writing to the bank and the police, and keep every receipt and reference number.", "Report misuse of your personal data to the NDPC, and keep checking your statements for at least three months."]
 sources: ["cbn-fraud-and-scam", "ndpc-breach-portal", "efcc", "ncc-fraud", "nibss", {publisher: "Pulse Nigeria", title: "CBN BVN Rules From May 1: 8 Key Changes That Could Affect Your Bank Account", url: "https://www.pulse.ng/story/cbn-bvn-rules-2026041008592002699"}]
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-12-15T12:00:00+01:00"
+updated: "2026-12-16T12:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "How-to guide"]
@@ -100,7 +100,7 @@ Tell your close contacts as well. One short message is enough: "Someone has my B
 
 From today, do not share these with anyone who calls or messages you first: your OTP, the one-time code from your bank; your PIN or your password; your full card number, the expiry date, and the three digits at the back of your card; your BVN or NIN, unless you are inside a bank branch or inside your bank's official app, in a process you started yourself.
 
-No real bank, no real government office, and no real regulator will ask for these on a phone call. If a caller says "I need your OTP to unblock your account," that sentence alone tells you it is a scam. End the call and call your bank yourself.
+No real bank, no real government office, and no real regulator will ask for these on a phone call. The same rule protects students applying for the [NELFUND student loan](/nelfund-student-loan-deadline-how-to-apply/): apply free on the official portal yourself, never through an agent asking for your BVN by chat. If a caller says "I need your OTP to unblock your account," that sentence alone tells you it is a scam. End the call and call your bank yourself.
 
 ## If a loan or account was already opened in your name
 

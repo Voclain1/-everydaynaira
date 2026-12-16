@@ -7,7 +7,7 @@ focusKeyword: "how to budget transport costs in Lagos"
 keyTakeaways: ["Multiply the actual round-trip commute cost by the number of days you travel, then add planned extra journeys.","Budget from your route's current fares, not an invented Lagos-wide average.","Compare true total costs of different transport options, including first/last-mile transfers and waiting time.","A cheaper fare is not automatically safer or more reliable; account for working hours and practical constraints.","If transport consumes an unsustainable share of income, review commute frequency, work location and housing alongside discretionary spending."]
 sources: ["nbs-transport-fare","cbn-finlit","cfpb-budgets"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-11-19T17:00:00+01:00"
+updated: "2026-12-16T12:00:00+01:00"
 category: "budgeting"
 tags: ["Transport","Lagos","Salary"]
 author: "benedict"
@@ -129,4 +129,4 @@ No. Consider ownership, insurance, fuel, maintenance, parking and financing. Com
 
 ## Extend the plan beyond commuting
 
-Once your work journey is budgeted, check it against [the full monthly budgeting method](/how-to-create-a-monthly-budget-in-nigeria/) and your [annual house rent savings target](/how-to-save-for-annual-house-rent-in-nigeria/) before accepting a higher fixed living cost. Drivers should also know about the cheaper pilot fuel now on sale at a few stations: [what E10 petrol is and whether your car can take it](/what-is-e10-petrol-in-nigeria/).
+Federal civil servants: the temporary [₦70,000 monthly transport allowance](/70000-transport-allowance-federal-workers-nigeria/) can cover most of this commute cost until April 2027 — check who qualifies and when it is paid. Once your work journey is budgeted, check it against [the full monthly budgeting method](/how-to-create-a-monthly-budget-in-nigeria/) and your [annual house rent savings target](/how-to-save-for-annual-house-rent-in-nigeria/) before accepting a higher fixed living cost. Drivers should also know about the cheaper pilot fuel now on sale at a few stations: [what E10 petrol is and whether your car can take it](/what-is-e10-petrol-in-nigeria/).

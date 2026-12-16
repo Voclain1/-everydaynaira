@@ -9,7 +9,7 @@ keyTakeaways: ["The national minimum wage is ₦70,000 a month, while one publis
 sources: [{publisher: "National Bureau of Statistics (reported by Tekedia)", title: "Consumer Price Index, September 2026", date: "October 2026"}, {publisher: "NBG Africa", title: "What Does a Nigerian Salary Actually Buy in 2026?", url: "https://nbgafrica.com/what-does-a-nigerian-salary-buy-in-2026/"}, "cbn-finlit"]
 calculator: "budget-calculator"
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-12-13T22:00:00+01:00"
+updated: "2026-12-16T12:00:00+01:00"
 category: "budgeting"
 author: "benedict"
 tags: ["Budgeting", "Explainer"]
@@ -97,7 +97,7 @@ The ₦75,000 housing reserve is ₦900,000 a year, and the ₦55,000 savings li
 
 ## What to do at each level
 
-**At ₦70,000:** survival first. Protect food and transport, keep the ₦5,000 buffer untouched unless it is a genuine emergency, and share housing costs wherever you can.
+**At ₦70,000:** survival first. Protect food and transport, keep the ₦5,000 buffer untouched unless it is a genuine emergency, and share housing costs wherever you can. Federal civil servants also have a temporary top-up running right now: [the ₦70,000 monthly transport allowance](/70000-transport-allowance-federal-workers-nigeria/), paid from December 2026 to April 2027.
 
 **At ₦100,000:** build the buffer into an emergency fund — ₦8,000 a month is ₦96,000 in a year — and start the rent reserve as a separate line, even if small.
 

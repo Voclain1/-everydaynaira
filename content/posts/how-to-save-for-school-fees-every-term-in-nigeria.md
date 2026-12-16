@@ -7,7 +7,7 @@ focusKeyword: "how to save for school fees in Nigeria every term"
 keyTakeaways: ["Calculate the full next-term cost, including known levies, books, uniforms and transport.","Subtract money already saved, then divide by actual paydays left before fees are due.","Keep school-fee savings separate from emergency and annual-rent reserves.","Use conservative income assumptions for trading or freelance income.","If there is a shortfall, discuss documented instalment options with the school early before choosing costly credit."]
 sources: ["cbn-finlit","efina-a2f-2023"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-12-15T22:00:00+01:00"
+updated: "2026-12-16T12:00:00+01:00"
 category: "savings"
 tags: ["School fees","Saving","Family budget"]
 author: "benedict"
@@ -108,7 +108,7 @@ Say you can spare ₦20,000 per payday but need ₦35,000. You have a **₦15,00
 
 Review optional costs, ask the school early about a written instalment plan, or consider realistic additional earnings. Some schools accept instalments; others do not. Confirm the terms rather than relying on a rumour.
 
-Borrowing to pay the fee introduces another debt that must be repaid while the next term approaches. If you consider it, compare the **total repayment and every due date** using [our loan interest guide](/how-loan-interest-works-in-nigeria/).
+For university, polytechnic and college-of-education students in public institutions, the interest-free [NELFUND student loan](/nelfund-student-loan-deadline-how-to-apply/) may cover charges and upkeep — the 2026/2027 deadline was extended to 31 January 2027. Borrowing to pay the fee introduces another debt that must be repaid while the next term approaches. If you consider it, compare the **total repayment and every due date** using [our loan interest guide](/how-loan-interest-works-in-nigeria/).
 
 ## Frequently asked questions
 
