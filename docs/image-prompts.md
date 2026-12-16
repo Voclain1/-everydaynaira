@@ -571,3 +571,11 @@ Save as `image-inbox/nelfund-student-loan-deadline-how-to-apply.png` · alt text
 ```
 a Nigerian university student in a plain t-shirt sitting at a small desk in a modest hostel room, typing on a laptop with notebooks and a phone beside it, soft window light, laptop screen not readable, calm background softly out of focus, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## Grid Collapsed Again — Band A Customers, What Are You Actually Paying For?
+
+Save as `image-inbox/electricity-band-a-tariff-nigeria.png` · alt text: "Nigerian family at home in the evening with a prepaid electricity meter and rechargeable lamp during a power outage"
+
+```
+a Nigerian family in a modest living room in the evening during a power outage, a rechargeable lamp glowing on a side table, a woman checking a prepaid electricity meter on the wall, ceiling fan still, warm lamp light against a dark room, no readable text, numbers or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
