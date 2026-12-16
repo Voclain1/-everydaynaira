@@ -85,7 +85,6 @@ export default function Home() {
   const dontMiss = DONT_MISS.map((s) => getPost(s)!).filter(Boolean);
   const latest = byUpdated.slice(0, 8);
   const beginner = BEGINNER.map((s) => getPost(s)!).filter(Boolean);
-  const counts = Object.fromEntries(TOPICS.map((t) => [t.category, posts.filter((p) => p.category === t.category).length]));
   const today = new Date().toLocaleDateString("en-NG", {
     weekday: "long",
     day: "numeric",
@@ -105,7 +104,7 @@ export default function Home() {
             Lagos, Nigeria
           </p>
           <p className="font-mono text-xs sm:text-[0.8rem]">
-            {posts.length} guides <span className="text-ink-3">·</span> {TOPICS.length} sections
+            {TOPICS.length} sections
             <span className="hidden sm:inline">
               {" "}<span className="text-ink-3">·</span> {TOOLS.length} calculators <span className="text-ink-3">·</span> Updated{" "}
               {postShortDate(byUpdated[0]?.updated ?? lead.updated)}
@@ -173,7 +172,7 @@ export default function Home() {
       {/* ---------- Latest: freshness first ---------- */}
       <section className="border-b border-line">
         <div className="wrap py-10 md:py-16">
-          <SectionHeading kicker="Freshness" title="Latest" href="/guides/" linkLabel={`Browse all ${posts.length} guides`} />
+          <SectionHeading kicker="Freshness" title="Latest" href="/guides/" linkLabel="Browse all guides" />
           <div className="mt-8 grid gap-x-12 lg:grid-cols-2">
             {latest.map((p) => (
               <HeadlineRow key={p.slug} post={p} />
@@ -198,7 +197,7 @@ export default function Home() {
           <section key={category} className="border-b border-line">
             <div className="wrap py-10 md:py-16">
               <SectionHeading
-                kicker={`Section — ${counts[category]} guides`}
+                kicker="Section"
                 title={topic.name}
                 href={topic.hub}
                 linkLabel={`All ${topic.name.toLowerCase()}`}
