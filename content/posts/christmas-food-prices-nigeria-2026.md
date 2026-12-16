@@ -8,7 +8,7 @@ focusKeyword: "Christmas food prices Nigeria 2026"
 keyTakeaways: ["In four Lagos markets surveyed by Nairametrics on 15 December 2026, a 50kg bag of Royal Stallion short-grain rice rose from ₦58,200 in November to ₦75,000 in December — up 28.9% in one month.", "Mama's Pride long-grain rice rose from ₦90,200 to ₦105,000 per 50kg bag (+16.4%), and white garri recorded the biggest jump: ₦26,000 to ₦35,000 per 50kg bag (+34.6%).", "Not everything rose: tomatoes, onions, pepper and palm oil got cheaper than in November. Of 61 items surveyed, 36 rose, 18 fell and 7 stayed the same.", "This sits beside the national picture: food inflation was 17.94% in November 2026 (NBS), even as headline inflation eased to 13.92%. Festive demand is pushing December staples higher still.", "Buy dry staples early if you can store them, compare at least two or three sellers, lean on the items that got cheaper, and protect your January money before you enter the market."]
 sources: ["nairametrics-christmas-food-shopping-lagos-2026", "businessday-nbs-inflation-november-2026"]
 date: "2026-12-16T09:00:00+01:00"
-updated: "2026-12-16T09:00:00+01:00"
+updated: "2026-12-17T09:00:00+01:00"
 category: "budgeting"
 author: "benedict"
 tags: ["Budgeting", "Explainer"]
@@ -97,7 +97,7 @@ Festive demand usually cools after Christmas, but nobody can promise a fall. Pla
 
 ## The bottom line
 
-Christmas cooking in 2026 costs more where it hurts most: rice up 28.9% in a month, white garri up 34.6%, chicken up 13.4% in Lagos markets surveyed on 15 December. The fresh-produce side gives some relief. Buy dry goods early, compare sellers, lean on what got cheaper, and keep January's money safe. A joyful Christmas is about who is at the table — not how much the bag cost.
+Christmas cooking in 2026 costs more where it hurts most: rice up 28.9% in a month, white garri up 34.6%, chicken up 13.4% in Lagos markets surveyed on 15 December. The fresh-produce side gives some relief. Buy dry goods early, compare sellers, lean on what got cheaper, and keep January's money safe. A joyful Christmas is about who is at the table — not how much the bag cost. And if the light goes while you are cooking, our guide on [Band A tariff, units and compensation](/electricity-band-a-tariff-nigeria/) explains what your electricity money is really buying this December.
 
 ---
 

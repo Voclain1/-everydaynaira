@@ -7,7 +7,7 @@ focusKeyword: "cooking gas price Nigeria"
 keyTakeaways: ["On 10 December 2026, Dangote Refinery raised its cooking gas (LPG) price from ₦1,000 to ₦1,100 per kg. That is a 10% rise.", "That ₦1,100 is the refinery gate price, not what you pay. Retail gas was already selling at about ₦1,500 to ₦1,800 per kg this week.", "At those retail prices, a 12.5kg refill costs about ₦18,750 to ₦22,500. A 6kg refill costs about ₦9,000 to ₦10,800.", "If sellers pass the full ₦100 rise to you, a 12.5kg refill will cost ₦1,250 more, and a 6kg refill ₦600 more.", "Compare two or three gas plants before you refill. The price difference between sellers can be bigger than the rise itself."]
 sources: ["businessday-cooking-gas-festive-2026", "businesstimesng-dangote-cooking-gas-2026", "pluboard-dangote-cooking-gas-2026"]
 date: "2026-12-12T12:00:00+01:00"
-updated: "2026-12-12T12:00:00+01:00"
+updated: "2026-12-17T09:00:00+01:00"
 category: "budgeting"
 author: "benedict"
 tags: ["Budgeting", "Explainer"]
@@ -68,7 +68,7 @@ But not every seller will add the full ₦100, and not all of them will add it o
 
 **5. Make the gas last.** Cover your pot when you cook — food cooks faster and uses less gas. Use a pressure cooker for beans and tough meat if you have one. Do not leave the burner on high when the food is already boiling. Small habits like these can save you one refill in a month.
 
-**6. Plan it inside your December budget.** Gas is now a big bill, like transport and food. Put it inside your plan before the money finishes. Our guide on [November inflation and food prices](/nigeria-inflation-november-2026/), [planning December spending](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) and the [January Money Recovery Plan](/january-money-recovery-plan-nigeria/) will help you arrange it, and the free [budget calculator](/tools/budget-calculator/) can show you where the money is going.
+**6. Plan it inside your December budget.** Gas is now a big bill, like transport, food and electricity — if you are on Band A, our guide on [Band A tariff and what ₦1,000 buys](/electricity-band-a-tariff-nigeria/) shows what your units really cost. Put it inside your plan before the money finishes. Our guide on [November inflation and food prices](/nigeria-inflation-november-2026/), [planning December spending](/how-to-plan-december-holiday-spending-on-a-nigerian-salary/) and the [January Money Recovery Plan](/january-money-recovery-plan-nigeria/) will help you arrange it, and the free [budget calculator](/tools/budget-calculator/) can show you where the money is going.
 
 ## The bottom line
 
