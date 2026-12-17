@@ -7,7 +7,7 @@ focusKeyword: "virtual dollar card Nigeria"
 keyTakeaways: ["A virtual dollar card is an online-only card number, expiry date and CVV", "You fund it from a wallet or balance, often after converting naira to dollars", "Real cost includes creation, funding, per-payment and FX or cross-border fees", "Provider prices below were checked on provider pages in December 2026", "Keep enough balance before renewals to avoid decline fees and card closure"]
 sources: [{publisher: "Eversend", title: "Virtual dollar card", url: "https://eversend.co/cards/virtual-dollar-card"}, {publisher: "Grey", title: "Grey virtual card: how to pay online, fees and fixes", url: "https://grey.co/blog/shop-with-grey-card"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "banking"
 author: "benedict"
 tags: ["Banking", "Explainer"]
@@ -106,3 +106,4 @@ The refund normally returns to the card or linked balance, but timing and fees d
 A virtual dollar card in Nigeria is a useful tool for online dollar payments, but the true price is the creation fee plus funding cost, exchange rate, payment fees and decline risk. Compare providers on your own spending pattern, test with a small payment, and keep enough balance for renewals. If you need to hold dollars at a bank instead, open the right account first and use the card only for spending.
 
 *Disclaimer: Provider fees, limits and exchange rates change often. The Eversend and Grey figures above come from provider pages checked in December 2026; confirm the current fee and rate in the app before you create, fund or use a card. This article is general information, not financial advice.*
+Your card rate sits near the official window — see [why the official and parallel dollar rates differ](/dollar-rate-nigeria-official-vs-parallel/).

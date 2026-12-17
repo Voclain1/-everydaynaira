@@ -7,7 +7,7 @@ focusKeyword: "how to open dollar account in Nigeria"
 keyTakeaways: ["A domiciliary account is a foreign-currency account at a Nigerian bank", "Expect BVN, valid ID, proof of address and, at some banks, two references", "Opening deposits and charges differ by bank, so check the current fee first", "A virtual account is faster to open but is not the same as a bank account", "Test with a small transfer before you send a large amount"]
 sources: [{publisher: "Central Bank of Nigeria", title: "Saving in a Financial Institution", url: "https://www.cbn.gov.ng/OUT/2018/CPD/SAVINGS.PDF"}, {publisher: "GTBank", title: "Domiciliary Account", url: "https://www.gtbank.com/personal-banking/accounts/current-accounts/domiciliary-account"}, {publisher: "The View Africa", title: "How to open a domiciliary account in Nigeria", url: "https://www.theview.africa/guides/how-to-open-a-domiciliary-account-in-nigeria"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "banking"
 author: "benedict"
 tags: ["Banking", "How-To Guide"]
@@ -110,3 +110,4 @@ No. A virtual account sits in an app and is built for transfers and online spend
 To open a dollar account in Nigeria, start with your need, not with hype. If you need a real bank account in dollars, prepare your BVN, NIN, valid ID, recent proof of address, passport photo and referees where the bank asks for them. If you only need fast online dollar payments, a virtual option may be enough. In both cases, check current charges and limits before you fund the account, and test with a small amount first.
 
 *Disclaimer: Bank requirements, limits and charges change. Figures and rules in this guide were checked against the sources listed, but you should confirm the current fee, opening deposit and limits with your bank or provider before you apply or transfer money. This article is general information, not financial advice.*
+Before you convert, understand [why Nigeria has two dollar prices and which rate applies to you](/dollar-rate-nigeria-official-vs-parallel/).

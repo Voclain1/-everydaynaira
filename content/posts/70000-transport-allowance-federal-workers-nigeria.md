@@ -6,9 +6,9 @@ description: "Federal civil servants started receiving the ₦70,000 monthly tra
 tagline: "The alerts finally started on 11 December. Here is who is inside, who is not, and why you should not plan Christmas around a second ₦70,000 yet."
 focusKeyword: "70000 transport allowance federal workers"
 keyTakeaways: ["The ₦70,000 monthly transport allowance for federal civil servants started landing on Friday 11 December 2026, after November salaries came without it — so if you heard 'payment began in November', that was the plan, not what happened.", "It runs for six months, November 2026 to April 2027: ₦70,000 a month, ₦420,000 in total per eligible worker. It is not a lump sum, and it is separate from the ₦70,000 minimum wage.", "Only federal civil servants are in this payment. State and local government workers, pensioners and private-sector staff are not covered — labour is now pressing governors to extend it before December salaries.", "Which month the first credit covers, and when December's instalment will land, had not been officially confirmed as of 16 December 2026. Do not plan Christmas spending around a second ₦70,000 yet.", "The money comes through the federal payroll. Nobody should ask you for a fee, your PIN or an OTP to 'release' it — anyone who does is running a scam."]
-sources: ["punch-transport-allowance-payment-2026", "vanguard-transport-allowance-payment-2026", "blueprint-transport-allowance-payment-2026", "theradar-transport-allowance-payment-2026"]
+sources: ["punch-transport-allowance-payment-2026", "vanguard-transport-allowance-payment-2026", "blueprint-transport-allowance-payment-2026", "theradar-transport-allowance-payment-2026", "thecapital-peculiar-allowance-2026", "thejournal-peculiar-allowance-2026"]
 date: "2026-12-16T09:00:00+01:00"
-updated: "2026-12-16T09:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "income"
 author: "benedict"
 tags: ["Income", "Explainer"]
@@ -57,6 +57,23 @@ So if your colleague in another ministry got an alert and you have not, it may s
 
 **Important:** nobody should ask you for a "processing fee", your PIN or an OTP to release this money. It comes through payroll or it does not come at all. Any message asking you to pay or share codes to "activate" your allowance is a scam — the same style we warned about in our [Christmas giveaway scams guide](/christmas-giveaway-scams-nigeria/).
 
+## The other alert on your payslip: 40% peculiar allowance
+
+If your December payslip shows a new line you do not recognise, it may be the **40% peculiar allowance** — and it is **not** the ₦70,000 transport allowance.
+
+Here is what labour has announced. The NLC, the Joint National Public Service Negotiating Council and JOHESU said in their 6 December bulletin that the peculiar allowance is now reflecting on December 2026 payslips for federal workers. It is calculated as 40% of the ₦70,000 minimum wage, which comes to **₦28,000 a month**, and it takes effect from **1 May 2026**. Labour expects **four months of arrears — ₦112,000** — to be paid in December, as the first two of three agreed instalments.
+
+Now the honest part. A line on a payslip is not yet money in your account. As at 17 December, we have labour's announcement and mixed worker reports — some federal workers say one month has landed, others report amounts different from ₦28,000, which may come down to grade or how the percentage is applied to basic salary. We have not seen an official confirmation from the Accountant-General's office that the arrears have been paid to everyone, so **do not spend the ₦112,000 before the alert arrives**, and do not borrow against it.
+
+What to do this week:
+
+1. **Check your December payslip line by line.** Transport allowance and peculiar allowance are separate items; know which one you are looking at.
+2. **Compare the amount.** If yours is not ₦28,000, ask your payroll unit or union chapter how yours was calculated before assuming an error.
+3. **Keep evidence.** Screenshot the payslip and any alert. If arrears arrive in tranches, your records show what is still outstanding.
+4. **State and LGA workers:** labour has told state councils to press governors for the same treatment, but no state payment was confirmed as at 17 December. Your governor's announcement is the one that counts for you.
+
+We will update this guide when the arrears payment is officially confirmed.
+
 ## The unanswered question: is December's coming before Christmas?
 
 Here is the honest part. As of **16 December 2026**, two things had **not** been officially confirmed:
@@ -96,6 +113,9 @@ Not from this federal payment. Labour directed its state councils on 14 December
 ### Is this the same as the ₦70,000 minimum wage?
 
 No. The minimum wage is the lowest legal salary. The transport allowance is a separate, temporary ₦70,000 monthly intervention agreed with labour in October 2026, running for six months only.
+
+### Is the peculiar allowance the same as the transport allowance?
+No. The ₦70,000 transport allowance is a six-month intervention. The 40% peculiar allowance is a separate payslip item — ₦28,000 a month on the ₦70,000 minimum-wage calculation labour announced — with arrears expected in December. Check your payslip line by line so you know which is which.
 
 ### My colleague got an alert and I have not. What should I do?
 

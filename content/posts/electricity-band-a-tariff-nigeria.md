@@ -8,7 +8,7 @@ focusKeyword: "Band A tariff Nigeria"
 keyTakeaways: ["The national grid suffered a major outage on Wednesday 16 December 2026: generation fell from 2,830.75MW at 1pm to 0.50MW at 2pm after transmission lines tripped, and NISO gave no time for full restoration.", "Band A is a promise of at least 20 hours of supply a day at ₦209.50 per unit (kWh) under NERC's December 2026 orders. The ₦225 figure going round is that same rate with 7.5% VAT added (₦225.21) — not a new tariff.", "₦1,000 buys about 4.8 units on Band A before VAT, but about 14.9 units on Band B and about 30 units on Band D (IBEDC rates) — that gap is the price of the 20-hour promise.", "NERC's December orders told AEDC, IBEDC, PHED and Benin DisCo to compensate Band A customers on feeders that averaged 18–20 hours a day in November. No compensation amount has been published — ask your DisCo in writing what was applied to your meter.", "Government wants to cut the electricity subsidy (₦1.928 trillion in 2025) from 2027, but no tariff increase, new rate or start date has been announced. Do not budget for a January hike that does not exist yet."]
 sources: ["vanguard-grid-collapse-2026", "channelstv-grid-collapse-2026", "newdailyprime-nerc-december-orders-2026", "nairaenergies-band-a-compensation-2026", "punch-power-subsidy-2026"]
 date: "2026-12-17T09:00:00+01:00"
-updated: "2026-12-17T09:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
 author: "benedict"
 tags: ["Budgeting", "Explainer"]
@@ -114,6 +114,8 @@ No compensation has been announced for the collapse itself. The December compens
 ### Is electricity tariff increasing in January 2027?
 
 No increase has been announced. Government says it wants to cut the subsidy from 2027, but the Power Minister has said there is no immediate tariff hike, and NERC's December 2026 orders keep current rates. Treat any specific 2027 price you hear as unverified until NERC publishes an order.
+
+Running a generator instead? Read [what Dangote's diesel cut to ₦1,380 really means for your fuel cost](/dangote-diesel-price-cut-nigeria/).
 
 ---
 
