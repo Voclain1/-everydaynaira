@@ -99,3 +99,5 @@ Not immediately, and not guaranteed. Cheaper diesel lowers haulage costs over ti
 ### How big is the cut really?
 
 ₦120 per litre (8%) in one move, and ₦340 below the ₦1,720 gantry price of 26 November 2026 — about 20% in three weeks at the refinery gate.
+
+Petrol moved the same week: [Dangote cut petrol gantry price to ₦1,054 — will the pump follow before Christmas?](/dangote-petrol-price-cut-nigeria/)

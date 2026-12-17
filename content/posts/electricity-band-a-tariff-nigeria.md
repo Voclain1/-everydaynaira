@@ -6,7 +6,7 @@ description: "After the 16 December 2026 grid collapse, here is what Band A real
 tagline: "You pay premium price for 20 hours of light. Here is the maths, your rights when it falls short, and what the 2027 subsidy talk really means."
 focusKeyword: "Band A tariff Nigeria"
 keyTakeaways: ["The national grid suffered a major outage on Wednesday 16 December 2026: generation fell from 2,830.75MW at 1pm to 0.50MW at 2pm after transmission lines tripped, and NISO gave no time for full restoration.", "Band A is a promise of at least 20 hours of supply a day at ₦209.50 per unit (kWh) under NERC's December 2026 orders. The ₦225 figure going round is that same rate with 7.5% VAT added (₦225.21) — not a new tariff.", "₦1,000 buys about 4.8 units on Band A before VAT, but about 14.9 units on Band B and about 30 units on Band D (IBEDC rates) — that gap is the price of the 20-hour promise.", "NERC's December orders told AEDC, IBEDC, PHED and Benin DisCo to compensate Band A customers on feeders that averaged 18–20 hours a day in November. No compensation amount has been published — ask your DisCo in writing what was applied to your meter.", "Government wants to cut the electricity subsidy (₦1.928 trillion in 2025) from 2027, but no tariff increase, new rate or start date has been announced. Do not budget for a January hike that does not exist yet."]
-sources: ["vanguard-grid-collapse-2026", "channelstv-grid-collapse-2026", "newdailyprime-nerc-december-orders-2026", "nairaenergies-band-a-compensation-2026", "punch-power-subsidy-2026"]
+sources: ["vanguard-grid-collapse-2026", "channelstv-grid-collapse-2026", "newdailyprime-nerc-december-orders-2026", "nairaenergies-band-a-compensation-2026", "punch-power-subsidy-2026", "punch-grid-second-collapse-2026", "vanguard-grid-second-collapse-2026"]
 date: "2026-12-17T09:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
@@ -19,6 +19,14 @@ imageAlt: "Nigerian family at home in the evening with a prepaid electricity met
 If you are on Band A, Wednesday 16 December 2026 probably annoyed you more than most people. You pay the highest electricity price in the country for a promise of at least 20 hours of light a day — then the national grid collapsed in the afternoon and everywhere went dark.
 
 So let us talk money, not just megawatts. What exactly are you paying for, how many units does your money really buy, and what happens when the light does not reach 20 hours?
+
+## Update: the grid collapsed twice in 24 hours (17 December)
+
+Wednesday's collapse was not the end. Supply was recovering Thursday morning — then at **1:26pm on Thursday 17 December 2026** the grid disturbed again. Generation fell from about **3,549MW at 1pm to 254.8MW at 2pm**; allocation to the 11 DisCos dropped from **2,767MW in the morning to 20MW** (10MW each to Benin and Ibadan, nine DisCos at zero). By 4:24pm total allocation was still only about 85MW.
+
+NISO said preliminary findings point to a sudden loss of generation, and that sabotage or external interference "cannot be entirely ruled out" — **that is not proof of sabotage**; investigation with security agencies is ongoing. Supply returned to parts of Abuja, Lagos, Benin, Onitsha and Lokoja by Thursday evening; no full-restoration time was given, and none had been announced when we re-checked on 18 December.
+
+**Band A customers:** two collapses do not automatically create a refund. Compensation still depends on NERC orders for your feeder's delivered hours — keep your receipts, note outage hours, complain to your DisCo in writing, then the NERC Forum if ignored. Never pay an agent to "claim" for you. Running a generator meanwhile? See the [diesel price cut guide](/dangote-diesel-price-cut-nigeria/) and [petrol price guide](/dangote-petrol-price-cut-nigeria/).
 
 ## What happened to the grid on 16 December?
 
