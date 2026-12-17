@@ -595,3 +595,19 @@ Save as `image-inbox/dangote-diesel-price-cut-nigeria.png` · alt text: "Nigeria
 ```
 a Nigerian man filling a yellow jerrycan with diesel at a filling station pump in soft morning light, attendant holding the nozzle, price board blurred and unreadable in the background, no readable text, numbers or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## Dangote Cut Petrol to ₦1,054 — Will the Pump Follow Before Christmas?
+
+Save as `image-inbox/dangote-petrol-price-cut-nigeria.png` · alt text: "Nigerian driver watching attendant fill car tank at filling station pump, price board blurred behind"
+
+```
+a Nigerian driver watching an attendant fill his car tank at a filling station pump in soft morning light, blurred price board behind, danfo bus in background, no readable text, numbers or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## YEIDEP Grant ₦50,000–₦500,000: What Is Real, What Is Not Confirmed, and How to Register Free
+
+Save as `image-inbox/yeidep-grant-nigeria.png` · alt text: "Young Nigerian woman at a bank customer service desk asking about a youth grant account"
+
+```
+a young Nigerian woman at a bank customer service desk asking about a youth grant account, officer explaining an account form, bright branch interior, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```

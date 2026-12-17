@@ -8,7 +8,7 @@ focusKeyword: "NELFUND deadline 2026/2027"
 keyTakeaways: ["NELFUND's Director of Monitoring and Evaluation, Aliyu Mohammed, announced on 2 December 2026 that the 2026/2027 student loan portal will stay open until 31 January 2027 — even though school notices gave 31 December 2026 (and the portal was first meant to close 1 December).", "One honest warning: as of mid-December 2026, that extension had been announced at an event and reported widely, but no written notice had been found on nelf.gov.ng. Apply early anyway — do not leave it to the last week of January.", "The loan has two parts: institutional charges paid straight to your school, and an optional ₦20,000 monthly upkeep paid to your own bank account. Any ₦25,000 upkeep figure going round is unverified — NELFUND confirmed ₦20,000 in March 2026 and said in November it was under review, with no new amount announced.", "You must be a Nigerian citizen, at least 18, and admitted to an approved public university, polytechnic, college of education, or health/agriculture institution. You will need JAMB, NIN and BVN details, your admission letter and a valid ID.", "The loan is interest-free. Repayment starts two years after NYSC once you are employed, at 10% of your net monthly income — not a lump sum hanging over you."]
 sources: ["tribune-nelfund-deadline-extension-2026", "thenation-nelfund-deadline-extension-2026", "tvc-nelfund-deadline-extension-2026", "nigerianwaves-nelfund-how-to-apply"]
 date: "2026-12-16T09:00:00+01:00"
-updated: "2026-12-16T09:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "debt"
 author: "benedict"
 tags: ["Debt", "Explainer"]
@@ -115,3 +115,5 @@ No. The scheme is for students in approved public tertiary institutions.
 ---
 
 *Checked 16 December 2026. Verify the live closing date on your portal dashboard when you log in, and we will update this guide if NELFUND publishes the extension in writing or changes the upkeep amount.*
+
+Looking at business support instead of a student loan? Our [YEIDEP grant guide](/yeidep-grant-nigeria/) separates the real programme from the fake portals.

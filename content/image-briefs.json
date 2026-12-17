@@ -290,5 +290,13 @@
   "dangote-diesel-price-cut-nigeria": {
     "scene": "a Nigerian man filling a yellow jerrycan with diesel at a filling station pump in soft morning light, attendant holding the nozzle, price board blurred and unreadable in the background, no readable text, numbers or logos",
     "alt": "Nigerian man filling a yellow jerrycan with diesel at a filling station pump in the morning"
+  },
+  "dangote-petrol-price-cut-nigeria": {
+    "scene": "a Nigerian driver watching an attendant fill his car tank at a filling station pump in soft morning light, blurred price board behind, danfo bus in background, no readable text, numbers or logos",
+    "alt": "Nigerian driver watching attendant fill car tank at filling station pump, price board blurred behind"
+  },
+  "yeidep-grant-nigeria": {
+    "scene": "a young Nigerian woman at a bank customer service desk asking about a youth grant account, officer explaining an account form, bright branch interior, no readable text or logos",
+    "alt": "Young Nigerian woman at a bank customer service desk asking about a youth grant account"
   }
 }

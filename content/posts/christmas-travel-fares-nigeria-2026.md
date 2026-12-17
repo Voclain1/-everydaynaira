@@ -7,7 +7,7 @@ focusKeyword: "Christmas travel fares Nigeria"
 keyTakeaways: ["Between 25 November and 12 December 2026, bus operators raised the lowest fare on 247 of 568 routes checked. GIGM raised fares on 115 of its 119 routes.", "Some one-way domestic flights to the South-East now cost over ₦400,000 for peak December dates. Before December, the same kind of ticket sold for about ₦95,000 to ₦120,000.", "From Thursday, 17 December 2026 to Monday, 18 January 2027, the Federal Government has cut passenger train fares by 50% on five routes: Abuja–Kaduna, Lagos–Ibadan, Warri–Itakpe, Port Harcourt–Aba and Jos–Bukuru.", "At the normal fares, a regular Lagos–Ibadan or Abuja–Kaduna train seat is ₦3,600. Half price would make it about ₦1,800. Check the price shown when you book, because the railway has not published a new fare table.", "Warning: the Warri–Itakpe train is suspended for now after a derailment, so do not plan your Christmas trip on that route until the railway says it is back."]
 sources: ["businessday-fg-train-fare-cut-2026", "transita-bus-fares-christmas-2026", "thisday-fg-rail-fare-cut-2026"]
 date: "2026-12-13T12:00:00+01:00"
-updated: "2026-12-13T12:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
 author: "benedict"
 tags: ["Budgeting", "Explainer"]
@@ -87,3 +87,5 @@ But from **17 December 2026 to 18 January 2027**, train fares are **half price**
 Travel safe, spend with sense, and let January still meet you standing.
 
 Fares can change quickly in December. We will update this guide when prices move.
+
+Driving home instead? Check whether the [petrol price cut to ₦1,054 at the refinery gate](/dangote-petrol-price-cut-nigeria/) has reached filling stations before you budget the trip.
