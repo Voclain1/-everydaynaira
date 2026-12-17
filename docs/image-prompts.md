@@ -579,3 +579,19 @@ Save as `image-inbox/electricity-band-a-tariff-nigeria.png` · alt text: "Nigeri
 ```
 a Nigerian family in a modest living room in the evening during a power outage, a rechargeable lamp glowing on a side table, a woman checking a prepaid electricity meter on the wall, ceiling fan still, warm lamp light against a dark room, no readable text, numbers or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## Dollar Rate in Nigeria: Why There Are Two Prices — and Which One Applies to You
+
+Save as `image-inbox/dollar-rate-nigeria-official-vs-parallel.png` · alt text: "Nigerian man at a bureau de change counter comparing dollar and naira notes before changing money"
+
+```
+a Nigerian man at a bureau de change counter in Lagos comparing a small stack of dollar notes and naira notes, calculator beside him, thoughtful expression, glass counter, blurred shop interior behind, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Dangote Cut Diesel to ₦1,380 — Will Your Generator, Fares and Food Follow?
+
+Save as `image-inbox/dangote-diesel-price-cut-nigeria.png` · alt text: "Nigerian man filling a yellow jerrycan with diesel at a filling station pump in the morning"
+
+```
+a Nigerian man filling a yellow jerrycan with diesel at a filling station pump in soft morning light, attendant holding the nozzle, price board blurred and unreadable in the background, no readable text, numbers or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```

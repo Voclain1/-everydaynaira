@@ -282,5 +282,13 @@
   "electricity-band-a-tariff-nigeria": {
     "scene": "a Nigerian family in a modest living room in the evening during a power outage, a rechargeable lamp glowing on a side table, a woman checking a prepaid electricity meter on the wall, ceiling fan still, warm lamp light against a dark room, no readable text, numbers or logos",
     "alt": "Nigerian family at home in the evening with a prepaid electricity meter and rechargeable lamp during a power outage"
+  },
+  "dollar-rate-nigeria-official-vs-parallel": {
+    "scene": "a Nigerian man at a bureau de change counter in Lagos comparing a small stack of dollar notes and naira notes, calculator beside him, thoughtful expression, glass counter, blurred shop interior behind, no readable text or logos",
+    "alt": "Nigerian man at a bureau de change counter comparing dollar and naira notes before changing money"
+  },
+  "dangote-diesel-price-cut-nigeria": {
+    "scene": "a Nigerian man filling a yellow jerrycan with diesel at a filling station pump in soft morning light, attendant holding the nozzle, price board blurred and unreadable in the background, no readable text, numbers or logos",
+    "alt": "Nigerian man filling a yellow jerrycan with diesel at a filling station pump in the morning"
   }
 }

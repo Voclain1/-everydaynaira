@@ -5,9 +5,9 @@ description: "Treasury bills in Nigeria explained simply: 91, 182 and 364-day te
 tagline: "A treasury bill is a short loan you give the Federal Government. You buy it at a discount, and the government pays you the full face value when it matures."
 focusKeyword: "treasury bills Nigeria how to buy"
 keyTakeaways: ["Treasury bills are short-term Federal Government debt sold in 91, 182 and 364-day tenors.", "The primary auction minimum is ₦50,001,000, but banks sell smaller amounts in the secondary market.", "The stop rate is a discount rate, so your true yield on the money you actually pay is higher.", "Since an October 2025 tax directive, 10% withholding tax applies to treasury bill interest, despite older pages that still say tax-free.", "Rates change at every auction, so always check the latest result before you buy."]
-sources: [{publisher: "Nairametrics", title: "CBN raises 364-day Treasury Bills rate to 17.75%, highest since January 2026", url: "https://nairametrics.com/2026/12/10/cbn-raises-364-day-treasury-bills-rate-to-17-75-highest-since-january-2026/"}, {publisher: "Nairametrics", title: "Investors commit N1.48 trillion to 364-day NTBs as CBN allots N1.39 trillion", url: "https://nairametrics.com/2026/12/03/investors-commit-n1-48-trillion-to-364-day-ntbs-as-cbn-allots-n1-39-trillion/"}, {publisher: "Stanbic IBTC Bank", title: "Treasury Bills", url: "https://www.stanbicibtcbank.com/nigeriabank/corporate-and-investment/global-markets/Products-and-Services/Treasury-Bills"}, {publisher: "Legal 500", title: "FIRS Imposes 10% Withholding Tax On Interest From Short-Term Instruments", url: "https://www.legal500.com/intelligence/nigeria/tax/firs-imposes-10-withholding-tax-on-interest-from-short-term-instruments"}]
+sources: [{publisher: "Nairametrics", title: "Nigeria one-year T-bill rate climbs 10bps to 17.85% despite N3.54 trillion in bids, highest since January 7 (17 Dec 2026)", url: "https://nairametrics.com/2026/12/17/nigerias-one-year-t-bill-rate-climbs-10bps-to-17-85-despite-n3-54-trillion-in-bids-highest-since-january-7/"}, {publisher: "Nairametrics", title: "CBN raises 364-day Treasury Bills rate to 17.75%, highest since January 2026", url: "https://nairametrics.com/2026/12/10/cbn-raises-364-day-treasury-bills-rate-to-17-75-highest-since-january-2026/"}, {publisher: "Nairametrics", title: "Investors commit N1.48 trillion to 364-day NTBs as CBN allots N1.39 trillion", url: "https://nairametrics.com/2026/12/03/investors-commit-n1-48-trillion-to-364-day-ntbs-as-cbn-allots-n1-39-trillion/"}, {publisher: "Stanbic IBTC Bank", title: "Treasury Bills", url: "https://www.stanbicibtcbank.com/nigeriabank/corporate-and-investment/global-markets/Products-and-Services/Treasury-Bills"}, {publisher: "Legal 500", title: "FIRS Imposes 10% Withholding Tax On Interest From Short-Term Instruments", url: "https://www.legal500.com/intelligence/nigeria/tax/firs-imposes-10-withholding-tax-on-interest-from-short-term-instruments"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-15T12:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "savings"
 author: "benedict"
 tags: ["Savings", "Explainer"]
@@ -35,7 +35,7 @@ Treasury bills come in three main tenors. Tenor simply means how long your money
 | 182 days | 6 months | Money for a goal later in the year |
 | 364 days | 12 months | Money you can leave for a full year |
 
-**Latest rates (checked 15 December 2026):** at the CBN auction on 9 December 2026, stop rates rose to **16.34% for 91-day bills, 16.59% for 182-day bills and 17.75% for 364-day bills** — the one-year rate at an 11-month high, as reported by [Nairametrics](https://nairametrics.com/2026/12/10/cbn-raises-364-day-treasury-bills-rate-to-17-75-highest-since-january-2026/) from the official auction results. A week earlier, on 2 December, they were 16.29%, 16.35% and 16.99%. Please note the dates: rates change at every auction, and the next one can give a higher or lower rate. Never treat an old rate as today's rate — always confirm the current rate with your bank before you buy.
+**Latest rates (checked 17 December 2026):** at the CBN auction on 16 December 2026, stop rates rose again to **16.49% for 91-day bills, 16.66% for 182-day bills and 17.85% for 364-day bills** — the one-year rate at its highest since January 2026, as reported by [Nairametrics](https://nairametrics.com/2026/12/17/nigerias-one-year-t-bill-rate-climbs-10bps-to-17-85-despite-n3-54-trillion-in-bids-highest-since-january-7/) from the official auction results. Demand was heavy: investors bid ₦3.68 trillion for ₦1 trillion on offer, and the CBN allotted ₦2.09 trillion. The bills settle on 17 December 2026 and mature on 18 March, 17 June and 16 December 2027. The next auction is expected around 23 December, but the CBN sets the calendar — rates change at every auction, so never treat an old rate as today's rate. Always confirm the current rate with your bank before you buy.
 
 Rates also move with the CBN policy rate; see [what the CBN interest rate means for loans and savings](/cbn-interest-rate-23-percent-what-it-means-for-loans-and-savings-nigeria/).
 
@@ -60,22 +60,27 @@ One warning: some apps pool small amounts. Check whether you are buying an actua
 
 ## Discount rate vs true yield: a worked example
 
-Let us go slowly with real numbers from the 2 December 2026 auction, where the 364-day stop rate was 16.99%. That rate is dated and will change.
+Let us go slowly with real numbers from the 16 December 2026 auction, where the 364-day stop rate was 17.85%. That rate is dated and will change.
 
 The stop rate is a **discount rate**. It is worked out on the face value, not on the money you actually pay. Your **true yield** is worked out on the money you actually pay, so it is higher.
 
-Say you buy a 364-day bill with a face value of ₦1,000,000 at a discount rate of 16.99%:
+Say you buy a 364-day bill with a face value of ₦1,000,000 at a discount rate of 17.85%:
 
 | Item | Amount |
 | --- | --- |
 | Face value at maturity | ₦1,000,000.00 |
-| Discount (interest before tax): ₦1,000,000 × 16.99% × 364 ÷ 365 | ₦169,434.52 |
-| What you pay today: ₦1,000,000 − ₦169,434.52 | ₦830,565.48 |
-| True yield before tax: ₦169,434.52 ÷ ₦830,565.48, annualised | About 20.46% |
+| Discount (interest before tax): ₦1,000,000 × 17.85% × 364 ÷ 365 | ₦178,010.96 |
+| What you pay today: ₦1,000,000 − ₦178,010.96 | ₦821,989.04 |
+| True yield before tax: ₦178,010.96 ÷ ₦821,989.04, annualised | About 21.7% |
+| Less 10% withholding tax on the interest | −₦17,801.10 |
+| Net interest you keep | ₦160,209.86 |
+| Net amount at maturity, before any bank fees | ₦982,198.90 |
 
-So 16.99% discount gives about 20.46% true yield before tax. Always ask which rate you are being quoted; comparing a discount rate with another product's true yield will mislead you.
+With ₦100,000 face value at the same rate, the maths scales down exactly: you pay about **₦82,199** today, gross interest is **₦17,801**, withholding tax takes **₦1,780**, and you keep **₦16,021** net — a net maturity amount of about **₦98,220** before bank fees. Note the face value is what matures; if you instead invest a full ₦100,000 cash, you would buy a slightly larger face value, so ask your bank to state both numbers in writing.
 
-If your goal is a fixed amount by a fixed date, our [savings goal calculator](/tools/savings-goal-calculator/) can help you work out how much to set aside each month.
+For comparison at the same auction, ₦1,000,000 face value: 91-day at 16.49% costs ₦958,888 today (net interest after tax ₦37,001); 182-day at 16.66% costs ₦916,928 (net interest after tax ₦74,765). Shorter bills pay less total interest because your money is locked for less time — compare the annualised yield, not just the naira amount.
+
+So 17.85% discount gives about 21.7% true yield before tax. Always ask which rate you are being quoted; comparing a discount rate with another product's true yield will mislead you.
 
 ## Tax: the rule changed, and sources conflict
 
@@ -108,7 +113,7 @@ At the CBN primary auction, the minimum is ₦50,001,000. Through a bank's secon
 
 ### Is the stop rate the same as what I earn?
 
-No. The stop rate is a discount rate based on face value. Your true yield, based on the smaller amount you actually pay, is higher. In our dated example, a 16.99% discount rate on a 364-day bill gave a true yield of about 20.46% before tax.
+No. The stop rate is a discount rate based on face value. Your true yield, based on the smaller amount you actually pay, is higher. In our dated example, a 17.85% discount rate on a 364-day bill gave a true yield of about 21.7% before tax.
 
 ### Do I pay tax on treasury bill interest?
 
@@ -126,4 +131,4 @@ They are obligations of the Federal Government, which makes them one of the safe
 
 A treasury bill is a simple product: lend to the Federal Government for 91, 182 or 364 days, buy at a discount, and receive the face value at maturity. Most savers will buy through a bank's secondary market, not the ₦50,001,000 primary auction. Always separate the discount rate from the true yield, confirm the 10% withholding tax treatment and all fees in writing, and check the latest auction result because rates change. Done with open eyes, treasury bills can be a calm home for money you will not need until a known date.
 
-*Disclaimer: Rates in this article are dated examples from the CBN auction of 2 December 2026 and will change at later auctions. Tax rules can also change. This article is general education, not personal financial advice. Confirm the current rate, minimum, fees and tax treatment with your bank or broker before you buy.*
+*Disclaimer: Rates in this article are dated examples from the CBN auction of 16 December 2026 and will change at later auctions. Tax rules can also change. This article is general education, not personal financial advice. Confirm the current rate, minimum, fees and tax treatment with your bank or broker before you buy.*
