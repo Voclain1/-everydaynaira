@@ -5,9 +5,9 @@ description: "Understand CBN SMS alert charge rules in Nigeria, when notificatio
 tagline: "A few naira per SMS may look harmless until you count the messages. The key question is whether each charge matches the service delivered."
 focusKeyword: "SMS alert charges in Nigeria"
 keyTakeaways: ["The published CBN 2020 Guide to Charges permits cost-recovery SMS fees for customer-induced transactions.","The same guide says bank-induced transaction alerts carry no SMS charge and email notifications are free.","There is no single universal SMS tariff in that guide; check your specific bank's schedule.","Never disable all transaction notifications just to save a small amount; ask about secure email or app alternatives.","A 2026 CBN revision was circulated as an exposure draft, so draft changes should not be presented as final rules."]
-sources: ["cbn-guide-charges-2020","cbn-draft-guide-charges-2026","cbn-complaints-page","cbn-consumer-protection-regs"]
+sources: ["cbn-guide-charges-2020","cbn-draft-guide-charges-2026","cbn-complaints-page","cbn-consumer-protection-regs","access-bank-rates-guide-2026","uba-sms-tariff-2026"]
 date: "2026-11-19T16:47:00+01:00"
-updated: "2026-11-19T16:47:00+01:00"
+updated: "2026-12-18T12:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
 author: "benedict"
@@ -50,16 +50,16 @@ A proper breakdown is more useful than an argument about a number on its own.
 
 ## How much can SMS alerts cost per month?
 
-Here is a **hypothetical example**, not a statement of any bank's official tariff:
+Prices differ by bank, so use real published examples. Checked in December 2026, Access Bank's rates guide lists transactional SMS at **₦6.80 per SMS** on most personal accounts, and UBA's September 2026 tariff lists **₦6 per SMS** on most savings, current, SME and domiciliary accounts (free on NextGen). Your bank may charge less, more, or nothing — check its tariff sheet.
 
-| Charged SMS messages in one month | If your bank charged ₦5 per SMS |
-| --- | --- |
-| 10 | ₦50 |
-| 30 | ₦150 |
-| 60 | ₦300 |
-| 100 | ₦500 |
+| Charged SMS messages in one month | At ₦6 per SMS | At ₦6.80 per SMS |
+| --- | --- | --- |
+| 10 | ₦60 | ₦68 |
+| 30 | ₦180 | ₦204 |
+| 60 | ₦360 | ₦408 |
+| 100 | ₦600 | ₦680 |
 
-The maths is simple: **number of billable messages × your bank's actual price**. Your real cost could be lower, higher or zero, depending on the institution, product and notification method.
+The maths is simple: **number of billable messages × your bank's actual price**. Remember that 7.5% VAT can apply on top of the bank's fee, so the debit on your statement may be slightly higher than the table.
 
 If you receive 60 alerts but your statement contains charges for 100, ask why. It could involve messages that were delivered but not noticed, bundled billing or an error. Your bank should be able to identify the billable activity.
 
