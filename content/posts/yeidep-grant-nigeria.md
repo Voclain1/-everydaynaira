@@ -8,7 +8,7 @@ focusKeyword: "YEIDEP grant"
 keyTakeaways: ["YEIDEP is a real Federal Ministry of Youth Development programme for Nigerians aged 18–50, with reported grants of ₦50,000 to ₦500,000 for business and agriculture.", "Registration for the current batch is in person at 13 partner banks and it is free. There is no official online registration link — any WhatsApp or website form asking for your BVN is a red flag.", "Two closing dates are in circulation: 15 January 2027 (announced 14 December) and 15 February 2027 (announced 25 November). No written notice settling it has been published, so work with the earlier date.", "Payments are planned to start 5 January 2027 in batches, but no grant has been paid yet and registering does not guarantee you will be selected or get ₦500,000. Do not borrow money expecting this grant."]
 sources: [{publisher: "Federal Ministry of Youth Development", title: "Schedule of Activities for YEIDEP (25 Apr 2025)", url: "https://fmyd.gov.ng/2025/04/25/schedule-of-activities-for-yeidep/"}, {publisher: "Vanguard", title: "YEIDEP plans repatriation of $3bn donor funds, coordinator says (Dec 2026)", url: "https://www.vanguardngr.com/2026/12/yeidep-plans-repatriation-of-3bn-donor-funds-coordinator-says/"}, {publisher: "Nigeria Startup News", title: "FG ₦500,000 Grant – Nigerians to Register Before Two-Year Suspension Begins (Dec 2026)", url: "https://www.nigeriastartupact.ng/fg-%E2%82%A6500000-grant-nigerians-to-register-before-two-year-suspension-begins/"}, {publisher: "Africa Check", title: "Nigeria's Fidelity Bank not offering training or grants with youth agricultural scheme (30 Apr 2026)", url: "https://africacheck.org/fact-checks/meta-programme-fact-checks/nigerias-fidelity-bank-not-offering-training-or-grants"}, {publisher: "Tribune", title: "FG disowns fake N500,000 YEIDEP grant flyer (17 Apr 2026)", url: "https://tribuneonlineng.com/fg-disowns-fake-n500000-yeidep-grant-flyer/amp/"}]
 date: "2026-12-18T09:00:00+01:00"
-updated: "2026-12-18T12:00:00+01:00"
+updated: "2026-12-19T09:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "Explainer"]
@@ -108,3 +108,5 @@ The programme says 5 January 2027, in batches. No payment had been made as of mi
 No. Registration and account opening are free. Anybody asking for a registration, processing or activation fee is running a scam.
 
 A related forwarded message is doing the rounds about a government loan code: our [CREDICORP SPARK guide](/credicorp-spark-loan-ussd-code/) separates the real *347*333# code from the unconfirmed promises around it.
+
+Another grant name in forwarded messages is NERSI: our [NERSI ₦50,000 grant guide](/nersi-50000-grant-nigeria/) explains why that one has no application at all — and how to spot the fake registration links.

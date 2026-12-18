@@ -6,9 +6,9 @@ description: "Can't transfer or withdraw? A PND (Post No Debit) restriction may 
 tagline: "A PND does not mean your money is gone. It means the bank has stopped money from leaving your account — and you have the right to know why."
 focusKeyword: "bank PND restriction Nigeria"
 keyTakeaways: ["A PND (Post No Debit) stops money from leaving your account — no transfers, withdrawals or card payments — but money can usually still come in.", "A stricter version, Post No Debit or Credit, stops money coming in as well; ask your bank which one is on your account.", "The most common reason today is a missing or mismatched BVN or NIN, but fraud reports, court orders and law-enforcement instructions can also cause a restriction.", "Only your bank can tell you the exact reason and only your bank can lift it — ask in writing, provide the documents asked for, and keep copies of everything.", "If the bank will not explain or act, complain in writing first, then escalate to the CBN Consumer Protection Department."]
-sources: ["cbn-how-to-complain", "cbn-complaints-page", "cbn-consumer-protection-regs", "cbn-finlit", "nibss", "efcc"]
+sources: ["cbn-how-to-complain", "cbn-complaints-page", "cbn-consumer-protection-regs", "cbn-finlit", "nibss", "efcc", "lawyard-pnd-court-judgment-2026-12-18", "nairametrics-pnd-court-judgment-2026-12-17"]
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-12-15T12:00:00+01:00"
+updated: "2026-12-19T09:00:00+01:00"
 category: "banking"
 author: "benedict"
 tags: ["Banking", "Explainer"]
@@ -19,6 +19,35 @@ imageAlt: "A Nigerian woman at home looking worried at her phone after a bank tr
 You wake up on a Monday morning. Rent is due, so you open your bank app to send the money. The transfer fails. You try again. It fails again. You try the ATM, and the card does not work either. Your balance is still there on the screen, but your money will not move.
 
 That is what a bank restriction feels like. Nobody called to explain. This guide explains it in plain words: what a PND is, why it happens, and the steps to get your account working again.
+
+## Update, 19 December 2026: a court has capped fraud-complaint freezes at 72 hours
+
+If your bank froze your account because somebody complained about fraud, there is now a court judgment you should know about.
+
+On Tuesday 15 December 2026, the Federal High Court in Abuja (Justice S. O. Ibrahim, Suit No. FHC/ABJ/CS/1076/2026) ruled that a bank cannot keep your account on Post-No-Debit (PND) restriction forever just because a fraud complaint came in. In plain language, the court said:
+
+- **72 hours is the limit without a court order.** A temporary restriction after a fraud complaint must not go beyond 72 hours unless a valid court order backs it. No restriction should be open-ended.
+- **The bank must tell you within 48 hours.** If your account is restricted, the bank has to notify you within 48 hours of placing the restriction — not leave you to find out at the ATM.
+- **The person who complained must report properly.** Whoever reported the suspected fraud to the bank must also make a formal complaint to the Nigeria Police Force or an anti-graft agency for investigation. A phone call to the bank alone is not enough to keep your money locked.
+- **The CBN must rewrite its rule.** The court ordered the Central Bank of Nigeria to revise Paragraph 3 of its 2015 Industry Fraud Desks circular (No. BPS/DIR/GEN/CIR/02/004, 11 June 2015) within 14 days of being served the order. If it does not, that paragraph is struck down and replaced with the 48–72-hour rule above. Note: the 14 days runs from when the order is served on the CBN, and that service date has not been published — so anybody giving you an exact deadline date is guessing.
+
+### What this judgment does NOT do
+
+Read this part carefully, because forwarded messages will exaggerate it:
+
+- It does **not** ban all temporary restrictions. If there is extreme urgency — fraud happening right now, a stolen card being drained — a bank can still restrict first and sort out the court order after, within the time limit.
+- It does **not** automatically unfreeze your account. If a court order, EFCC, NFIU or another lawful authority is behind your restriction, this judgment does not by itself remove it.
+- It did **not** cancel the CBN's whole 2015 circular — only the part that allowed indefinite restrictions on a mere complaint.
+
+### What to do if your account is on PND right now
+
+1. **Ask the bank in writing** (email is best, so you have proof): Why was my account restricted? On what date and time did the restriction start? Is there a court order, and can I see it?
+2. **Count the hours.** If the restriction came from a fraud complaint, has no court order behind it, and has passed 72 hours, say so plainly in your letter and ask for it to be lifted.
+3. **Ask about your 48-hour notification.** If nobody told you within 48 hours, put that in writing too.
+4. **Escalate if the bank goes quiet.** Our guide on [how to report a bank to the CBN](/how-to-report-a-bank-to-cbn-in-nigeria/) shows the complaint route, including the CBN's consumer protection contact. Keep every reply, reference number and screenshot.
+5. **If the money in dispute was sent to you by mistake**, that is a different problem with its own process — see [how to reverse money sent to a wrong account](/how-to-reverse-money-sent-to-wrong-account-in-nigeria/). Do not spend money you know is not yours while you argue about the freeze.
+
+We will update this guide again when the CBN publishes its revised circular. Until then: a fraud complaint can pause your account briefly, but after this judgment, it cannot lock it indefinitely without a judge's order.
 
 ## PND meaning in banking: what is PND?
 
@@ -127,6 +156,18 @@ Guides that have read the CBN's BVN framework report that, where a restriction f
 ### What if the bank says it is a court order but will not show it to me?
 
 Ask the bank to confirm in writing that a court order exists, which court made it, and what it covers. If you believe the order does not exist or has expired, that is a matter for a lawyer — a complaint to the bank alone may not settle it.
+
+### How long can a bank freeze my account without a court order?
+After the Federal High Court judgment of 15 December 2026, a temporary PND restriction placed because of a fraud complaint must not exceed 72 hours unless a valid court order supports it. Extreme-urgency cases (fraud in progress) can still be restricted immediately, but the time limit and notification duty apply.
+
+### Must my bank tell me when it places a PND restriction?
+Yes. The court directed that banks notify the account holder within 48 hours of imposing a fraud-complaint restriction.
+
+### Does the court judgment mean my frozen account will open automatically?
+No. Restrictions backed by a court order or another lawful authority (for example EFCC or NFIU) are not lifted by this judgment alone. Ask your bank in writing for the reason, the start date and whether a court order exists, then escalate to the CBN if the bank cannot justify a restriction older than 72 hours.
+
+### What must the person who reported fraud against my account do?
+Under the judgment, the complainant must formally report to the Nigeria Police Force or an anti-graft agency for investigation — a complaint to the bank alone cannot sustain an indefinite restriction.
 
 ## The bottom line
 

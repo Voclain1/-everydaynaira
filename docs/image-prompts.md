@@ -619,3 +619,11 @@ Save as `image-inbox/credicorp-spark-loan-ussd-code.png` · alt text: "Nigerian 
 ```
 a Nigerian market woman at her stall dialling a USSD code on a basic feature phone, goods behind her, thoughtful expression, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## FG ₦50,000 NERSI Grant: You Cannot Apply — Here Is How It Really Works
+
+Save as `image-inbox/nersi-50000-grant-nigeria.png` · alt text: "Nigerian woman reading a text message on a basic phone outside her home"
+
+```
+a middle-aged Nigerian woman outside her modest home reading an SMS on a basic feature phone, hopeful but cautious expression, neighbouring houses and a water tank softly behind her, no readable text, numbers or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
