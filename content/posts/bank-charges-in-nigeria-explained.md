@@ -3,7 +3,7 @@ title: "Understanding All the Bank Charges on Your Bank Account in Nigeria"
 seoTitle: "Bank Charges in Nigeria: Full Fee List"
 slug: "bank-charges-in-nigeria-explained"
 date: "2026-04-18T23:17:59+01:00"
-updated: "2026-12-15T22:00:00+01:00"
+updated: "2026-12-18T12:00:00+01:00"
 category: "banking"
 tags: ["Explainer"]
 author: "benedict"
@@ -11,8 +11,8 @@ description: "Transfer fees ₦10–₦50, other-bank ATM ₦100, stamp duty ₦
 tagline: "Understand the common bank charges on your account in Nigeria, what they mean, and why banks deduct them. Learn which fees are normal, which ones deserve attention, and how to reduce unnecessary charges."
 focusKeyword: "bank charges in Nigeria"
 keyTakeaways: ["Most bank charges in Nigeria are legitimate, but often poorly explained.", "The CBN published revised charges in April 2026 as an exposure draft, not a verified final replacement: check the current CBN circular and your bank tariff before treating draft fees as effective.", "The published 2020 electronic-transfer caps are ₦10, ₦25 and ₦50 by amount band; later confirmed ATM and tax changes apply separately.", "VAT (7.5%) and stamp duty (₦50 on transfers of ₦10,000 or more, generally paid by the sender since January 2026) are government charges, not bank profit.", "Your own bank\u0027s ATM is free; other banks\u0027 ATMs cost ₦100 per ₦20,000 withdrawn, with a disclosed surcharge at off-site machines.", "Unclear or repeated deductions can be disputed through your bank and escalated to the CBN."]
-sources: ["cbn-guide-charges-2020","cbn-draft-guide-charges-2026","cbn-atm-faq-2025","ncc-ussd-2025","nigeria-tax-act-2025","cbn-how-to-complain","kuda-stamp-duty"]
-reviewed: "2026-11-19"
+sources: ["cbn-guide-charges-2020","cbn-draft-guide-charges-2026","cbn-atm-faq-2025","ncc-ussd-2025","nigeria-tax-act-2025","cbn-how-to-complain","kuda-stamp-duty","kuda-cbn-cash-policy-2026"]
+reviewed: "2026-12-18"
 wpId: 402
 image: /images/posts/bank-charges-in-nigeria-explained.webp
 imageAlt: "A hand holding a phone with debit alerts above a highlighted bank statement"
@@ -47,6 +47,7 @@ Here is the quick version, so you can check any deduction on your account in sec
 | SMS alerts | A small charge per message, to cover the bank's cost | Email alerts are free under the 2020 guide |
 | Account maintenance — current account | Up to ₦1 per ₦1,000 on certain debits | Savings accounts don't pay this one |
 | USSD banking session | ₦6.98 per session (up to 120 seconds) | Deducted from airtime since 3 June 2025 |
+| Cash withdrawal above weekly limit | 3% of the excess (individuals), 5% (companies) | Weekly cash limit ₦500,000 individual / ₦5 million company across all channels since 1 January 2026; ATM capped at ₦100,000 a day |
 | VAT on bank fees | 7.5% of the bank's fee | Government tax — the bank just collects it |
 
 **What about statements, business accounts and student accounts?** There is no single fixed price we can honestly give you for bank statements, business-account fees or student-account maintenance — each bank sets its own, and it depends on your account package. So ask your bank for its current price list (they call it a tariff sheet), and challenge any deduction you cannot find on it. One more thing: you may have seen new charge figures from a CBN document in April 2026. That was only a draft for discussion, and we have not seen proof it became final. That is why the table above sticks to the published 2020 limits, plus the later changes that were confirmed. We explain each charge properly below.
@@ -76,6 +77,14 @@ This means that when your bank charges you for a transfer, ATM withdrawal, card 
 The VAT is not a bank invention. The bank is simply collecting it on behalf of the government.
 
 So if you see "VAT" on your statement next to a banking fee, it is a legitimate line item — not a hidden extra. It is the government's cut of the service charge.
+
+### Cash withdrawal excess fee (since 1 January 2026)
+
+This is the big cash charge many people miss. Since 1 January 2026, the CBN's revised cash policy sets a weekly cash withdrawal limit of **₦500,000 for individuals** and **₦5 million for companies**, counting ATM, POS and banking-hall cash together. ATM withdrawals are also capped at **₦100,000 a day**.
+
+Go above the weekly limit and the bank charges a fee on **only the excess**: **3% for individuals, 5% for companies**. So if you withdraw ₦700,000 cash in one week, the excess is ₦200,000 and the fee is 3% × ₦200,000 = **₦6,000**. Planning big cash needs across two weeks, or using transfers instead, avoids it. Cash deposits no longer have a limit or excess fee.
+
+One checkpoint to watch: the Senate has asked the CBN for a certified final Guide to Charges around 1 January 2027. Until that lands, the April 2026 figures remain a draft — we will update this guide when the final version is confirmed.
 
 ### ATM withdrawal charges
 

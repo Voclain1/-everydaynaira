@@ -5,9 +5,9 @@ description: "If your BVN or NIN has fallen into the wrong hands, do not panic �
 tagline: "Your BVN or NIN is in the wrong hands. Do not panic. Follow these steps in order, and do not share anything else."
 focusKeyword: "what to do if BVN compromised Nigeria"
 keyTakeaways: ["Tell your bank first — before anything else. Speed matters more than anything you do later.", "A BVN or NIN alone cannot empty your account, but together with your phone, PIN or OTP, it can open doors for a fraudster.", "Never share your OTP, PIN or password with anyone who calls or messages you. No real bank or official will ask for them.", "If a loan or account was opened in your name, report it in writing to the bank and the police, and keep every receipt and reference number.", "Report misuse of your personal data to the NDPC, and keep checking your statements for at least three months."]
-sources: ["cbn-fraud-and-scam", "ndpc-breach-portal", "efcc", "ncc-fraud", "nibss", {publisher: "Pulse Nigeria", title: "CBN BVN Rules From May 1: 8 Key Changes That Could Affect Your Bank Account", url: "https://www.pulse.ng/story/cbn-bvn-rules-2026041008592002699"}]
+sources: ["cbn-fraud-and-scam", "ndpc-breach-portal", "efcc", "ncc-fraud", "nibss","newtelegraph-bvn-framework-2026", {publisher: "Pulse Nigeria", title: "CBN BVN Rules From May 1: 8 Key Changes That Could Affect Your Bank Account", url: "https://www.pulse.ng/story/cbn-bvn-rules-2026041008592002699"}]
 date: "2026-11-24T12:00:00+01:00"
-updated: "2026-12-16T12:00:00+01:00"
+updated: "2026-12-18T12:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "How-to guide"]
@@ -110,6 +110,14 @@ Ask the lender for the details: when was the account opened, and what phone numb
 
 We could not verify a single hotline or portal that clears a false loan from your name in one step. The real process is slower: report in writing, to the lender, the police, and the regulator, and follow up until you have a written answer.
 
+## New BVN rules since 1 May 2026
+
+Three CBN rule changes matter if your BVN has been compromised:
+
+- **You can change the phone number linked to your BVN only once.** So if you must change numbers after a scam, choose a number you will keep for years — do not burn your one change on a temporary SIM.
+- **BVN enrolment is now for people aged 18 and above.** Anyone younger uses a guardian-managed account instead.
+- **Banks keep a temporary fraud watchlist.** A BVN linked to a suspected fraudulent transaction can stay on it for up to **24 hours**, and the bank must contact the owner for clarification. If your bank calls about a flagged transaction, respond quickly — but still verify the caller by calling the bank back on its official number, never by sharing your OTP.
+
 ## Frequently asked questions
 
 ### Can someone use my NIN or BVN to withdraw money from my account?
@@ -131,6 +139,10 @@ Tell your bank first, then report to the police. The police report creates an of
 ### A website says it can check whether my BVN is blacklisted. Should I use it?
 
 No. We could not verify any public website where you can check your BVN status or see the accounts linked to it. Such sites are a known fraud risk. Check with your bank directly, in a branch or through its official app.
+
+### Can I change my BVN phone number?
+
+Only once, under the CBN rules that took effect on 1 May 2026. Ask your bank to process it, and choose a number you plan to keep long-term before you use up that one change.
 
 ## The bottom line
 
