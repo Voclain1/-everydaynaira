@@ -45,7 +45,7 @@ Some applicants have reported approval notifications around ₦15,000, and forwa
 
 ## If verification fails
 
-Some applicants are hitting "NIN and BVN verification failed" messages. That usually means the details do not match across records — a name spelled differently on your NIN and your bank account, or a different date of birth. Fix the mismatch at your bank or NIMC office first; re-dialling ten times will not change what the records say. Our [BVN and NIN guide](/bvn-or-nin-has-been-compromised-in-nigeria/) explains how the two records connect.
+Some applicants are hitting "NIN and BVN verification failed" messages. That usually means the details do not match across records — a name spelled differently on your NIN and your bank account, or a different date of birth. Fix the mismatch at your bank or NIMC office first; re-dialling ten times will not change what the records say. Our [BVN and NIN guide](/what-to-do-if-your-bvn-or-nin-has-been-compromised-in-nigeria/) explains how the two records connect.
 
 ## How scammers will use this — and how to stay safe
 
