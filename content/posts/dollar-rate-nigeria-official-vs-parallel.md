@@ -18,6 +18,8 @@ imageAlt: "Nigerian man at a bureau de change counter comparing dollar and naira
 
 If you checked the dollar rate this week, you probably saw two numbers and wondered which one is the real one. On **Thursday 17 December 2026**, the official rate was **₦1,399.38 per dollar**, while parallel-market dealers were selling at about **₦1,535**.
 
+> **Rates snapshot — checked Friday 18 December 2026.** Official NFEM weighted average: **₦1,396.71/$** (Thursday 17 December; up from ₦1,399.38 on Wednesday). Parallel market Friday morning: about **₦1,521 buy / ₦1,530 sell**. Gap: roughly ₦133. Rates move daily — check before you change money. Sources: CBN figures via Investors King / fxrates.ng, 18 Dec 2026. The worked examples below use Thursday's figures.
+
 That is a gap of roughly **₦136 on every single dollar**. On $1,000, it is about ₦136,000. So this is not small talk — it is real money. Let us break down why the two prices exist, who gets which one, and what you should actually do.
 
 > **Rate snapshot (checked 17 December 2026 — re-check before you transact):** Official NFEM ₦1,399.38/$ (Wednesday 16 Dec closing figure). Parallel market about ₦1,526 buying / ₦1,535 selling early Thursday. Rates move during the day and differ by city and dealer.
