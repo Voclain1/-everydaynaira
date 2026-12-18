@@ -863,5 +863,35 @@
     "publisher": "Paystack Status",
     "title": "Nigeria: Delayed Transfers Processing (resolved 16 Dec 2026)",
     "url": "https://status.paystack.com/cmxpts2z400e21amlcovbiyep"
+  },
+  "fmhapr-nersi-faq": {
+    "date": "December 2026 (checked)",
+    "publisher": "Federal Ministry of Humanitarian Affairs and Poverty Reduction",
+    "title": "NERSI: Frequently Asked Questions on the ₦50,000 Relief Support",
+    "url": "https://fmhapr.gov.ng/news/nersi-frequently-asked-questions-on-the-₦50000-relief-support/"
+  },
+  "tribune-nersi-beneficiaries-2026-12-17": {
+    "date": "17 December 2026",
+    "publisher": "Nigerian Tribune",
+    "title": "Over two million Nigerians benefitted from FG's N50,000 cash transfer — Minister",
+    "url": "https://tribuneonlineng.com/over-two-million-nigerians-benefitted-from-fgs-n50000-cash-transfer-minister/amp/"
+  },
+  "legit-nersi-beneficiaries-2026-12-17": {
+    "date": "17 December 2026",
+    "publisher": "Legit.ng",
+    "title": "N50,000 Grant: Beneficiaries Break Silence, Reveal How FG's Cash Support Changed Lives",
+    "url": "https://www.legit.ng/business-economy/economy/1747431-n50000-grant-beneficiaries-break-silence-reveal-how-fgs-cash-support-changed-lives/"
+  },
+  "lawyard-pnd-court-judgment-2026-12-18": {
+    "date": "18 December 2026",
+    "publisher": "Lawyard",
+    "title": "Banks Cannot Freeze Customers' Accounts Indefinitely Without Court Order — Federal High Court Orders CBN to Review Fraud Circular in 14 Days",
+    "url": "https://www.lawyard.org/news/banks-cannot-freeze-customers-accounts-indefinitely-without-court-order-federal-high-court-orders-cbn-to-review-fraud-circular-in-14-days/"
+  },
+  "nairametrics-pnd-court-judgment-2026-12-17": {
+    "date": "17 December 2026",
+    "publisher": "Nairametrics",
+    "title": "Court orders CBN to revise circular on account blocking, gives 14-day ultimatum",
+    "url": "https://nairametrics.com/2026/12/17/court-orders-cbn-to-revise-circular-on-account-blocking-gives-14-day-ultimatum/"
   }
 }

@@ -302,5 +302,9 @@
   "credicorp-spark-loan-ussd-code": {
     "scene": "a Nigerian market woman at her stall dialling a USSD code on a basic feature phone, goods behind her, thoughtful expression, no readable text or logos",
     "alt": "Nigerian woman dialling a USSD code on a basic phone at her market stall"
+  },
+  "nersi-50000-grant-nigeria": {
+    "scene": "a middle-aged Nigerian woman outside her modest home reading an SMS on a basic feature phone, hopeful but cautious expression, neighbouring houses and a water tank softly behind her, no readable text, numbers or logos",
+    "alt": "Nigerian woman reading a text message on a basic phone outside her home"
   }
 }
