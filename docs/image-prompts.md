@@ -611,3 +611,11 @@ Save as `image-inbox/yeidep-grant-nigeria.png` · alt text: "Young Nigerian woma
 ```
 a young Nigerian woman at a bank customer service desk asking about a youth grant account, officer explaining an account form, bright branch interior, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## CREDICORP SPARK Loan: The Real *347*333# Code, and What Nobody Has Told You Yet
+
+Save as `image-inbox/credicorp-spark-loan-ussd-code.png` · alt text: "Nigerian woman dialling a USSD code on a basic phone at her market stall"
+
+```
+a Nigerian market woman at her stall dialling a USSD code on a basic feature phone, goods behind her, thoughtful expression, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```

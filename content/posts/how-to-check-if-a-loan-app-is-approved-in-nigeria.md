@@ -7,7 +7,7 @@ focusKeyword: "how to check if loan app is approved in Nigeria"
 keyTakeaways: ["Check the FCCPC's current register of approved digital lenders; approval status can change.","Match both the legal operator name and the actual app/product name, not just a familiar logo.","Some financial institutions are supervised under different regulatory regimes; verify the licence of the underlying legal entity.","Read disbursement, fees, repayment dates, late charges and data permissions before accepting.","FCCPC says enforcement of the 2025 DEON digital-lending regulations resumed after a July 20, 2026 Federal High Court ruling."]
 sources: ["fccpc-approved-register","fccpc-deon-restored-2026","fccpc-deon-2025","cbn-licensed-institutions"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-12-15T12:00:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "debt"
 tags: ["Loan apps","FCCPC","Safety"]
 author: "benedict"
@@ -136,3 +136,5 @@ Preserve messages and the contract, make a complaint through verified channels a
 The right test is **identity → register → full loan cost → data privacy → complaint route**. A legitimate-looking interface is not evidence; the regulator's current records and the actual contract are the starting point.
 
 Related guide: [how to check the FCCPC register before you borrow](/fccpc-approved-loan-apps-how-to-check-the-register/).
+
+Borrowing without an app at all is also possible now: CREDICORP's SPARK service takes applications by USSD code. Our [SPARK guide](/credicorp-spark-loan-ussd-code/) explains the real code, the unpublished terms, and the scams to avoid.

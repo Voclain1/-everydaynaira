@@ -2,7 +2,7 @@
 title: "Bank Transfer Failed but Money Was Deducted in Nigeria: What to Do"
 slug: "bank-transfer-failed-but-debited-in-nigeria"
 date: "2026-11-19T16:47:00+01:00"
-updated: "2026-11-19T16:47:00+01:00"
+updated: "2026-12-18T09:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
 author: "benedict"
@@ -10,10 +10,14 @@ description: "Debited for a failed Nigerian bank transfer? Check the status, gat
 tagline: "The money left your account. The receiver has nothing. Here is how to find out where the transfer stands without paying twice."
 focusKeyword: "bank transfer failed but money deducted in Nigeria"
 keyTakeaways: ["A debit alert alone does not prove the recipient was credited: confirm the status before sending again.","Collect the transaction reference, time, amount, sender bank and receiving bank before opening a dispute.","NIBSS says failed transfers are generally expected to reverse immediately or within 24 hours, but investigation and exceptions can take longer.","Complain to your sending bank first and request a tracking number; escalate an unresolved complaint through the CBN process.","Never pay a stranger or share an OTP to 'release' a reversal."]
-sources: ["nibss-payment-failure","nibss-nip","cbn-complaints-page","cbn-consumer-protection-regs","cbn-how-to-complain"]
+sources: ["nibss-payment-failure","nibss-nip","cbn-complaints-page","cbn-consumer-protection-regs","cbn-how-to-complain","technext-nibss-downtime-2026-12-16","paystack-delayed-transfers-2026-12-16"]
 image: "/images/posts/bank-transfer-failed-but-debited-in-nigeria.webp"
 imageAlt: "A person in a Lagos home checking a bank transfer status on a phone"
 ---
+
+> **Update — Friday 18 December 2026.** On Wednesday 16 December many Nigerians reported failed or delayed payments, including website payments (Technext, 16 Dec). NIBSS has **not** officially confirmed a nationwide outage — its status page showed most services running, with warnings on some institutions — so do not assume "NIBSS is down" explains your own failed transfer; it may sit with your bank or the receiving bank. Separately, Paystack confirmed delayed inward/outward transfers from partner downtime on 16 December (07:44–20:26 UTC), now resolved (Paystack status page).
+>
+> If money left your account: **do not pay again yet.** Check your transaction history first, keep the session ID / reference, and give reversal a chance before retrying — paying twice is how one failed transfer becomes two debits. If it has not reversed, complain to your bank with the session ID, then escalate to the CBN if the bank stalls. Published CBN timelines from earlier circulars (24-hour reversal for failed instant transfers, 2018; 72 hours for disputed web/PoS, 2020) are quoted in reports, but we have not confirmed they are the latest versions — use them as a prompt to follow up, not as a guarantee.
 
 You send ₦48,000 for an urgent purchase. Your bank alerts you that the money has left your account, but the seller says nothing arrived. The app alternates between *pending* and *successful*. You are worried that if you send it again, you could lose another ₦48,000.
 

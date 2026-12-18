@@ -298,5 +298,9 @@
   "yeidep-grant-nigeria": {
     "scene": "a young Nigerian woman at a bank customer service desk asking about a youth grant account, officer explaining an account form, bright branch interior, no readable text or logos",
     "alt": "Young Nigerian woman at a bank customer service desk asking about a youth grant account"
+  },
+  "credicorp-spark-loan-ussd-code": {
+    "scene": "a Nigerian market woman at her stall dialling a USSD code on a basic feature phone, goods behind her, thoughtful expression, no readable text or logos",
+    "alt": "Nigerian woman dialling a USSD code on a basic phone at her market stall"
   }
 }
