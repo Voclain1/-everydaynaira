@@ -67,8 +67,14 @@ for(const {file,data,content} of [...posts,...pages]){
   if(data.updated&&data.date)assert(Date.parse(data.updated)>=Date.parse(data.date),`Updated before publication: ${file}`);
   for(const id of data.sources??[])if(typeof id==="string")assert(sources[id]?.url,`Missing source ${id}: ${file}`);
   if(data.image){assert(data.imageAlt?.trim(),`Missing alt: ${file}`);assert(fs.existsSync(path.join(root,"public",data.image.replace(/^\//,""))),`Missing image: ${file}`)}
-  for(const m of content.matchAll(/\]\((\/[^)\s]+)\)/g)){
-    const raw=m[1].split(/[?#]/)[0];if(!raw)continue;const dest=normal(raw);
+  for(const m of content.matchAll(/(!?)\[([^\]]*)\]\((\/[^)\s]+)\)/g)){
+    const raw=m[3].split(/[?#]/)[0];if(!raw)continue;
+    if(m[1]==="!"){
+      assert(m[2].trim().length>=8,`Missing in-article image alt text in ${file}: ${raw}`);
+      assert(fs.existsSync(path.join(root,"public",raw.replace(/^\//,""))),`Missing in-article image in ${file}: ${raw}`);
+      continue;
+    }
+    const dest=normal(raw);
     assert(routes.has(dest),`Broken internal link in ${file}: ${raw}`);
     assert(!redirected.has(dest),`Redirecting internal link in ${file}: ${raw}`);
   }
