@@ -7,7 +7,7 @@ focusKeyword: "fake credit alert Nigeria how to confirm"
 keyTakeaways: ["An SMS alert or transfer screenshot can be faked; neither is proof of payment.", "Only money showing in your own bank app, USSD balance, or statement counts.", "Check the amount, sender name, account, and new balance before you release anything.", "Ask for the session ID or reference if a real transfer seems delayed.", "If you are caught, keep evidence and report to your bank and the police fast."]
 sources: [{publisher: "Pulse Nigeria", title: "How to Detect Fake Bank Alerts in Nigeria (Don't Get Scammed)", url: "https://www.pulse.ng/story/fake-bank-alerts-2025070711330123130"}, {publisher: "The Gazette", title: "Fake Bank Alerts in Nigeria: How to Spot and Protect", url: "https://thegazette.ng/fake-bank-alerts-nigeria/"}, {publisher: "Central Bank of Nigeria", title: "Complaint Lodgment", url: "https://www.cbn.gov.ng/FinInc/FinLit/LodgeComplaint.html"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-15T22:00:00+01:00"
+updated: "2026-12-19T12:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "How-To Guide"]
@@ -18,6 +18,18 @@ imageAlt: "A Nigerian shop seller checking her banking app balance before handin
 A customer buys goods worth ₦85,000. He taps his phone, shows you a transfer receipt, and your phone beeps with a credit alert. You hand over the goods. Later, you open your banking app and see nothing. The balance did not move. The alert was fake.
 
 This trick hits shop owners, online sellers, POS operators, and anyone who accepts transfers. The good news is that one habit stops most of it: never trust the alert alone. Confirm the money inside your own account before you release goods, cash, or service. For the wider picture, read our guide to [online scams in Nigeria](/online-scams-in-nigeria/).
+
+> **Warning, 19 December 2026: people are searching for fake-alert apps by name this Christmas**
+>
+> As Christmas trading gets busy, searches like “opay fake alert beta”, “payme fake alert” and “flash fund fake alert” are breaking out in Nigeria, and “pay me fake alert” searches are up sharply. We are naming the searches so you recognise the danger — not because every name in a search is proof of anything. The point is simple: some buyers are looking for ways to make a payment look real when no money has moved.
+>
+> So hold this rule tight this season, whether you sell in a shop, online, or from a POS stand: **an SMS alert proves nothing. A screenshot proves nothing. A “successful transfer” screen on the buyer's phone proves nothing.** The only proof is money showing inside your own bank app — right amount, right sender name, balance truly increased. If it has not entered your account, do not release the goods or the cash, no matter how much the buyer rushes you about a waiting rider or bad network.
+>
+> And if you are tempted to download any app that promises to create alerts: do not. Apart from the fraud itself, an app like that can put your own phone at risk — apps from unknown sources can steal your bank details, your OTPs and your contacts, and empty the account you were trying to protect. There is no safe version of this.
+>
+> Christmas is also peak season for fake giveaways using bank and fintech names. Before you tap any free-money link, read our guide to [Christmas giveaway scams to ignore](/christmas-giveaway-scams-nigeria/).
+
+![Fake-alert 3-step check: open your own bank app, see the money land with the right amount and sender and a truly increased balance, then release the goods. An SMS, screenshot or buyer screen proves nothing.](/images/posts/fake-credit-alert-in-nigeria-3-step-check.webp)
 
 ## How fake credit alerts work
 

@@ -7,7 +7,7 @@ focusKeyword: "how to budget for December spending in Nigeria"
 keyTakeaways: ["Ring-fence January essentials, rent and school-fee reserves before allocating discretionary festive spending.","List every planned December cost including transport, food, gifts, family contributions and travel.","Use a realistic total envelope rather than assuming year-end bonuses or customer payments will arrive.","Compare travel and celebration options according to the real total cost, not social expectations.","Avoid using a high-cost loan to fund spending that produces no future income and comes due in January."]
 sources: ["cbn-finlit","cfpb-budgets","efina-beyond-access"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-11-19T17:00:00+01:00"
+updated: "2026-12-19T12:00:00+01:00"
 category: "budgeting"
 tags: ["December budget","Family expenses","Planning"]
 author: "benedict"
@@ -134,6 +134,8 @@ It can spread costs if you know what is needed and the purchase is within budget
 You can still plan lower-cost visits or celebrations and begin a named holiday sinking fund for the following year.
 
 Before market day, check [Christmas food prices in Nigeria 2026](/christmas-food-prices-nigeria-2026/) so your food budget matches what stalls are really charging.
+
+Expecting a December bonus? Check our [13th-month salary state tracker](/13th-month-salary-states-nigeria-december-2026/) before spending it — approved is not paid.
 
 ## The bottom line
 
