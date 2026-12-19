@@ -7,7 +7,7 @@ focusKeyword: "rent relief Nigeria tax law how to claim"
 keyTakeaways: ["Rent relief is 20% of the annual rent you actually pay, capped at ₦500,000, under section 30 of the Nigeria Tax Act 2025.", "It reduces your chargeable income, not your tax bill directly, so your saving depends on your tax slice.", "You must accurately declare your rent; keep your tenancy agreement, receipts and transfer records ready for HR.", "Shared tenants claim only on the share of rent each person bears, and rent covering more than one year is spread across those years.", "Give HR your details early in the year and again whenever your rent or address changes."]
 sources: [{publisher: "Federal Republic of Nigeria", title: "Nigeria Tax Act, 2025 (Official Gazette No. 117, 26 June 2025)", url: "https://irs.gm.gov.ng/docs/national/NIGERIA_TAX_ACT_2025.pdf"}, {publisher: "Joint Revenue Board", title: "Personal Income Tax Guidelines, 2026", url: "https://irs.kg.gov.ng/JRB_2026_PIT_Guidelines_Final.pdf"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-19T12:00:00+01:00"
 category: "income"
 author: "benedict"
 tags: ["Income", "How-To Guide"]
@@ -18,6 +18,20 @@ imageAlt: "A Nigerian tenant handing rent documents to an HR officer at a bright
 Rent day is painful enough. In Lagos, Abuja, Port Harcourt or Kano, one year of rent can swallow many months of salary. The new tax law gives tenants one small help: rent relief.
 
 But hear this well — rent relief is not automatic. If you do not declare your rent, your employer will work out your PAYE tax without it, and you will pay more tax than you need to. This guide shows what the relief is, who can claim it, the proof to gather, and the exact steps to take with HR. If you first want the tax bands, read our guide to [how much PAYE tax comes out of your salary](/paye-in-nigeria-2027-how-much-tax-from-your-salary/).
+
+> **December payroll: do not let your 2026 rent relief pass you by — updated 19 December 2026**
+>
+> If you pay rent and your payslip has not shown rent relief all year, now is the time to talk to HR. December salary is the last clean chance to get your 2026 rent into payroll before the year closes on 31 December. Many offices close payroll early for Christmas, so do not wait till the last week.
+>
+> Quick reminder of how it works: rent relief is **20% of the annual rent you actually paid, capped at ₦500,000**, under section 30 of the Nigeria Tax Act 2025. Say you pay ₦1,200,000 a year for a flat on the Lagos mainland. Your relief is 20% of that — ₦240,000. But hear this well: that ₦240,000 comes off your **taxable income**, not off your tax bill naira-for-naira. If your top slice of income is taxed at 18%, you save 18% of ₦240,000, which is ₦43,200 for the year. Real money, but not ₦240,000 cash back. Nobody should promise you a big January pay rise from this alone.
+>
+> To claim it through payroll, give HR your evidence in writing: your name as the tenant, the actual rent paid and the period it covers, the house address, and your landlord's full name with one of their phone number, Tax ID or NIN. Your tenancy agreement, rent receipts and transfer records are the papers that show these things. Declare the true rent — the relief is only for rent you really paid.
+>
+> Missed December payroll? All is not lost. You can still claim what payroll did not apply when you file your own annual return, due **31 March 2027** for 2026 income. Your employer has a separate duty: the employer's annual PAYE return is due **31 January 2027**, which is one more reason to get your papers to HR now, while they are closing the year. If you are self-employed — trader, artisan, freelancer — there is no payroll route: keep your receipts and claim through your State Internal Revenue Service on that same annual return.
+>
+> One honest warning: offices work at different speeds, and some December payrolls may already be locked. Ask HR this week, in writing, and keep a copy of what you sent. If they cannot apply it in December, ask how it will be corrected, and keep your evidence safe for your March return.
+
+![Rent relief worked example: ₦1,200,000 annual rent gives ₦240,000 relief off taxable income, saving ₦43,200 tax at an 18% top rate — not ₦240,000 cash back. Relief is 20% of rent paid, capped at ₦500,000.](/images/posts/rent-relief-new-tax-law-how-to-claim-worked-example.webp)
 
 ## What rent relief is
 

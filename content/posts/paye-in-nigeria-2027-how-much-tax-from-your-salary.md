@@ -7,7 +7,7 @@ focusKeyword: "how much tax is deducted from salary in Nigeria"
 keyTakeaways: ["PAYE bands under the Nigeria Tax Act 2025 started on 1 January 2026, so the same bands are what you plan with for 2027 unless the law changes.", "The first ₦800,000 of yearly chargeable income is taxed at 0%, then 15%, 18%, 21%, 23% and 25% apply slice by slice.", "The old Consolidated Relief Allowance is gone; rent relief of 20% of rent paid, up to ₦500,000, is the new relief for tenants who declare their rent.", "On simple assumptions, ₦100,000 a month pays about ₦3,800 PAYE, ₦150,000 pays ₦10,700 and ₦300,000 pays ₦32,180.", "Your real payslip depends on how your pay is split and which deductions apply to you, so always check the figures with HR."]
 sources: [{publisher: "Federal Republic of Nigeria", title: "Nigeria Tax Act, 2025 (Official Gazette No. 117, 26 June 2025)", url: "https://irs.gm.gov.ng/docs/national/NIGERIA_TAX_ACT_2025.pdf"}, {publisher: "Voice of Nigeria", title: "Nigeria Affirms January 1 for New Tax Reform Laws", url: "https://von.gov.ng/nigeria-affirms-january-1-for-new-tax-reform-laws/"}, {publisher: "Joint Revenue Board", title: "Personal Income Tax Guidelines, 2026", url: "https://irs.kg.gov.ng/JRB_2026_PIT_Guidelines_Final.pdf"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-19T12:00:00+01:00"
 category: "income"
 author: "benedict"
 tags: ["Income", "Explainer"]
@@ -100,6 +100,12 @@ On the ₦150,000 salary above, chargeable income falls from ₦1,656,000 to ₦
 On the ₦300,000 salary, the same ₦120,000 relief saves more, because the top slice of that income is taxed at 18%. The saving is ₦21,600 a year, or ₦1,800 a month, taking PAYE from ₦32,180 to ₦30,380 a month.
 
 The lesson is simple: if you pay rent and you have not declared it, talk to HR. Silence costs you money every month.
+
+> **Before December salary lands: check your rent relief — updated 19 December 2026**
+>
+> Pay rent but never declared it to HR? December payroll is your last clean chance to get your 2026 rent relief applied before the year closes. The relief is 20% of annual rent paid, capped at ₦500,000 (section 30, Nigeria Tax Act 2025), and it reduces your taxable income — it does not cut your tax bill naira-for-naira, so do not expect a big jump in January pay.
+>
+> Send HR your tenancy agreement, rent receipts and landlord details in writing this week, before Christmas payroll closes. If December is already locked, you can still claim on your own annual return due 31 March 2027; your employer's annual PAYE return goes in by 31 January 2027. Our [rent relief guide](/rent-relief-new-tax-law-how-to-claim/) shows the exact papers HR needs.
 
 ## How to check your own payslip
 

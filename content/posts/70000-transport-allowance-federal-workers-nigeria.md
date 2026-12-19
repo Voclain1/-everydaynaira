@@ -8,7 +8,7 @@ focusKeyword: "70000 transport allowance federal workers"
 keyTakeaways: ["The ₦70,000 monthly transport allowance for federal civil servants started landing on Friday 11 December 2026, after November salaries came without it — so if you heard 'payment began in November', that was the plan, not what happened.", "It runs for six months, November 2026 to April 2027: ₦70,000 a month, ₦420,000 in total per eligible worker. It is not a lump sum, and it is separate from the ₦70,000 minimum wage.", "Only federal civil servants are in this payment. State and local government workers, pensioners and private-sector staff are not covered — labour is now pressing governors to extend it before December salaries.", "Which month the first credit covers, and when December's instalment will land, had not been officially confirmed as of 16 December 2026. Do not plan Christmas spending around a second ₦70,000 yet.", "The money comes through the federal payroll. Nobody should ask you for a fee, your PIN or an OTP to 'release' it — anyone who does is running a scam."]
 sources: ["punch-transport-allowance-payment-2026", "vanguard-transport-allowance-payment-2026", "blueprint-transport-allowance-payment-2026", "theradar-transport-allowance-payment-2026", "thecapital-peculiar-allowance-2026", "thejournal-peculiar-allowance-2026"]
 date: "2026-12-16T09:00:00+01:00"
-updated: "2026-12-18T09:00:00+01:00"
+updated: "2026-12-19T12:00:00+01:00"
 category: "income"
 author: "benedict"
 tags: ["Income", "Explainer"]
@@ -113,6 +113,8 @@ Not from this federal payment. Labour directed its state councils on 14 December
 ### Is this the same as the ₦70,000 minimum wage?
 
 No. The minimum wage is the lowest legal salary. The transport allowance is a separate, temporary ₦70,000 monthly intervention agreed with labour in October 2026, running for six months only.
+
+State workers waiting on December extras can check our [13th-month salary state tracker](/13th-month-salary-states-nigeria-december-2026/) — it separates states that have paid from those that have only approved.
 
 ### Is the peculiar allowance the same as the transport allowance?
 No. The ₦70,000 transport allowance is a six-month intervention. The 40% peculiar allowance is a separate payslip item — ₦28,000 a month on the ₦70,000 minimum-wage calculation labour announced — with arrears expected in December. Check your payslip line by line so you know which is which.

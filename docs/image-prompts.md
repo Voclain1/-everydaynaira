@@ -627,3 +627,11 @@ Save as `image-inbox/nersi-50000-grant-nigeria.png` · alt text: "Nigerian woman
 ```
 a middle-aged Nigerian woman outside her modest home reading an SMS on a basic feature phone, hopeful but cautious expression, neighbouring houses and a water tank softly behind her, no readable text, numbers or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## 13th-Month Salary in December 2026: Which States Are Paying, and Which Have Only Approved It?
+
+Save as `image-inbox/13th-month-salary-states-nigeria-december-2026.png` · alt text: "Nigerian civil servant checking a bank alert on her phone outside a government office in December"
+
+```
+a Nigerian woman civil servant in an Ankara blouse outside a modest government secretariat in warm late-afternoon light, looking down at her phone with a quiet relieved smile, colleagues blurred behind her and a danfo far in the background, phone screen blurred, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
