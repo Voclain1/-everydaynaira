@@ -9,6 +9,35 @@ export const SITE = {
   locale: "en_NG",
 };
 
+/**
+ * Social profiles shown in the header and footer. This is the one place to
+ * edit them — components/SocialLinks.tsx renders whatever is listed here.
+ *
+ * Facebook is the verified live Page (rebranded and confirmed 21 Dec 2026).
+ *
+ * TODO: WhatsApp Channel does not exist yet, so it is deliberately omitted
+ * rather than linking to a placeholder. Once the channel is created, add:
+ *   {
+ *     id: "whatsapp",
+ *     label: "WhatsApp",
+ *     href: "https://whatsapp.com/channel/<channel-id>",
+ *     ariaLabel: "EverydayNaira WhatsApp Channel (opens in a new tab)",
+ *   }
+ * The WhatsApp icon and hover styles in components/SocialLinks.tsx are
+ * already in place for that entry.
+ */
+export const SOCIAL_LINKS = [
+  {
+    id: "facebook",
+    label: "Facebook",
+    href: "https://www.facebook.com/everydaynaira",
+    ariaLabel: "EverydayNaira on Facebook (opens in a new tab)",
+  },
+] as const;
+
+/** Includes "whatsapp" so its icon/styles stay typed ready for the TODO above. */
+export type SocialLinkId = (typeof SOCIAL_LINKS)[number]["id"] | "whatsapp";
+
 export type Author = {
   slug: string;
   name: string;
