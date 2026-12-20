@@ -92,7 +92,7 @@ export function SaveGuideButton({ slug }: { slug: string }) {
       disabled={busy}
       className={
         saved
-          ? `${pillBase} border border-lime-deep/50 bg-lime text-ink shadow-sm hover:bg-lime-deep/70 disabled:opacity-60`
+          ? `${pillBase} border border-lime-deep/50 bg-lime text-on-lime shadow-sm hover:bg-lime-deep/70 disabled:opacity-60`
           : `${pillBase} border border-ink/60 text-ink hover:bg-ink hover:text-paper disabled:opacity-60`
       }
       aria-pressed={saved}

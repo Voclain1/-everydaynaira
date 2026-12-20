@@ -143,7 +143,7 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
           />
         </div>
         {error && (
-          <p className="text-sm text-red-800" role="alert">
+          <p className="text-sm text-danger" role="alert">
             {error}
           </p>
         )}

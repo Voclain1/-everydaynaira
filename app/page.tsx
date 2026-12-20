@@ -50,14 +50,14 @@ const SECTION_ORDER = ["banking", "budgeting", "savings", "money-safety", "debt"
 
 function HeadlineRow({ post }: { post: Post }) {
   return (
-    <Link href={`/${post.slug}/`} className="group grid grid-cols-[6rem_1fr] gap-3 border-t border-line py-4 first:border-t-0 first:pt-0 sm:grid-cols-[9rem_1fr] sm:gap-4 sm:py-5">
-      <PostCover post={post} className="aspect-[16/10] border border-line" />
+    <Link href={`/${post.slug}/`} prefetch={false} className="group grid grid-cols-[6rem_1fr] gap-3 border-t border-line py-4 first:border-t-0 first:pt-0 active:bg-paper-2/60 sm:grid-cols-[9rem_1fr] sm:gap-4 sm:py-5">
+      <PostCover post={post} sizes="(min-width: 640px) 144px, 96px" className="aspect-[16/10] rounded-lg border border-line" />
       <div className="min-w-0">
         <PostMeta post={post} />
         <h3 className="list-title mt-2 group-hover:underline decoration-lime-deep decoration-2 underline-offset-4">
           {post.title}
         </h3>
-        <p className="mt-2 line-clamp-2 text-[0.95rem] leading-relaxed text-ink-2">{post.tagline || post.description}</p>
+        <p className="mt-2 hidden text-[0.95rem] leading-relaxed text-ink-2 min-[26rem]:line-clamp-2">{post.tagline || post.description}</p>
       </div>
     </Link>
   );
@@ -65,12 +65,12 @@ function HeadlineRow({ post }: { post: Post }) {
 
 function SectionHeading({ kicker, title, href, linkLabel }: { kicker: string; title: string; href: string; linkLabel: string }) {
   return (
-    <div className="flex flex-col items-start gap-4 border-t-2 border-ink pt-5 sm:flex-row sm:items-end sm:justify-between">
+    <div className="flex items-end justify-between gap-4 border-t-2 border-ink pt-5">
       <div className="min-w-0">
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-2">{kicker}</p>
         <h2 className="display mt-2 text-[clamp(1.55rem,6vw,2.6rem)] leading-[1.05]">{title}</h2>
       </div>
-      <Link href={href} className="btn btn-ghost shrink-0 !py-2.5 text-sm">
+      <Link href={href} prefetch={false} className="btn btn-ghost shrink-0 !px-3.5 !py-2.5 text-sm sm:!px-5">
         {linkLabel} <Arrow />
       </Link>
     </div>
@@ -113,13 +113,45 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ---------- Topic rail: one-thumb section navigation ---------- */}
+      <nav aria-label="Sections" className="border-b border-line bg-paper-2/50">
+        <div className="wrap">
+          <ul className="no-scrollbar -mx-4 flex snap-x gap-2 overflow-x-auto px-4 py-3 sm:mx-0 sm:flex-wrap sm:px-0">
+            {SECTION_ORDER.map((category) => {
+              const topic = TOPICS.find((t) => t.category === category)!;
+              return (
+                <li key={category} className="snap-start">
+                  <Link
+                    href={topic.hub}
+                    prefetch={false}
+                    className="flex min-h-11 items-center gap-2 whitespace-nowrap rounded-full border border-line bg-card px-4 py-2 text-sm font-semibold transition-colors hover:border-ink hover:bg-lime-wash active:bg-lime active:text-on-lime"
+                  >
+                    <span className="marker" aria-hidden />
+                    {topic.name}
+                  </Link>
+                </li>
+              );
+            })}
+            <li className="snap-start">
+              <Link
+                href="/tools/"
+                prefetch={false}
+                className="flex min-h-11 items-center whitespace-nowrap rounded-full border border-ink bg-lime px-4 py-2 text-sm font-semibold text-on-lime transition-colors hover:bg-panel hover:text-lime"
+              >
+                Calculators
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
       {/* ---------- Front page: lead + top stories ---------- */}
       <section className="border-b border-line">
         <div className="wrap grid gap-8 py-8 sm:py-10 md:py-14 lg:grid-cols-[1.6fr_1fr] lg:gap-12">
           <article className="min-w-0">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-2">Top story — Banking</p>
             <Link href={`/${lead.slug}/`} className="group block">
-              <PostCover post={lead} aspect={16 / 9} className="mt-4 aspect-[16/9] border border-ink" priority />
+              <PostCover post={lead} aspect={16 / 9} className="mt-4 aspect-[16/9] overflow-hidden rounded-xl border border-ink" priority />
               <h1 className="display mt-5 text-[clamp(1.85rem,7.5vw,3.6rem)] leading-[1.05] group-hover:underline decoration-lime-deep decoration-[3px] underline-offset-[6px]">
                 {lead.title}
               </h1>
@@ -151,13 +183,13 @@ export default function Home() {
           <div className="mt-8 grid gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4">
             {dontMiss.map((p) => (
               <article key={p.slug} className="min-w-0 border-t border-line pt-6 first:border-t-0 first:pt-0 sm:border-t-0 sm:pt-0">
-                <Link href={`/${p.slug}/`} className="group block" aria-label={p.title}>
-                  <PostCover post={p} className="aspect-[16/10] border border-line" />
+                <Link href={`/${p.slug}/`} prefetch={false} className="group block" aria-label={p.title}>
+                  <PostCover post={p} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="aspect-[16/10] overflow-hidden rounded-lg border border-line" />
                 </Link>
                 <div className="mt-4">
                   <PostMeta post={p} />
                 </div>
-                <Link href={`/${p.slug}/`} className="group block">
+                <Link href={`/${p.slug}/`} prefetch={false} className="group block">
                   <h3 className="list-title mt-2.5 group-hover:underline decoration-lime-deep decoration-2 underline-offset-4">
                     {p.title}
                   </h3>
@@ -204,7 +236,7 @@ export default function Home() {
               />
               <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-2">{topic.summary}</p>
               <div className="mt-8 grid gap-8 sm:mt-10 lg:grid-cols-[1.15fr_1fr] lg:gap-10">
-                <Link href={`/${featured.slug}/`} className="group block border border-ink bg-card">
+                <Link href={`/${featured.slug}/`} prefetch={false} className="group block overflow-hidden rounded-xl border border-ink bg-card shadow-[0_1px_2px_rgb(0_0_0/0.05)] transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgb(0_0_0/0.12)]">
                   <PostCover post={featured} aspect={16 / 9} className="aspect-[16/9] border-b border-ink" />
                   <div className="p-5 sm:p-8">
                     <PostMeta post={featured} showCategory={false} />
@@ -241,8 +273,8 @@ export default function Home() {
           <ul className="mt-8 grid border-l border-t border-ink sm:grid-cols-2 lg:grid-cols-5">
             {TOOLS.map((t) => (
               <li key={t.id} className="border-b border-r border-ink">
-                <Link href={`/tools/${t.id}/`} className="group flex h-full flex-col p-6 transition-colors hover:bg-lime">
-                  <span className="flex h-11 w-11 items-center justify-center border border-ink bg-card font-mono text-lg font-semibold">₦</span>
+                <Link href={`/tools/${t.id}/`} className="group flex h-full flex-col p-6 transition-colors hover:bg-lime hover:text-on-lime">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-ink bg-card font-mono text-lg font-semibold text-ink">₦</span>
                   <h3 className="mt-5 text-lg font-bold tracking-[-0.03em] sm:mt-6 sm:text-xl">{t.name}</h3>
                   <p className="mt-2 leading-relaxed text-ink-2 group-hover:text-ink">{t.body}</p>
                   <span className="mt-auto flex items-center gap-2 pt-6 text-sm font-semibold">

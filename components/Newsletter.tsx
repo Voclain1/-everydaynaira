@@ -45,7 +45,7 @@ export function NewsletterForm({ source = "site", dark = false }: { source?: str
           required
           autoComplete="email"
           placeholder="you@example.com"
-          className={`field h-[3.25rem] flex-1 ${dark ? "!border-ink-2 !bg-ink !text-paper placeholder:text-ink-3" : ""}`}
+          className={`field h-[3.25rem] flex-1 ${dark ? "!border-panel-ink/30 !bg-panel !text-panel-ink placeholder:text-panel-ink/50" : ""}`}
         />
         <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
         <button type="submit" disabled={state === "sending"} className="btn btn-primary h-[3.25rem] justify-center disabled:opacity-60">
@@ -53,7 +53,7 @@ export function NewsletterForm({ source = "site", dark = false }: { source?: str
         </button>
       </div>
       {state === "error" && (
-        <p role="alert" className={`mt-2 text-sm ${dark ? "text-lime" : "text-red-800"}`}>
+        <p role="alert" className={`mt-2 text-sm ${dark ? "text-lime" : "text-danger"}`}>
           {msg} Check the address and try again.
         </p>
       )}
@@ -63,14 +63,14 @@ export function NewsletterForm({ source = "site", dark = false }: { source?: str
 
 export function NewsletterBand() {
   return (
-    <section id="newsletter" className="bg-ink text-paper">
+    <section id="newsletter" className="bg-panel text-panel-ink">
       <div className="wrap grid gap-10 py-16 md:grid-cols-[1.1fr_1fr] md:items-end md:py-24">
         <div>
-          <p className="flex items-center gap-3 text-sm text-paper/70">
+          <p className="flex items-center gap-3 text-sm text-panel-ink/70">
             <span className="marker !border-lime" /> Free, every week
           </p>
           <h2 className="display mt-5 text-[clamp(2.2rem,5vw,3.75rem)]">Plain-English money tips, weekly.</h2>
-          <p className="mt-5 max-w-md text-lg leading-relaxed text-paper/70">
+          <p className="mt-5 max-w-md text-lg leading-relaxed text-panel-ink/70">
             One short email with a practical money idea, a new guide, or a charge worth checking. No spam, unsubscribe anytime.
           </p>
         </div>

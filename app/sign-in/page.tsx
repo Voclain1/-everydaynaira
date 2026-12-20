@@ -30,7 +30,7 @@ export default async function SignInPage({
           </p>
         )}
         {params.error && (
-          <p className="mt-4 border border-ink bg-card p-3 text-sm text-red-800">
+          <p className="mt-4 border border-ink bg-card p-3 text-sm text-danger">
             Could not sign you in — please try again.
           </p>
         )}

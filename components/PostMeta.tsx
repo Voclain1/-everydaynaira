@@ -52,7 +52,7 @@ export function PostMeta({ post, showType = true, showCategory = true }: { post:
       <span className="text-ink-3" aria-hidden>/</span>
       <span className="post-meta-item">{post.readingMinutes} min read</span>
       {isNew(post) ? (
-        <span className="inline-block border border-ink bg-lime px-1.5 py-0.5 text-[0.65rem] font-bold uppercase tracking-wide text-ink">New</span>
+        <span className="inline-block border border-ink bg-lime px-1.5 py-0.5 text-[0.65rem] font-bold uppercase tracking-wide text-on-lime">New</span>
       ) : isUpdated(post) ? (
         <span className="inline-block border border-line bg-card px-1.5 py-0.5 text-[0.65rem] font-bold uppercase tracking-wide text-ink-2">Updated</span>
       ) : null}

@@ -66,9 +66,9 @@ export default function Contact() {
               ))}
             </ul>
           </section>
-          <section className="bg-ink p-6 text-paper">
+          <section className="bg-panel p-6 text-panel-ink">
             <h2 className="font-semibold">For media enquiries</h2>
-            <p className="mt-2 leading-relaxed text-paper/75">
+            <p className="mt-2 leading-relaxed text-panel-ink/75">
               Journalists and researchers: choose “Editorial or media enquiry” in the form and include your publication and deadline.
             </p>
           </section>

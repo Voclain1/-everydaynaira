@@ -322,7 +322,7 @@ export default async function CalculatorPageView({ params }: Params) {
           <ul className="mt-3 flex flex-wrap gap-2">
             {others.map(([s, p]) => (
               <li key={s}>
-                <Link href={`/tools/${s}/`} className="flex items-center border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime">
+                <Link href={`/tools/${s}/`} className="flex items-center border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime hover:text-on-lime">
                   {p.name}
                 </Link>
               </li>
