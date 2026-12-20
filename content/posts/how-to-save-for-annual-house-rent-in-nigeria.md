@@ -10,7 +10,8 @@ date: "2026-11-19T16:47:00+01:00"
 updated: "2026-11-19T16:47:00+01:00"
 category: "savings"
 tags: ["Saving","How-to guide"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-save-for-annual-house-rent-in-nigeria.webp"
 imageAlt: "Two people planning an annual rent payment at their home table"
 ---

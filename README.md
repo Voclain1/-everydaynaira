@@ -53,7 +53,8 @@ date: "2026-11-05T09:00:00+01:00"
 updated: "2026-11-05T09:00:00+01:00"
 category: "savings"          # budgeting | savings | banking | debt | income | money-safety
 tags: ["How-To Guide"]
-author: "benedict"
+author: "editorial-desk"  # editorial-desk (guides/consumer) | research-desk (data/rates/trackers/calculators)
+reviewedBy: "benedict"    # Founder & Editor-in-Chief reviews every guide
 description: "Meta description, 140–160 characters."
 tagline: "The one-paragraph summary shown under the title."
 focusKeyword: "…"
@@ -73,6 +74,8 @@ The build warns about any key it cannot find.
 Body in Markdown. Use `##` for sections (they build the table of contents) and a
 `## FAQ` section with `### Question?` headings to get FAQ rich results.
 ```
+
+Bylines are transparent team desks, not invented people: Editorial Desk for guides, explainers and consumer help; Research Desk for data, rates, trackers and calculators. Benedict reviews every guide as Founder & Editor-in-Chief.
 
 Commit and push; Vercel rebuilds automatically. The cover image is generated for you.
 

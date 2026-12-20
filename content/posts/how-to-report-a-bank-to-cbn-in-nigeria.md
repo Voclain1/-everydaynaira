@@ -10,7 +10,8 @@ date: "2026-11-19T16:47:00+01:00"
 updated: "2026-12-15T22:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-report-a-bank-to-cbn-in-nigeria.webp"
 imageAlt: "A woman organising documents before making a complaint about a bank transaction"
 ---

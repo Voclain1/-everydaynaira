@@ -9,7 +9,8 @@ sources: ["businessday-nbs-inflation-november-2026", "reuters-nigeria-inflation-
 date: "2026-12-15T16:00:00+01:00"
 updated: "2026-12-15T16:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/nigeria-inflation-november-2026.webp"
 imageAlt: "Nigerian market woman weighing tomatoes for a customer at an open-air market stall"

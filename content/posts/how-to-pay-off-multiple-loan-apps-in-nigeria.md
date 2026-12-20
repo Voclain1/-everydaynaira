@@ -9,7 +9,8 @@ sources: [{publisher: "TheRadar", title: "How to check if a loan app is FCCPC-ap
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "debt"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Debt", "How-To Guide"]
 image: "/images/posts/how-to-pay-off-multiple-loan-apps-in-nigeria.webp"
 imageAlt: "A Nigerian borrower crossing paid loan apps off a notebook list beside a phone and calculator"

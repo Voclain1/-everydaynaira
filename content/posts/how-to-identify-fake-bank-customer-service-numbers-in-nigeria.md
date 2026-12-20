@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-11-19T17:00:00+01:00"
 category: "money-safety"
 tags: ["Phishing","Bank support","Online safety"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-identify-fake-bank-customer-service-numbers-in-nigeria.webp"
 imageAlt: "A person carefully checking a customer-service message on a smartphone"
 ---

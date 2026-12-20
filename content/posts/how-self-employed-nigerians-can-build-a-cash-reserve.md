@@ -9,7 +9,8 @@ sources: ["cbn-finlit"]
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-11-24T12:00:00+01:00"
 category: "income"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Income", "How-to guide"]
 image: "/images/posts/how-self-employed-nigerians-can-build-a-cash-reserve.webp"
 imageAlt: "A Nigerian tailor counting money into a separate savings tin beside her sewing machine"

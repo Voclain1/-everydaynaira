@@ -9,7 +9,8 @@ sources: ["sec-protecting-investors-cis", "sec-nav-unit-price-faq", "sec-unregis
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/mutual-funds-in-nigeria-explained.webp"
 imageAlt: "A Nigerian woman in a bright Lagos living room adding naira notes to a glass savings jar beside her phone"

@@ -9,7 +9,8 @@ sources: ["cbn-finlit", "score-bookkeeping"]
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-11-24T12:00:00+01:00"
 category: "income"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Income", "How-to guide"]
 image: "/images/posts/turnover-is-not-profit-how-traders-separate-business-money.webp"
 imageAlt: "A Nigerian market trader counting naira notes at her stall beside a sales notebook"

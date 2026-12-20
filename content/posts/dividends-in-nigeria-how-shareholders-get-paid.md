@@ -9,7 +9,8 @@ sources: ["ngx-aradel-dividend-2026", "sec-edmms-revamped-2024", "legal500-wht-r
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "income"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Income", "Explainer"]
 image: "/images/posts/dividends-in-nigeria-how-shareholders-get-paid.webp"
 imageAlt: "An older Nigerian shareholder at a home table checking a blurred phone screen beside a plain envelope and calculator"

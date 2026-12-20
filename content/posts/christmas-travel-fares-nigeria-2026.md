@@ -9,7 +9,8 @@ sources: ["businessday-fg-train-fare-cut-2026", "transita-bus-fares-christmas-20
 date: "2026-12-13T12:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/christmas-travel-fares-nigeria-2026.webp"
 imageAlt: "Nigerian family with travel bags walking to a train at a station"

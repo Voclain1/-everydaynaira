@@ -10,7 +10,8 @@ sources: ["techcity-december-scams-nigeria-2026", "mosravo-palmpay-opay-giveaway
 date: "2026-12-16T09:00:00+01:00"
 updated: "2026-12-20T12:00:00+01:00"
 category: "money-safety"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Money Safety", "Explainer"]
 image: "/images/posts/christmas-giveaway-scams-nigeria.webp"
 imageAlt: "Nigerian woman looking suspiciously at a giveaway message on her phone"

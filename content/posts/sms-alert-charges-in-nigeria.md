@@ -10,7 +10,8 @@ date: "2026-11-19T16:47:00+01:00"
 updated: "2026-12-18T12:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 image: "/images/posts/sms-alert-charges-in-nigeria.webp"
 imageAlt: "A person reviewing phone alerts and a notebook to check bank notification charges"
 ---

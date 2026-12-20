@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-11-19T17:00:00+01:00"
 category: "income"
 tags: ["Trading","Bookkeeping","Small business"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-record-daily-sales-and-expenses-in-a-small-nigerian-business.webp"
 imageAlt: "A shopkeeper recording daily sales in a notebook at a provision shop counter"
 ---

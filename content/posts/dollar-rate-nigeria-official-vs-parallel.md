@@ -10,7 +10,8 @@ sources: [{publisher: "Punch", title: "Elections, festivity push naira to N1,525
 date: "2026-12-18T09:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "banking"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Banking", "Explainer"]
 image: "/images/posts/dollar-rate-nigeria-official-vs-parallel.webp"
 imageAlt: "Nigerian man at a bureau de change counter comparing dollar and naira notes before changing money"

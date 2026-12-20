@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-12-19T12:00:00+01:00"
 category: "budgeting"
 tags: ["December budget","Family expenses","Planning"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-plan-december-holiday-spending-on-a-nigerian-salary.webp"
 imageAlt: "Family members planning holiday shopping expenses at home"
 ---

@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-12-15T12:00:00+01:00"
 category: "savings"
 tags: ["Emergency fund","Irregular income","Savings"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-build-an-emergency-fund-with-irregular-income-in-nigeria.webp"
 imageAlt: "A freelancer organising an emergency savings envelope beside a work notebook"
 ---

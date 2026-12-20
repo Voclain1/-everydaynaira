@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-11-19T17:00:00+01:00"
 category: "income"
 tags: ["Cash flow","SME","Planning"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/weekly-cash-flow-forecast-for-small-business-in-nigeria.webp"
 imageAlt: "A tailor reviewing weekly business payments at a workshop table"
 ---

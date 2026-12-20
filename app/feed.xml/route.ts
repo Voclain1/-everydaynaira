@@ -1,5 +1,5 @@
 import { getAllPosts } from "@/lib/content";
-import { SITE, absUrl } from "@/lib/site";
+import { AUTHORS, SITE, absUrl } from "@/lib/site";
 import { topicByCategory } from "@/lib/topics";
 
 export const dynamic = "force-static";
@@ -15,12 +15,13 @@ export function GET() {
   <guid isPermaLink="true">${absUrl(`/${p.slug}/`)}</guid>
   <pubDate>${new Date(p.date).toUTCString()}</pubDate>
   <category>${esc(topicByCategory(p.category).name)}</category>
+  <dc:creator>${esc(AUTHORS[p.author].name)}</dc:creator>
   <description>${esc(p.description)}</description>
 </item>`,
     )
     .join("\n");
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
   <title>${SITE.name}</title>
   <link>${absUrl("/")}</link>

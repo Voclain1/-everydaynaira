@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-11-19T17:00:00+01:00"
 category: "banking"
 tags: ["ATM","Banking","Consumer rights"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/atm-debited-but-no-cash-dispensed-in-nigeria.webp"
 imageAlt: "A bank customer checking an ATM cash slot after an unsuccessful withdrawal"
 ---

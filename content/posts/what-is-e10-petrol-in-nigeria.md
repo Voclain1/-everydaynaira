@@ -9,7 +9,8 @@ sources: [{publisher: "Financial Watch NG", title: "E10 Petrol Sells for N1,080 
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/what-is-e10-petrol-in-nigeria.webp"
 imageAlt: "Attendant fuelling a saloon car at a Nigerian filling station pump"

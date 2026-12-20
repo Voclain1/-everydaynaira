@@ -3,7 +3,7 @@ title: "Editorial Policy"
 slug: "editorial-policy"
 description: "How EverydayNaira chooses topics, researches and sources content, writes and reviews articles, and handles corrections and updates."
 intro: "This page explains how EverydayNaira chooses topics, researches and sources content, writes and reviews articles, and handles corrections and updates. Transparency about our process is part of how we earn reader trust."
-updated: "2026-04-30"
+updated: "2026-12-21"
 ---
 
 ## 1. Our editorial mission
@@ -59,7 +59,18 @@ Every article on EverydayNaira must be:
 
 Before any article is published, it passes a review checklist that confirms the problem is real, the structure is clear, the language sounds human, the claims are supported, internal links are present, and the piece is appropriate for a trust-sensitive finance platform.
 
-## 6. Handling sensitive finance topics
+## 6. Bylines, desks and review
+
+EverydayNaira articles carry one of two transparent team-desk bylines:
+
+- **EverydayNaira Editorial Desk** — practical guides, explainers and consumer help, including bank problems, money safety, budgeting and debt.
+- **EverydayNaira Research Desk** — data-led work, including rates, fees, prices, tax and pension figures, trackers and calculators.
+
+Desk bylines are not invented people. We do not create fake author names, credentials, biographies or photos. A desk byline tells readers what kind of work produced the article: editorial guidance or data research.
+
+Every article, whichever desk writes it, is reviewed before publication by **Benedict Arinze Belolisah, Founder & Editor-in-Chief**, who is accountable for the standards on this page. The reviewed-by line on each guide names him. Meet the desks on our [Authors page](/authors/).
+
+## 7. Handling sensitive finance topics
 
 Finance content can affect real decisions. We apply extra care to debt, loans, regulated products, fraud guidance, savings product comparisons, and any claim that could mislead a reader into a risky decision.
 
@@ -67,30 +78,30 @@ We avoid certainty where it is not justified. We encourage verification with off
 
 We do not cover highly speculative topics — such as crypto investment recommendations, guaranteed return products, or tax advice presented as definitive — at the current stage of the site's authority and expertise.
 
-## 7. Corrections policy
+## 8. Corrections policy
 
 If an article contains a factual error, we correct it promptly. We verify corrections against primary sources before making changes. We do not leave known errors in place. We do not silently remove or rewrite sections without acknowledging the correction in the article where appropriate.
 
 If you believe you have found an error in one of our articles, please contact us through our [Contact page](/contact/) and include the specific claim you believe is incorrect along with the source you are using. We investigate all credible corrections.
 
-## 8. Update policy
+## 9. Update policy
 
 We review and update content when fees change, regulations change, a source becomes outdated, a product materially changes, a new scam pattern becomes relevant, or reader questions suggest a gap in clarity.
 
 Time-sensitive pages — such as those covering bank charges, transfer fees, or loan product details — are reviewed more frequently than evergreen explainers. When we update a page, we revise the publication date and note what has changed where relevant.
 
-## 9. Editorial independence and advertising
+## 10. Editorial independence and advertising
 
 EverydayNaira may display advertising, including through Google AdSense. Advertising does not influence which topics we cover, how we write about them, what sources we use, or what conclusions we reach. No advertiser pays for editorial coverage, product mentions, or recommendations.
 
 We do not accept payment to write about or recommend specific financial products. We do not publish sponsored content that is not clearly labelled as such. Every page must have standalone educational value regardless of the advertising it carries.
 
-## 10. Use of AI in content production
+## 11. Use of AI in content production
 
 We may use AI tools to assist with research organisation, draft structuring, and editorial quality review. AI tools are not used as a substitute for source verification, original writing, or editorial judgment.
 
 All important factual claims must be grounded in real, verifiable sources regardless of what process was used to produce the draft. AI-generated text is reviewed, edited, and held to the same quality, accuracy, and voice standards as all other content on the site.
 
-## 11. Contact the editorial team
+## 12. Contact the editorial team
 
 For factual corrections, sourcing questions, topic suggestions, or editorial enquiries, please use the form on our [Contact page](/contact/) and select the relevant reason. We read every message and respond to substantive editorial queries.

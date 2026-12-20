@@ -9,7 +9,8 @@ sources: [{publisher: "TheRadar", title: "Lagos schools reopen 11 January 2027; 
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "How-To Guide"]
 image: "/images/posts/january-money-recovery-plan-nigeria.webp"
 imageAlt: "A Nigerian parent at a kitchen table in January sorting school bills, rent notes and transport money"

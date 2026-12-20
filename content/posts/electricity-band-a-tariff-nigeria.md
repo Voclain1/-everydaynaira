@@ -10,7 +10,8 @@ sources: ["vanguard-grid-collapse-2026", "channelstv-grid-collapse-2026", "newda
 date: "2026-12-17T09:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/electricity-band-a-tariff-nigeria.webp"
 imageAlt: "Nigerian family at home in the evening with a prepaid electricity meter and rechargeable lamp during a power outage"

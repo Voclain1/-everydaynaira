@@ -9,7 +9,8 @@ sources: [{publisher: "Nigerian Communications Commission", title: "A Nigerian M
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "money-safety"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Money Safety", "How-To Guide"]
 image: "/images/posts/phone-stolen-in-nigeria-first-hour-money-checklist.webp"
 imageAlt: "A Nigerian woman using a borrowed phone to block her SIM and bank account after her phone was stolen"

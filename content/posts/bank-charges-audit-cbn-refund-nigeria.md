@@ -10,7 +10,8 @@ sources: ["punch-senate-bank-charges-audit-2026", "thecable-senate-cbn-audit-ban
 date: "2026-12-16T09:00:00+01:00"
 updated: "2026-12-16T09:00:00+01:00"
 category: "banking"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Banking", "Explainer"]
 image: "/images/posts/bank-charges-audit-cbn-refund-nigeria.webp"
 imageAlt: "Nigerian man checking bank deductions on his phone at home"

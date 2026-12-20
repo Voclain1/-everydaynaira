@@ -9,7 +9,8 @@ sources: ["sec-unregistered-schemes-notice-2026", "sec-faqs-for-investors", "sec
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/how-to-start-investing-in-nigeria-with-small-money.webp"
 imageAlt: "A Nigerian salary earner at a home table planning first investments with a notebook, calculator and phone"

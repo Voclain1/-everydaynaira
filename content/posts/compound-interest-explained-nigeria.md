@@ -9,7 +9,8 @@ sources: ["cfpb-compound-interest", "von-nbs-inflation-oct-2026"]
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/compound-interest-explained-nigeria.webp"
 imageAlt: "Hands watering a small green plant on a Nigerian windowsill beside stacked coins and a notebook"

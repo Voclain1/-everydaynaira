@@ -9,7 +9,8 @@ sources: ["technext-nibss-downtime-2026-12-16", "paystack-delayed-transfers-2026
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "banking"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Banking", "Explainer"]
 image: "/images/posts/how-long-does-a-bank-transfer-reversal-take-in-nigeria.webp"
 imageAlt: "A Nigerian woman checking her bank balance on her phone after a failed transfer"

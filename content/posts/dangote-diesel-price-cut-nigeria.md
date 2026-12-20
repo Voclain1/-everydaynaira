@@ -10,7 +10,8 @@ sources: [{publisher: "EnergyXchange", title: "Dangote Petroleum Cuts AGO Gantry
 date: "2026-12-18T09:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/dangote-diesel-price-cut-nigeria.webp"
 imageAlt: "Nigerian man filling a yellow jerrycan with diesel at a filling station pump in the morning"

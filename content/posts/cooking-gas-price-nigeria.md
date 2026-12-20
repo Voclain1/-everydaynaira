@@ -9,7 +9,8 @@ sources: ["businessday-cooking-gas-festive-2026", "businesstimesng-dangote-cooki
 date: "2026-12-12T12:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/cooking-gas-price-nigeria.webp"
 imageAlt: "Nigerian woman refilling a cooking gas cylinder at a gas plant"

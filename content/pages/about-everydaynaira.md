@@ -3,7 +3,7 @@ title: "About EverydayNaira"
 slug: "about-everydaynaira"
 description: "EverydayNaira is a Nigerian personal finance publishing brand. We make money topics simpler, clearer, and more useful for ordinary Nigerians — without jargon or fake expertise."
 intro: "We are a Nigerian personal finance publishing brand. Our job is to make money topics simpler, clearer, and more useful for ordinary Nigerians — without jargon, hype, or fake expertise."
-updated: "2026-11-19"
+updated: "2026-12-21"
 ---
 
 ## What EverydayNaira is
@@ -70,11 +70,23 @@ We prefer fewer, stronger pages over many weak ones. A page earns its place on t
 
 ## The people behind EverydayNaira
 
-Benedict Arinze Belolisah
+EverydayNaira is written by two transparent team desks and reviewed by our founder. Desk bylines describe the function behind an article — we do not invent authors, credentials or photos.
 
-Founder & Lead Researcher
+### EverydayNaira Editorial Desk
 
-Arinze is the Founder & Lead Researcher at EverydayNaira, where he publishes practical personal finance content for Nigerians. He writes clear, trustworthy guides on budgeting, saving, banking, debt, income, and money safety. His work focuses on simplifying complex money topics using credible sources and real-life context.
+Guides, explainers and consumer help: bank problems, money safety, budgeting, debt and everyday money decisions, written in plain language with clear next steps.
+
+### EverydayNaira Research Desk
+
+Data, rates, trackers and calculators: fees, prices, tax and pension figures, treasury bills and bonds, checked against dated primary sources with worked examples.
+
+### Benedict Arinze Belolisah
+
+Founder & Editor-in-Chief
+
+Benedict founded EverydayNaira and reviews every guide both desks publish. He sets the editorial standards, checks claims against sources, and is accountable for what appears on the site.
+
+Meet the desks and read their latest guides on our [Authors page](/authors/).
 
 > **Editorial standards**
 >
