@@ -10,6 +10,7 @@ import dynamic from "next/dynamic";
 // Search is rarely used on initial load: split its dialog and search logic out.
 const SearchDialog = dynamic(() => import("./SearchDialog").then((m) => m.SearchDialog), { ssr: false });
 import { AuthNav, AuthNavMobile } from "./AuthNav";
+import { SocialLinks } from "./SocialLinks";
 import { TOPICS } from "@/lib/topics";
 
 const NAV = [
@@ -105,6 +106,12 @@ export function Header() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
+          {/* Social icons only where the header has room (xl+); below that
+              they live in the mobile menu and the footer, so Search and
+              Sign in/Sign up stay visible and uncrowded on small screens. */}
+          <div className="hidden xl:block">
+            <SocialLinks />
+          </div>
           <button
             type="button"
             onClick={() => setSearch(true)}
@@ -160,6 +167,10 @@ export function Header() {
               <AuthNavMobile />
             </ul>
             <Link href="/#newsletter" className="btn btn-primary mt-6 w-full justify-center">Get weekly money tips</Link>
+            <div className="mt-8 border-t border-line pt-6">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-3">Follow EverydayNaira</p>
+              <SocialLinks showLabels className="mt-3" />
+            </div>
           </nav>
         </div>
       )}
