@@ -1,32 +1,32 @@
 ---
 title: "Who writes EverydayNaira"
 slug: "authors"
-description: "Meet the editor behind EverydayNaira and learn how the site approaches practical, trustworthy personal finance content for Nigerians."
-intro: "EverydayNaira is independently run and edited with a simple goal: to publish clear, practical money content Nigerians can actually use."
-updated: "2026-04-30"
+description: "Meet the EverydayNaira Editorial Desk, Research Desk and founder-editor behind EverydayNaira and learn how the site approaches practical, trustworthy personal finance content for Nigerians."
+intro: "Our Founder & Editor-in-Chief writes EverydayNaira's flagship guides himself; two transparent team desks — Editorial and Research — write the rest, and he reviews everything they publish."
+updated: "2026-12-21"
 ---
 
 EverydayNaira is not a large newsroom. It is an independent publication, with a strong focus on clarity, honesty, and useful financial explainers for everyday Nigerians.
 
-All content published on EverydayNaira, are written, edited, and reviewed through one clear editorial process.
+Flagship guides carry Benedict Arinze Belolisah's own byline. Other bylines are team desks, not invented people. The Editorial Desk covers guides, explainers and consumer help. The Research Desk covers data, rates, trackers and calculators. Every desk article is reviewed by Benedict Arinze Belolisah, our Founder & Editor-in-Chief, before it is published.
 
 Our content is educational, not personalised financial advice. That means the goal is to explain money topics clearly and responsibly, not to tell readers what financial decision to make.
 
-Editor
+Founder & Editor-in-Chief
 
-Founder & Lead Researcher
+Reviewer of every guide
 
 BA
 
 Benedict Arinze Belolisah
 
-Founder and Lead Researcher, EverydayNaira
+Founder & Editor-in-Chief, EverydayNaira
 
-Benedict Arinze Belolisah is the founder and lead researcher of EverydayNaira, an independent personal finance publication focused on helping Nigerians understand money in simple, practical terms.
+Benedict Arinze Belolisah is the founder and editor-in-chief of EverydayNaira, an independent personal finance publication focused on helping Nigerians understand money in simple, practical terms.
 
 The site was built to make everyday money topics easier to understand without jargon, pressure, or false promises. Instead of publishing content that sounds clever but leaves readers confused, EverydayNaira focuses on clear explanations, grounded examples, and practical guidance around budgeting, saving, banking, debt, salary management, and everyday financial decisions.
 
-As editor, Benedict Arinze Belolisah researches, writes, and reviews content with a strong emphasis on clarity, source quality, and reader trust. The goal is not to sound like a financial adviser. The goal is to explain what matters, what to watch out for, and what readers need to understand before making their own decisions.
+As editor-in-chief, Benedict Arinze Belolisah sets the standards, reviews every desk article, and checks claims against sources with a strong emphasis on clarity, source quality, and reader trust. The goal is not to sound like a financial adviser. The goal is to explain what matters, what to watch out for, and what readers need to understand before making their own decisions.
 
 EverydayNaira publishes educational content only. It does not provide personalised financial advice, legal advice, loan recommendations, or investment advice.
 
@@ -37,7 +37,15 @@ Debt explainers
 Salary management
 Everyday money decisions
 
-Read articles by Benedict Arinze Belolisah
+## EverydayNaira Editorial Desk
+
+Guides, explainers and consumer help: bank problems, money safety, budgeting, debt and everyday money decisions.
+
+## EverydayNaira Research Desk
+
+Data, rates, trackers and calculators: fees, prices, tax and pension figures, checked against dated primary sources.
+
+Read guides from both desks
 
 [How to create a monthly budget in Nigeria that actually works](/how-to-create-a-monthly-budget-in-nigeria/)
 [How to save money on a low income in Nigeria](/how-to-save-money-in-nigeria-as-a-salary-earner-practical-guide/)

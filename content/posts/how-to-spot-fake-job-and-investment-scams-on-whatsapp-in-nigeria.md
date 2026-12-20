@@ -10,7 +10,8 @@ date: "2026-11-24T12:00:00+01:00"
 updated: "2026-11-24T12:00:00+01:00"
 category: "money-safety"
 tags: ["Money Safety", "How-to guide"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-spot-fake-job-and-investment-scams-on-whatsapp-in-nigeria.webp"
 imageAlt: "A Nigerian phone user looking carefully at a suspicious WhatsApp message"
 ---

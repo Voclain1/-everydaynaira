@@ -12,6 +12,7 @@ updated: "2026-12-15T22:00:00+01:00"
 category: "banking"
 tags: ["NIP","Bank transfer","Troubleshooting"]
 author: "benedict"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-find-nip-session-id-for-bank-transfer-in-nigeria.webp"
 imageAlt: "A person checking the reference details for a bank transfer on a phone"
 ---

@@ -10,7 +10,8 @@ sources: ["punch-transport-allowance-payment-2026", "vanguard-transport-allowanc
 date: "2026-12-16T09:00:00+01:00"
 updated: "2026-12-19T12:00:00+01:00"
 category: "income"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Income", "Explainer"]
 image: "/images/posts/70000-transport-allowance-federal-workers-nigeria.webp"
 imageAlt: "Nigerian federal worker checking a payment alert on her phone on her way to work"

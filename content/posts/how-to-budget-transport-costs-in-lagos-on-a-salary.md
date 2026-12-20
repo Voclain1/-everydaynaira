@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-12-16T12:00:00+01:00"
 category: "budgeting"
 tags: ["Transport","Lagos","Salary"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-budget-transport-costs-in-lagos-on-a-salary.webp"
 imageAlt: "A Lagos commuter reviewing transport expenses near a bus stop"
 ---

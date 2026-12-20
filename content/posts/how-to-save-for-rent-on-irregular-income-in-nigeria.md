@@ -9,7 +9,8 @@ sources: ["cbn-finlit"]
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-11-24T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Saving", "How-to guide"]
 image: "/images/posts/how-to-save-for-rent-on-irregular-income-in-nigeria.webp"
 imageAlt: "A Nigerian market trader counting naira notes into a savings envelope at her stall"

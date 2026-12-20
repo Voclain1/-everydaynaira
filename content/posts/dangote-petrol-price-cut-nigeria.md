@@ -10,7 +10,8 @@ sources: [{publisher: "Daily Post via NaijaToday", title: "Dangote Refinery Redu
 date: "2026-12-18T09:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/dangote-petrol-price-cut-nigeria.webp"
 imageAlt: "Nigerian driver watching attendant fill car tank at filling station pump, price board blurred behind"

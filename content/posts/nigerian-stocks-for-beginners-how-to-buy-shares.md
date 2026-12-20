@@ -9,7 +9,8 @@ sources: ["sec-faqs-for-investors", "sec-unregistered-schemes-notice-2026", "ngx
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/nigerian-stocks-for-beginners-how-to-buy-shares.webp"
 imageAlt: "A Nigerian beginner at a home desk checking a blurred share price screen on a laptop beside a notebook"

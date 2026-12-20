@@ -10,7 +10,8 @@ sources: ["tribune-nelfund-deadline-extension-2026", "thenation-nelfund-deadline
 date: "2026-12-16T09:00:00+01:00"
 updated: "2026-12-20T12:00:00+01:00"
 category: "debt"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Debt", "Explainer"]
 image: "/images/posts/nelfund-student-loan-deadline-how-to-apply.webp"
 imageAlt: "Nigerian university student applying for a student loan on a laptop in a hostel room"

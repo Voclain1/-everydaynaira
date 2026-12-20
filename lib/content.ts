@@ -9,7 +9,7 @@ import rehypeSlug from "rehype-slug";
 import rehypeStringify from "rehype-stringify";
 import type { Root, Element } from "hast";
 import { visit } from "unist-util-visit";
-import { SITE, type AuthorKey } from "./site";
+import { AUTHORS, REVIEWER, SITE, type AuthorKey } from "./site";
 import type { Motif } from "./topics";
 
 const ROOT = process.cwd();
@@ -34,6 +34,7 @@ export type Post = {
   category: Motif;
   tags: string[];
   author: AuthorKey;
+  reviewedBy: AuthorKey;
   focusKeyword: string;
   keyTakeaways: string[];
   sources: Source[];
@@ -181,7 +182,8 @@ export function getAllPosts(): Post[] {
       reviewed: data.reviewed,
       category: data.category,
       tags: data.tags ?? [],
-      author: (data.author ?? "benedict") as AuthorKey,
+      author: (data.author in AUTHORS ? data.author : "editorial-desk") as AuthorKey,
+      reviewedBy: (data.reviewedBy in AUTHORS ? data.reviewedBy : REVIEWER) as AuthorKey,
       focusKeyword: data.focusKeyword ?? "",
       keyTakeaways: data.keyTakeaways ?? [],
       sources: resolveSources(data.sources ?? [], data.slug ?? file),

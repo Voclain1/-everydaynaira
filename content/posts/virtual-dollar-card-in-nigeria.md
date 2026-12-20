@@ -9,7 +9,8 @@ sources: [{publisher: "Eversend", title: "Virtual dollar card", url: "https://ev
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "banking"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Banking", "Explainer"]
 image: "/images/posts/virtual-dollar-card-in-nigeria.webp"
 imageAlt: "Young Nigerian freelancer paying online on a laptop at home, phone beside the keyboard"

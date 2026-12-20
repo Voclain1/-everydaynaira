@@ -9,7 +9,8 @@ sources: ["sec-public-notice-unregistered-online-investment-schemes-2026-05-08",
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "money-safety"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Money Safety", "Explainer"]
 image: "/images/posts/investment-scams-in-nigeria-red-flags.webp"
 imageAlt: "A Nigerian woman at a market stall pausing to check a blurred phone screen before paying"

@@ -9,7 +9,8 @@ sources: [{publisher: "THISDAY", title: "At Last, FG, Labour End Weeks of Feud, 
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "How-To Guide"]
 image: "/images/posts/how-to-budget-on-70000-to-100000-naira-salary-in-nigeria.webp"
 imageAlt: "Nigerian worker at a small table at home writing a monthly budget in a notebook beside a phone"

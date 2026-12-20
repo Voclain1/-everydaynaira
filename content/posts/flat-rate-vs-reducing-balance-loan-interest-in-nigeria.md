@@ -11,7 +11,8 @@ date: "2026-11-19T16:47:00+01:00"
 updated: "2026-11-19T16:47:00+01:00"
 category: "debt"
 tags: ["Loans","Explainer"]
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 image: "/images/posts/flat-rate-vs-reducing-balance-loan-interest-in-nigeria.webp"
 imageAlt: "A borrower comparing two loan repayment schedules using a calculator"
 ---

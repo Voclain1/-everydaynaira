@@ -9,7 +9,8 @@ sources: [{publisher: "Federal Competition and Consumer Protection Commission", 
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "debt"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Debt", "Explainer"]
 image: "/images/posts/fccpc-approved-loan-apps-how-to-check-the-register.webp"
 imageAlt: "A Nigerian borrower checking a loan app name against the FCCPC register on a phone before tapping borrow"

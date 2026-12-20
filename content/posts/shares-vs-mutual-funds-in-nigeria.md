@@ -9,7 +9,8 @@ sources: ["sec-cis-protection", "ngx-becoming-investor", "ngx-trading-market-str
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/shares-vs-mutual-funds-in-nigeria.webp"
 imageAlt: "A Nigerian woman on a Lagos balcony weighing a single seedling against a basket of several small plants"

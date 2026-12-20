@@ -14,6 +14,7 @@ import { SaveGuideButton } from "@/components/SaveGuideButton";
 import { ShareButtons } from "@/components/ShareButtons";
 import { Toc } from "@/components/Toc";
 import { JsonLd } from "@/components/JsonLd";
+import { LogoMark } from "@/components/Logo";
 import { Arrow } from "@/components/Arrow";
 import { NewsletterBand, NewsletterForm, NewsletterInsert } from "@/components/Newsletter";
 import { PushPrompt } from "@/components/PushPrompt";
@@ -52,7 +53,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
         url: `/${slug}/`,
         publishedTime: post.date,
         modifiedTime: post.updated,
-        authors: [absUrl("/authors/")],
+        authors: [absUrl(AUTHORS[post.author].url)],
         section: topicByCategory(post.category).name,
         tags: post.tags,
         images: [{ url: `/og/${slug}/`, width: 1200, height: 630, alt: post.title }],
@@ -125,6 +126,7 @@ function articleSegments(html: string): ArticleSegment[] {
 function PostView({ post }: { post: Post }) {
   const topic = topicByCategory(post.category);
   const author = AUTHORS[post.author];
+  const reviewer = AUTHORS[post.reviewedBy];
   const related = relatedPosts(post, 3);
   const updated = post.updated.slice(0, 10) !== post.date.slice(0, 10);
   const url = absUrl(`/${post.slug}/`);
@@ -143,13 +145,24 @@ function PostView({ post }: { post: Post }) {
               <h1 className="display mt-5 text-[clamp(2.3rem,5vw,4rem)] !leading-[1.02]">{post.title}</h1>
               {post.tagline && <p className="mt-6 max-w-[42rem] text-[1.2rem] leading-relaxed text-ink-2">{post.tagline}</p>}
               <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-2">
-                <Link href="/authors/" className="flex items-center gap-3 text-ink">
-                  <Image src={author.image} alt={author.name} width={80} height={80} className="h-10 w-10 shrink-0 object-cover object-top" />
-                  <span>
-                    <span className="block font-semibold">{author.name}</span>
-                    <span className="block text-ink-2">Founder and lead researcher</span>
-                  </span>
-                </Link>
+                <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <Link href={author.url} className="flex items-center gap-3 text-ink">
+                    {author.kind === "person" && author.image ? (
+                      <Image src={author.image} alt={author.name} width={80} height={80} className="h-10 w-10 shrink-0 object-cover object-top" />
+                    ) : (
+                      <span className="shrink-0" role="img" aria-label="EverydayNaira logo"><LogoMark size={40} /></span>
+                    )}
+                    <span>
+                      <span className="block font-semibold">{author.name}</span>
+                      <span className="block text-ink-2">{author.role}</span>
+                    </span>
+                  </Link>
+                  {author.kind === "desk" && (
+                    <span className="text-ink-2">
+                      Reviewed by <Link href={reviewer.url} className="font-medium text-ink hover:underline underline-offset-4">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief
+                    </span>
+                  )}
+                </span>
                 <span className="hidden h-8 w-px bg-line sm:block" aria-hidden />
                 <span className="whitespace-nowrap">
                   {updated ? "Updated " : "Published "}
@@ -265,12 +278,21 @@ function PostView({ post }: { post: Post }) {
           )}
 
           <section className="mt-12 grid max-w-[68ch] gap-5 border border-line bg-card p-6 sm:grid-cols-[8rem_1fr]">
-            <Image src={author.image} alt={author.name} width={256} height={320} className="aspect-[4/5] w-32 object-cover object-top sm:w-full" />
+            {author.kind === "person" && author.image ? (
+              <Image src={author.image} alt={author.name} width={256} height={320} className="aspect-[4/5] w-32 object-cover object-top sm:w-full" />
+            ) : (
+              <span className="flex aspect-[4/5] w-32 items-center justify-center border border-line bg-paper sm:w-full" role="img" aria-label="EverydayNaira logo"><LogoMark size={96} /></span>
+            )}
             <div>
               <p className="font-semibold">Written by {author.name}</p>
               <p className="text-sm text-ink-2">{author.role}</p>
               <p className="mt-1.5 leading-relaxed text-ink-2">{author.bio}</p>
-              <Link href="/authors/" className="link mt-2 inline-block text-sm font-medium">About the author</Link>
+              {author.kind === "desk" && (
+                <p className="mt-2 text-sm text-ink-2">
+                  Reviewed by <Link href={reviewer.url} className="link font-medium">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief.
+                </p>
+              )}
+              <Link href={author.url} className="link mt-2 inline-block text-sm font-medium">About {author.kind === "desk" ? "this desk" : "the author"}</Link>
             </div>
           </section>
 
@@ -344,7 +366,11 @@ function PostView({ post }: { post: Post }) {
               wordCount: post.plain.split(" ").length,
               citation: post.sources.filter((src) => src.url).map((src) => ({ "@type": "CreativeWork", name: src.title, url: src.url, publisher: src.publisher || undefined })),
               inLanguage: "en-NG",
-              author: { "@type": "Person", name: author.name, url: absUrl(author.url), jobTitle: author.role, image: absUrl(author.image) },
+              author:
+                author.kind === "person"
+                  ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: author.name, url: absUrl(author.url), jobTitle: author.role, image: author.image ? absUrl(author.image) : undefined }
+                  : { "@type": "Organization", "@id": absUrl(author.url), name: author.name, url: absUrl(author.url), description: author.bio, parentOrganization: { "@id": absUrl("/#organization") }, logo: author.image ? absUrl(author.image) : undefined, image: author.image ? absUrl(author.image) : undefined },
+              editor: author.kind === "desk" ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: reviewer.name, url: absUrl(reviewer.url), jobTitle: reviewer.role } : undefined,
               publisher: { "@id": absUrl("/#organization") },
               isPartOf: { "@id": absUrl("/#website") },
             },

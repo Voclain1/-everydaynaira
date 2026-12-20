@@ -9,7 +9,8 @@ sources: ["dmo-eurobonds-nov-2026", "stanbic-ibtc-dollar-fund", "arm-eurobond-fu
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/eurobond-and-dollar-mutual-funds-in-nigeria.webp"
 imageAlt: "A Nigerian freelancer at a home desk in evening light checking a blurred fund screen on a laptop"

@@ -9,7 +9,8 @@ sources: ["cbn-finlit","efina-a2f-2023"]
 date: "2026-11-19T16:47:00+01:00"
 updated: "2026-11-19T16:47:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting","How-to guide"]
 image: "/images/posts/how-to-budget-when-paid-daily-or-weekly-in-nigeria.webp"
 imageAlt: "A provision shop owner counting daily earnings beside a paper ledger"

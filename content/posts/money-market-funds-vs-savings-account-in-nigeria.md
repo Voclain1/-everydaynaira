@@ -9,7 +9,8 @@ sources: [{publisher: "Securities and Exchange Commission Nigeria", title: "New 
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/money-market-funds-vs-savings-account-in-nigeria.webp"
 imageAlt: "Two glass jars with different coloured lids on a Nigerian kitchen table beside a phone"

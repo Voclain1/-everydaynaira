@@ -9,7 +9,8 @@ sources: ["ngx-listed-etps", "ngx-etfs-top-performing-2025", "ngx-etf-faqs", "cs
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-09T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/etfs-in-nigeria-explained.webp"
 imageAlt: "A young Nigerian woman at home checking a blurred investment screen on her phone beside a notebook"

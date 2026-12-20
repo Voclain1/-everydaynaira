@@ -10,6 +10,7 @@ date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-20T12:00:00+01:00"
 category: "money-safety"
 author: "benedict"
+reviewedBy: "benedict"
 tags: ["Money Safety", "How-To Guide"]
 image: "/images/posts/fake-credit-alert-in-nigeria.webp"
 imageAlt: "A Nigerian shop seller checking her banking app balance before handing goods to a customer"

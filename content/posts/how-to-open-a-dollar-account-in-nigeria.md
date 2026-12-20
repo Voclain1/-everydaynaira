@@ -9,7 +9,8 @@ sources: [{publisher: "Central Bank of Nigeria", title: "Saving in a Financial I
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "banking"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Banking", "How-To Guide"]
 image: "/images/posts/how-to-open-a-dollar-account-in-nigeria.webp"
 imageAlt: "Nigerian customer speaking with a bank officer at a desk in a bright branch, documents on the table"

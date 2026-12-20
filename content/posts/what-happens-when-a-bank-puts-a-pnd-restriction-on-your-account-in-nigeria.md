@@ -11,6 +11,7 @@ date: "2026-11-24T12:00:00+01:00"
 updated: "2026-12-19T09:00:00+01:00"
 category: "banking"
 author: "benedict"
+reviewedBy: "benedict"
 tags: ["Banking", "Explainer"]
 image: "/images/posts/what-happens-when-a-bank-puts-a-pnd-restriction-on-your-account-in-nigeria.webp"
 imageAlt: "A Nigerian woman at home looking worried at her phone after a bank transfer failed"

@@ -10,7 +10,8 @@ sources: ["nairametrics-christmas-food-shopping-lagos-2026", "businessday-nbs-in
 date: "2026-12-16T09:00:00+01:00"
 updated: "2026-12-17T09:00:00+01:00"
 category: "budgeting"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/christmas-food-prices-nigeria-2026.webp"
 imageAlt: "Nigerian woman pricing bags of rice at a busy Lagos market stall"

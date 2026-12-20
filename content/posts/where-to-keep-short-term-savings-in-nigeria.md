@@ -10,7 +10,8 @@ sources: ["cbn-finlit", {publisher: "Eco Data Place", title: "Money markets: int
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-11-24T12:00:00+01:00"
 category: "savings"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Saving", "Explainer"]
 image: "/images/posts/where-to-keep-short-term-savings-in-nigeria.webp"
 imageAlt: "A Nigerian market trader counting naira notes beside a savings plan on a phone"

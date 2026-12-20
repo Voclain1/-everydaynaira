@@ -9,7 +9,8 @@ sources: ["fccpc-deon-2025", "fccpc-approved-register", "fccpc-complaint-handlin
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-11-24T12:00:00+01:00"
 category: "debt"
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 tags: ["Debt", "How-to guide"]
 image: "/images/posts/how-to-break-a-loan-app-rollover-cycle-in-nigeria.webp"
 imageAlt: "A Nigerian borrower reviewing loan repayment dates on a phone"

@@ -275,6 +275,10 @@ export default async function CalculatorPageView({ params }: Params) {
               <p key={p.slice(0, 32)}>{p}</p>
             ))}
           </div>
+          <p className="mt-6 text-sm text-ink-2">
+            Built by the <Link href="/authors/#research-desk" className="link font-medium">EverydayNaira Research Desk</Link> · Reviewed by{" "}
+            <Link href="/authors/#founder-editor" className="link font-medium">Benedict Arinze Belolisah</Link>, Founder &amp; Editor-in-Chief
+          </p>
           <div className="mt-8">
             <ShareButtons title={page.title} url={url} description={page.description} />
           </div>
@@ -358,6 +362,8 @@ export default async function CalculatorPageView({ params }: Params) {
               operatingSystem: "Any",
               offers: { "@type": "Offer", price: "0", priceCurrency: "NGN" },
               inLanguage: "en-NG",
+              author: { "@type": "Organization", "@id": absUrl("/authors/#research-desk"), name: "EverydayNaira Research Desk", url: absUrl("/authors/#research-desk") },
+              editor: { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: "Benedict Arinze Belolisah", jobTitle: "Founder & Editor-in-Chief, EverydayNaira" },
               isPartOf: { "@id": absUrl("/#website") },
             },
             {

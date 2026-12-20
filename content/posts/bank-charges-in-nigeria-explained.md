@@ -7,6 +7,7 @@ updated: "2026-12-18T12:00:00+01:00"
 category: "banking"
 tags: ["Explainer"]
 author: "benedict"
+reviewedBy: "benedict"
 description: "Transfer fees ₦10–₦50, other-bank ATM ₦100, stamp duty ₦50, SMS and maintenance charges — every common Nigerian bank charge explained, and how to pay less."
 tagline: "Understand the common bank charges on your account in Nigeria, what they mean, and why banks deduct them. Learn which fees are normal, which ones deserve attention, and how to reduce unnecessary charges."
 focusKeyword: "bank charges in Nigeria"

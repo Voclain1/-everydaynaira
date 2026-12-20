@@ -10,6 +10,7 @@ date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-19T12:00:00+01:00"
 category: "income"
 author: "benedict"
+reviewedBy: "benedict"
 tags: ["Income", "Explainer"]
 image: "/images/posts/paye-in-nigeria-2027-how-much-tax-from-your-salary.webp"
 imageAlt: "A Nigerian office worker in Lagos checking a salary payslip beside a calculator and notebook"

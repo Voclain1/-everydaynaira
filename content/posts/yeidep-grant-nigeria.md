@@ -10,7 +10,8 @@ sources: [{publisher: "Federal Ministry of Youth Development", title: "Schedule 
 date: "2026-12-18T09:00:00+01:00"
 updated: "2026-12-19T09:00:00+01:00"
 category: "money-safety"
-author: "benedict"
+author: "research-desk"
+reviewedBy: "benedict"
 tags: ["Money Safety", "Explainer"]
 image: "/images/posts/yeidep-grant-nigeria.webp"
 imageAlt: "Young Nigerian woman at a bank customer service desk asking about a youth grant account"

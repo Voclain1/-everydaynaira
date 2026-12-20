@@ -10,7 +10,8 @@ date: "2026-11-19T17:00:00+01:00"
 updated: "2026-11-19T17:00:00+01:00"
 category: "money-safety"
 tags: ["Loan collection","Privacy","Consumer rights"]
-author: "benedict"
+author: "editorial-desk"
+reviewedBy: "benedict"
 image: "/images/posts/how-to-report-loan-app-harassment-in-nigeria.webp"
 imageAlt: "A woman reviewing troubling phone messages at home"
 ---
