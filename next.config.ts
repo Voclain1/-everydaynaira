@@ -22,7 +22,15 @@ const CATEGORY_TO_HUB: Record<string, string> = {
 const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
-  images: { formats: ["image/avif", "image/webp"] },
+  images: {
+    // Source images are already WebP; AVIF re-encoding cost more CPU than
+    // it saved. 30-day optimizer cache (default is 60s) stops repeat
+    // transformations/cache reads for slug-named, effectively immutable
+    // post images. Replacing an image under the same name can take up to
+    // 30 days to refresh in the optimizer cache — rename on replace.
+    formats: ["image/webp"],
+    minimumCacheTTL: 2592000,
+  },
   async redirects() {
     return [
       ...Object.entries(CATEGORY_TO_HUB).flatMap(([cat, hub]) => [
@@ -52,6 +60,11 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        // Slug-named post images/infographics: long browser/CDN cache.
+        source: "/images/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }],
+      },
       {
         source: "/:path*",
         headers: [
