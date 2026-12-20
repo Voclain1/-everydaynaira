@@ -16,7 +16,7 @@ export type Author = {
   role: string;
   kind: "person" | "desk";
   url: string;
-  /** Only real people get a photo; desks use initials, never a fake portrait. */
+  /** Only real people get a photo; desks use the site logo, never a fake portrait. */
   image?: string;
   bio: string;
   expertise: string[];
@@ -49,6 +49,7 @@ export const AUTHORS: Record<AuthorKey, Author> = {
     role: "Guides, explainers and consumer help",
     kind: "desk",
     url: "/authors/#editorial-desk",
+    image: "/icon.svg",
     bio: "The EverydayNaira Editorial Desk writes our practical guides, explainers and consumer-help articles — bank problems, money safety, budgeting, debt and everyday money decisions, in plain language with clear next steps.",
     expertise: ["Banking problems", "Money safety", "Budgeting", "Debt", "Consumer rights", "How-to guides"],
   },
@@ -59,6 +60,7 @@ export const AUTHORS: Record<AuthorKey, Author> = {
     role: "Data, rates, trackers and calculators",
     kind: "desk",
     url: "/authors/#research-desk",
+    image: "/icon.svg",
     bio: "The EverydayNaira Research Desk handles our data-led work — rates, fees, prices, tax and pension figures, trackers and calculators — checked against dated primary sources so readers can see what the numbers are and when they were true.",
     expertise: ["Rates and fees", "Prices and trackers", "Tax and PAYE", "Treasury bills and bonds", "Calculators", "Worked examples"],
   },

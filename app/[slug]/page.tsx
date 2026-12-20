@@ -14,6 +14,7 @@ import { SaveGuideButton } from "@/components/SaveGuideButton";
 import { ShareButtons } from "@/components/ShareButtons";
 import { Toc } from "@/components/Toc";
 import { JsonLd } from "@/components/JsonLd";
+import { LogoMark } from "@/components/Logo";
 import { Arrow } from "@/components/Arrow";
 import { NewsletterBand, NewsletterForm, NewsletterInsert } from "@/components/Newsletter";
 import { PushPrompt } from "@/components/PushPrompt";
@@ -146,10 +147,10 @@ function PostView({ post }: { post: Post }) {
               <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-2">
                 <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                   <Link href={author.url} className="flex items-center gap-3 text-ink">
-                    {author.image ? (
+                    {author.kind === "person" && author.image ? (
                       <Image src={author.image} alt={author.name} width={80} height={80} className="h-10 w-10 shrink-0 object-cover object-top" />
                     ) : (
-                      <span aria-hidden className="flex h-10 w-10 shrink-0 items-center justify-center border border-ink bg-lime font-bold text-on-lime">{author.initials}</span>
+                      <span className="shrink-0" role="img" aria-label="EverydayNaira logo"><LogoMark size={40} /></span>
                     )}
                     <span>
                       <span className="block font-semibold">{author.name}</span>
@@ -275,10 +276,10 @@ function PostView({ post }: { post: Post }) {
           )}
 
           <section className="mt-12 grid max-w-[68ch] gap-5 border border-line bg-card p-6 sm:grid-cols-[8rem_1fr]">
-            {author.image ? (
+            {author.kind === "person" && author.image ? (
               <Image src={author.image} alt={author.name} width={256} height={320} className="aspect-[4/5] w-32 object-cover object-top sm:w-full" />
             ) : (
-              <span aria-hidden className="flex aspect-[4/5] w-32 items-center justify-center border border-ink bg-lime text-4xl font-bold text-on-lime sm:w-full">{author.initials}</span>
+              <span className="flex aspect-[4/5] w-32 items-center justify-center border border-line bg-paper sm:w-full" role="img" aria-label="EverydayNaira logo"><LogoMark size={96} /></span>
             )}
             <div>
               <p className="font-semibold">Written by {author.name}</p>
@@ -364,7 +365,7 @@ function PostView({ post }: { post: Post }) {
               author:
                 author.kind === "person"
                   ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: author.name, url: absUrl(author.url), jobTitle: author.role, image: author.image ? absUrl(author.image) : undefined }
-                  : { "@type": "Organization", "@id": absUrl(author.url), name: author.name, url: absUrl(author.url), description: author.bio, parentOrganization: { "@id": absUrl("/#organization") } },
+                  : { "@type": "Organization", "@id": absUrl(author.url), name: author.name, url: absUrl(author.url), description: author.bio, parentOrganization: { "@id": absUrl("/#organization") }, logo: author.image ? absUrl(author.image) : undefined, image: author.image ? absUrl(author.image) : undefined },
               editor: { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: reviewer.name, url: absUrl(reviewer.url), jobTitle: reviewer.role },
               publisher: { "@id": absUrl("/#organization") },
               isPartOf: { "@id": absUrl("/#website") },

@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { PostCard } from "@/components/PostCard";
+import { LogoMark } from "@/components/Logo";
 import { getAllPosts } from "@/lib/content";
 import { AUTHORS, absUrl, ogFor } from "@/lib/site";
 
@@ -66,7 +67,7 @@ export default function Authors() {
         {desks.map((desk) => (
           <section key={desk.slug} id={desk.slug} className="mt-14 border border-ink bg-card p-8 sm:p-10">
             <div className="flex flex-wrap items-center gap-5">
-              <span aria-hidden className="flex h-16 w-16 shrink-0 items-center justify-center border border-ink bg-lime text-xl font-bold text-on-lime">{desk.initials}</span>
+              <span className="shrink-0" role="img" aria-label="EverydayNaira logo"><LogoMark size={64} /></span>
               <div>
                 <h2 className="text-[1.8rem] font-bold leading-tight tracking-[-0.03em]">{desk.name}</h2>
                 <p className="mt-1 text-ink-2">{desk.role} · {deskPosts(desk.slug).length} guides</p>
@@ -138,6 +139,8 @@ export default function Authors() {
               name: desk.name,
               url: absUrl(desk.url),
               description: desk.bio,
+              logo: desk.image ? absUrl(desk.image) : undefined,
+              image: desk.image ? absUrl(desk.image) : undefined,
               parentOrganization: { "@id": absUrl("/#organization") },
               knowsAbout: desk.expertise,
             })),
