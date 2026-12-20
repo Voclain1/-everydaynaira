@@ -84,7 +84,7 @@ export function Header() {
             </button>
             {topics && (
               <div id="topics-menu" className="absolute left-1/2 top-full w-[34rem] -translate-x-1/2 pt-4">
-                <ul className="grid grid-cols-2 border border-ink bg-card p-2 shadow-[6px_6px_0_0_#1A2329]">
+                <ul className="grid grid-cols-2 border border-ink bg-card p-2 shadow-[6px_6px_0_0_var(--color-panel)]">
                   {TOPICS.map((t) => (
                     <li key={t.hub}>
                       <Link href={t.hub} className="block p-3.5 hover:bg-lime-wash">
@@ -108,7 +108,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setSearch(true)}
-            className="flex h-10 w-10 items-center justify-center border border-line bg-card text-sm text-ink-2 hover:border-ink sm:h-11 sm:w-11 sm:gap-3 sm:px-3 xl:w-auto"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-card text-sm text-ink-2 hover:border-ink sm:gap-3 sm:px-3 xl:w-auto"
             aria-label="Search guides"
           >
             <IconSearch size={17} />
@@ -118,7 +118,7 @@ export function Header() {
           <AuthNav />
           <button
             type="button"
-            className="flex h-10 w-10 items-center justify-center border border-ink sm:h-11 sm:w-11 lg:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-ink lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -131,23 +131,31 @@ export function Header() {
 
       {open && (
         <div id="mobile-nav" className="border-t border-line bg-paper lg:hidden">
-          <nav aria-label="Mobile" className="wrap max-h-[calc(100dvh-4.5rem)] overflow-y-auto py-6">
-            <p className="text-sm text-ink-3">Topics</p>
-            <ul className="mt-2 grid grid-cols-2 gap-x-4">
+          <nav aria-label="Mobile" className="wrap max-h-[calc(100dvh-4.5rem)] overflow-y-auto pb-28 pt-6">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-3">Topics</p>
+            <ul className="mt-3 grid grid-cols-2 gap-2.5">
               {TOPICS.map((t) => (
                 <li key={t.hub}>
-                  <Link href={t.hub} className="block py-2.5 text-lg font-semibold">{t.name}</Link>
+                  <Link
+                    href={t.hub}
+                    prefetch={false}
+                    aria-current={pathname === t.hub ? "page" : undefined}
+                    className="flex min-h-14 items-center gap-2.5 rounded-xl border border-line bg-card px-3.5 py-3 font-semibold leading-tight active:bg-lime-wash aria-[current=page]:border-ink aria-[current=page]:bg-lime-wash"
+                  >
+                    <span className="marker" aria-hidden />
+                    {t.name}
+                  </Link>
                 </li>
               ))}
             </ul>
             <ul className="mt-4 border-t border-line pt-4">
               {NAV.map((n) => (
                 <li key={n.href}>
-                  <Link href={n.href} className="block py-2.5 text-lg font-semibold">{n.label}</Link>
+                  <Link href={n.href} prefetch={false} aria-current={pathname === n.href ? "page" : undefined} className="flex min-h-12 items-center justify-between py-2.5 text-lg font-semibold">{n.label}<span aria-hidden className="text-ink-3">→</span></Link>
                 </li>
               ))}
               <li>
-                <Link href="/contact/" className="block py-2.5 text-lg font-semibold">Contact</Link>
+                <Link href="/contact/" prefetch={false} className="flex min-h-12 items-center justify-between py-2.5 text-lg font-semibold">Contact<span aria-hidden className="text-ink-3">→</span></Link>
               </li>
               <AuthNavMobile />
             </ul>

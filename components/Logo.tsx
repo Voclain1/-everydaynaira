@@ -14,8 +14,10 @@ interface MarkProps {
 }
 
 export function LogoMark({ size = 40, variant = "light" }: MarkProps) {
-  const box = variant === "dark" ? "#B5D229" : "#1A1A18";
-  const stroke = variant === "dark" ? "#14140F" : "#F7F6F2";
+  // Default variant follows the site theme via CSS variables;
+  // "dark" is the fixed lime-box version for dark panels/images.
+  const box = variant === "dark" ? "#B5D229" : "var(--color-ink)";
+  const stroke = variant === "dark" ? "#14140F" : "var(--color-paper)";
   const bar = variant === "dark" ? "#14140F" : "#B5D229";
   const r = Math.round(size * 0.17);
 
@@ -52,8 +54,8 @@ interface LogoProps {
 
 /** Full lockup — mark + EVERYDAYNAIRA + optional tagline */
 export function Logo({ variant = "light", tagline = true }: LogoProps) {
-  const wordColor = variant === "dark" ? "#F0EFE9" : "#1A1A18";
-  const tagColor  = variant === "dark" ? "#9B9A90" : "#6B6B62";
+  const wordColor = variant === "dark" ? "#F0EFE9" : "var(--color-ink)";
+  const tagColor  = variant === "dark" ? "#9B9A90" : "var(--color-ink-2)";
 
   return (
     <span className="inline-flex items-center gap-3">

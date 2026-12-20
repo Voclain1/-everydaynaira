@@ -76,7 +76,7 @@ export function ContactForm() {
         <textarea id="c-msg" name="message" required rows={7} className="field resize-y" />
       </div>
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
-      {state === "error" && <p role="alert" className="font-medium text-red-800">{error} You can also email ben@everydaynaira.com directly.</p>}
+      {state === "error" && <p role="alert" className="font-medium text-danger">{error} You can also email ben@everydaynaira.com directly.</p>}
       <button type="submit" disabled={state === "sending"} className="btn btn-primary disabled:opacity-60">
         {state === "sending" ? "Sending…" : "Send message"} <Arrow />
       </button>

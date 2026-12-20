@@ -86,10 +86,10 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
       ref={dialog}
       onClose={onClose}
       onClick={(e) => e.target === dialog.current && onClose()}
-      className="m-0 mx-auto mt-[8vh] w-[min(42rem,calc(100vw-2rem))] max-w-none bg-transparent p-0 backdrop:bg-ink/40 backdrop:backdrop-blur-sm"
+      className="m-0 mx-auto mt-[8vh] w-[min(42rem,calc(100vw-2rem))] max-w-none bg-transparent p-0 backdrop:bg-panel/50 backdrop:backdrop-blur-sm"
       aria-label="Search EverydayNaira"
     >
-      <div className="border border-ink bg-card shadow-[8px_8px_0_0_#1A2329]">
+      <div className="overflow-hidden rounded-2xl border border-ink bg-card shadow-[8px_8px_0_0_var(--color-panel)]">
         <div className="flex items-center gap-3 border-b border-line px-4">
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden fill="none" stroke="currentColor" strokeWidth="1.8">
             <circle cx="8.5" cy="8.5" r="5.5" />
@@ -122,7 +122,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
               <p className="text-sm text-ink-3">Popular searches</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {SUGGESTED.map((s) => (
-                  <button key={s} type="button" onClick={() => { setQ(s); setActive(0); }} className="border border-line px-3 py-1.5 text-sm hover:border-ink hover:bg-lime-wash">
+                  <button key={s} type="button" onClick={() => { setQ(s); setActive(0); }} className="min-h-10 rounded-full border border-line px-3.5 py-1.5 text-sm hover:border-ink hover:bg-lime-wash">
                     {s}
                   </button>
                 ))}

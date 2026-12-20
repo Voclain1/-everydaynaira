@@ -392,9 +392,9 @@ function HubView({ topic }: { topic: Topic }) {
 
       <div className="wrap py-16 md:py-20">
         {topic.note && (
-          <aside className={`mb-14 grid gap-3 p-6 sm:grid-cols-[12rem_1fr] sm:p-7 ${topic.note.tone === "warn" ? "bg-ink text-paper" : "border border-line bg-card"}`}>
+          <aside className={`mb-14 grid gap-3 p-6 sm:grid-cols-[12rem_1fr] sm:p-7 ${topic.note.tone === "warn" ? "bg-panel text-panel-ink" : "border border-line bg-card"}`}>
             <p className="flex items-start gap-3 font-semibold"><span className={`marker mt-1 ${topic.note.tone === "warn" ? "!border-lime" : ""}`} />{topic.note.title}</p>
-            <p className={`max-w-[65ch] leading-relaxed ${topic.note.tone === "warn" ? "text-paper/80" : "text-ink-2"}`}>{topic.note.body}</p>
+            <p className={`max-w-[65ch] leading-relaxed ${topic.note.tone === "warn" ? "text-panel-ink/80" : "text-ink-2"}`}>{topic.note.body}</p>
           </aside>
         )}
 
@@ -422,12 +422,12 @@ function HubView({ topic }: { topic: Topic }) {
         )}
 
         {topic.tool && (
-          <section className="mt-16 grid gap-6 border border-ink bg-lime p-7 sm:p-10 md:grid-cols-[1fr_auto] md:items-center">
+          <section className="mt-16 grid gap-6 border border-ink bg-lime p-7 text-on-lime sm:p-10 md:grid-cols-[1fr_auto] md:items-center">
             <div>
               <h2 className="text-[1.7rem] font-bold leading-tight tracking-[-0.035em]">{topic.tool.title}</h2>
               <p className="mt-2 max-w-xl text-lg leading-relaxed">{topic.tool.body}</p>
             </div>
-            <Link href={`/tools/${topic.tool.id}/`} className="btn bg-ink text-lime hover:bg-card hover:text-ink">{topic.tool.cta} <Arrow /></Link>
+            <Link href={`/tools/${topic.tool.id}/`} className="btn border-panel bg-panel text-lime hover:bg-card hover:text-ink">{topic.tool.cta} <Arrow /></Link>
           </section>
         )}
 

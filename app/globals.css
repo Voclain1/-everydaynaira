@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* Dark mode is driven by data-theme on <html> (set before paint in
+   app/layout.tsx), so dark: utilities follow the reader's choice,
+   not only the OS setting. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --color-paper: #f3f2ed;
   --color-paper-2: #eae8e1;
@@ -11,6 +16,31 @@
   --color-lime: #d4ee4a;
   --color-lime-deep: #afc92e;
   --color-lime-wash: #eef7c2;
+  /* Text that sits on lime stays dark in both themes. */
+  --color-on-lime: #1a2329;
+  /* Inverted editorial bands (newsletter, warnings) stay deep in
+     both themes instead of flipping to a glaring cream panel. */
+  --color-panel: #1a2329;
+  --color-panel-ink: #f3f2ed;
+  --color-danger: #991b1b;
+  --color-prose: #26313a;
+
+  /* Isometric cover art (lib/iso.ts, themed variant only) */
+  --iso-paper-top: #ffffff;
+  --iso-paper-left: #eae8e1;
+  --iso-paper-right: #d5d2c8;
+  --iso-stone-top: #e4e2da;
+  --iso-stone-left: #cfccc2;
+  --iso-stone-right: #b9b6ab;
+  --iso-ink-top: #33404a;
+  --iso-ink-left: #222c33;
+  --iso-ink-right: #161e24;
+  --iso-lime-top: #e2f56a;
+  --iso-lime-left: #d3ec45;
+  --iso-lime-right: #afc92e;
+  --iso-stroke: #1a2329;
+  --iso-label: #1a2329;
+  --iso-label-ink: #d3ec45;
 
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
@@ -18,22 +48,70 @@
   --breakpoint-xs: 26rem;
 }
 
+/* Dark edition: same paper-and-ink identity after hours — deep
+   blue-ink paper, warm cream type, lime kept as the accent. */
+html[data-theme="dark"] {
+  --color-paper: #10161c;
+  --color-paper-2: #161e26;
+  --color-card: #18212a;
+  --color-ink: #ece9e0;
+  --color-ink-2: #b8bfc6;
+  --color-ink-3: #8f99a3;
+  --color-line: #2c3742;
+  --color-lime: #d4ee4a;
+  --color-lime-deep: #c6e34d;
+  --color-lime-wash: #2b3618;
+  --color-panel: #0a0f14;
+  --color-panel-ink: #f3f2ed;
+  --color-danger: #fca5a5;
+  --color-prose: #d7dce1;
+
+  --iso-paper-top: #33424f;
+  --iso-paper-left: #27333e;
+  --iso-paper-right: #1e2933;
+  --iso-stone-top: #2a3641;
+  --iso-stone-left: #212c36;
+  --iso-stone-right: #1a232c;
+  --iso-ink-top: #f0eee5;
+  --iso-ink-left: #d8d4c7;
+  --iso-ink-right: #bdb8a9;
+  --iso-stroke: #0a0f14;
+  --iso-label: #ece9e0;
+  --iso-label-ink: #1a2329;
+}
+
 @layer base {
   html {
+    color-scheme: light;
     background: var(--color-paper);
     color: var(--color-ink);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     scroll-padding-top: 6rem;
   }
+  html[data-theme="dark"] {
+    color-scheme: dark;
+  }
   body {
     background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
     font-family: var(--font-sans);
     font-feature-settings: "ss01", "cv11";
   }
   ::selection {
     background: var(--color-lime);
-    color: var(--color-ink);
+    color: var(--color-on-lime);
+  }
+  /* Smooth the switch itself, never the first paint: the switcher
+     adds .theme-anim only while a reader is changing theme. */
+  @media (prefers-reduced-motion: no-preference) {
+    html.theme-anim body,
+    html.theme-anim body *,
+    html.theme-anim body *::before,
+    html.theme-anim body *::after {
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease !important;
+    }
   }
   :focus-visible {
     outline: 2px solid var(--color-ink);
@@ -84,7 +162,7 @@
     display: inline-block;
     width: 0.7rem;
     height: 0.7rem;
-    border: 1.5px solid var(--color-ink);
+    border: 1.5px solid var(--color-on-lime);
     background: var(--color-lime);
     flex: none;
   }
@@ -155,18 +233,22 @@
     font-size: 0.975rem;
     padding: 0.95rem 1.4rem;
     border: 1px solid var(--color-ink);
-    border-radius: 2px;
+    border-radius: 999px;
     transition: background-color 0.15s, color 0.15s, transform 0.15s;
     white-space: nowrap;
   }
   .btn-primary {
     background: var(--color-lime);
     border-color: var(--color-lime);
+    color: var(--color-on-lime);
   }
   .btn-primary:hover {
-    background: var(--color-ink);
-    border-color: var(--color-ink);
+    background: var(--color-panel);
+    border-color: var(--color-panel);
     color: var(--color-lime);
+  }
+  .btn:active {
+    transform: scale(0.98);
   }
   .btn-ghost:hover {
     background: var(--color-ink);
@@ -193,7 +275,7 @@
     width: 100%;
     background: var(--color-card);
     border: 1px solid var(--color-line);
-    border-radius: 2px;
+    border-radius: 0.75rem;
     padding: 0.8rem 0.9rem;
     font-size: 1rem;
     color: var(--color-ink);
@@ -212,8 +294,8 @@
   }
 
   .gridlines {
-    background-image: linear-gradient(to right, rgb(26 35 41 / 0.045) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(26 35 41 / 0.045) 1px, transparent 1px);
+    background-image: linear-gradient(to right, color-mix(in srgb, var(--color-ink) 5%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in srgb, var(--color-ink) 5%, transparent) 1px, transparent 1px);
     background-size: 64px 64px;
   }
 
@@ -221,7 +303,7 @@
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 3px;
-    text-decoration-color: rgb(26 35 41 / 0.35);
+    text-decoration-color: color-mix(in srgb, var(--color-ink) 35%, transparent);
   }
   .link:hover {
     text-decoration-color: var(--color-ink);
@@ -232,7 +314,7 @@
   .prose {
     font-size: 1.125rem;
     line-height: 1.72;
-    color: #26313a;
+    color: var(--color-prose);
     max-width: 68ch;
   }
   .prose > * + * {
@@ -368,6 +450,17 @@
     font-size: 0.9em;
     background: var(--color-paper-2);
     padding: 0.1em 0.3em;
+  }
+
+  /* Horizontal topic/chip rails on phones: swipeable, no visible
+     scrollbar, edges bleed to the screen edge via negative margin
+     at the call site. */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 
   .art svg {

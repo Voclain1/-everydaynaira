@@ -149,7 +149,7 @@ export function BudgetCalculator({ n = 1 }: { n?: number }) {
             ))}
           </ul>
           <Stat label={over ? "Over-allocated by" : "Left unallocated"} value={naira(Math.abs(inc * (100 - total)) / 100)} strong />
-          {over && <p className="text-sm font-medium text-red-800">Your shares add up to {total}%. Reduce one category until the total is 100% or less.</p>}
+          {over && <p className="text-sm font-medium text-danger">Your shares add up to {total}%. Reduce one category until the total is 100% or less.</p>}
         </div>
       }
     >

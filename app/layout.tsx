@@ -23,6 +23,8 @@ import { CookieConsent } from "@/components/CookieConsent";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { InstallPrompt } from "@/components/InstallPrompt";
 import { PushPopup } from "@/components/PushPopup";
+import { ThemeSwitcher } from "@/components/ThemeSwitcher";
+import { MobileNav } from "@/components/MobileNav";
 import { JsonLd } from "@/components/JsonLd";
 import { ThirdParty } from "@/components/ThirdParty";
 import { SITE, absUrl } from "@/lib/site";
@@ -40,13 +42,27 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
 };
 
-export const viewport: Viewport = { themeColor: "#F3F2ED" };
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F3F2ED" },
+    { media: "(prefers-color-scheme: dark)", color: "#10161C" },
+  ],
+};
+
+/**
+ * Runs before first paint: applies the reader's saved theme (or the
+ * OS setting when they chose System / have not chosen) so dark-mode
+ * readers never see a light flash. Keep in sync with
+ * components/ThemeSwitcher.tsx.
+ */
+const THEME_SCRIPT = `(function(){try{var p=localStorage.getItem("everydaynaira-theme");if(p!=="light"&&p!=="dark")p="system";var d=p==="dark"||(p==="system"&&window.matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;r.dataset.theme=d?"dark":"light";r.dataset.themePreference=p;r.style.colorScheme=d?"dark":"light";}catch(e){}})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-NG" className={`${GeistSans.variable} ${GeistMono.variable} ${barlowCondensed.variable} ${barlow.variable}`}>
+    <html lang="en-NG" suppressHydrationWarning className={`${GeistSans.variable} ${GeistMono.variable} ${barlowCondensed.variable} ${barlow.variable}`}>
       <body className="min-h-screen">
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-lime focus:px-4 focus:py-2">
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-lime focus:text-on-lime focus:px-4 focus:py-2">
           Skip to content
         </a>
         <Header />
@@ -78,6 +94,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <ThirdParty />
         <ServiceWorkerRegister />
+        <ThemeSwitcher />
+        <MobileNav />
         <InstallPrompt />
         <CookieConsent />
         <PushPopup />

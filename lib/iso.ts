@@ -25,6 +25,18 @@ const PALETTE: Record<Material, { top: string; left: string; right: string }> = 
 };
 const STROKE = "#1A2329";
 
+/**
+ * Themed palette for on-page art: CSS variables flip with
+ * data-theme (see app/globals.css). OG/social images keep the fixed
+ * hex palette above, since a data-URI SVG has no CSS variables.
+ */
+const THEMED_PALETTE: Record<Material, { top: string; left: string; right: string }> = {
+  paper: { top: "var(--iso-paper-top)", left: "var(--iso-paper-left)", right: "var(--iso-paper-right)" },
+  stone: { top: "var(--iso-stone-top)", left: "var(--iso-stone-left)", right: "var(--iso-stone-right)" },
+  ink: { top: "var(--iso-ink-top)", left: "var(--iso-ink-left)", right: "var(--iso-ink-right)" },
+  lime: { top: "var(--iso-lime-top)", left: "var(--iso-lime-left)", right: "var(--iso-lime-right)" },
+};
+
 const C = Math.cos(Math.PI / 6);
 const proj = (x: number, y: number, z: number): [number, number] => [(x - y) * C, (x + y) * 0.5 - z];
 
@@ -138,7 +150,9 @@ function motifBoxes(motif: Motif | "hero", seed: string): Box[] {
 
 const pts = (a: [number, number][]) => a.map(([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`).join(" ");
 
-function drawBox(b: Box, unit: number) {
+function drawBox(b: Box, unit: number, themed = false) {
+  const palette = themed ? THEMED_PALETTE : PALETTE;
+  const stroke = themed ? "var(--iso-stroke)" : STROKE;
   const z0 = b.z ?? 0;
   const P = (x: number, y: number, z: number) => proj(x, y, z).map((v) => v * unit) as [number, number];
   const { x, y, w, d, h } = b;
@@ -147,18 +161,18 @@ function drawBox(b: Box, unit: number) {
   const left = [P(x, y + d, z0), P(x + w, y + d, z0), P(x + w, y + d, z0 + h), P(x, y + d, z0 + h)];
   const sw = 1.1;
   if (b.ghost) {
-    const dash = `stroke="${STROKE}" stroke-width="${sw}" stroke-dasharray="4 4" fill="none" stroke-linejoin="round"`;
+    const dash = `stroke="${stroke}" stroke-width="${sw}" stroke-dasharray="4 4" fill="none" stroke-linejoin="round"`;
     // Draw all 12 edges dashed, including hidden ones, like an architect's outline
     const bt = [P(x, y, z0), P(x + w, y, z0), P(x + w, y + d, z0), P(x, y + d, z0)];
     const lines = [0, 1, 2, 3].map((i) => `<line x1="${bt[i][0].toFixed(2)}" y1="${bt[i][1].toFixed(2)}" x2="${top[i][0].toFixed(2)}" y2="${top[i][1].toFixed(2)}" ${dash}/>`).join("");
-    return `<g><polygon points="${pts(top)}" fill="${PALETTE.lime.top}" fill-opacity="0.18" ${dash.replace('fill="none"', "")}/><polygon points="${pts(bt)}" ${dash}/>${lines}</g>`;
+    return `<g><polygon points="${pts(top)}" fill="${palette.lime.top}" fill-opacity="0.18" ${dash.replace('fill="none"', "")}/><polygon points="${pts(bt)}" ${dash}/>${lines}</g>`;
   }
-  const c = PALETTE[b.m];
-  const s = `stroke="${STROKE}" stroke-width="${sw}" stroke-linejoin="round"`;
+  const c = palette[b.m];
+  const s = `stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"`;
   let label = "";
   if (b.label) {
     const [cx, cy] = P(x + w / 2, y + d / 2, z0 + h);
-    const fill = b.m === "ink" ? PALETTE.lime.left : STROKE;
+    const fill = themed ? (b.m === "ink" ? "var(--iso-label-ink)" : "var(--iso-label)") : b.m === "ink" ? PALETTE.lime.left : STROKE;
     label = `<text transform="matrix(${C.toFixed(3)} 0.5 ${(-C).toFixed(3)} 0.5 ${cx.toFixed(2)} ${cy.toFixed(2)})" font-family="ui-monospace, 'Geist Mono', monospace" font-size="${(unit * 0.32).toFixed(1)}" font-weight="600" fill="${fill}" text-anchor="middle" dominant-baseline="central">${b.label}</text>`;
   }
   return `<g><polygon points="${pts(left)}" fill="${c.left}" ${s}/><polygon points="${pts(right)}" fill="${c.right}" ${s}/><polygon points="${pts(top)}" fill="${c.top}" ${s}/>${label}</g>`;
@@ -170,11 +184,15 @@ export type IsoOptions = {
   /** Output aspect: width / height */
   aspect?: number;
   background?: string | null;
+  /** Use CSS-variable palette so art follows light/dark theme. */
+  themed?: boolean;
   grid?: boolean;
   padding?: number;
 };
 
-export function isoSvg({ motif, seed = motif, aspect = 16 / 10, background = "#F3F2ED", grid = true, padding = 0.16 }: IsoOptions) {
+export function isoSvg({ motif, seed = motif, aspect = 16 / 10, background, themed = false, grid = true, padding = 0.16 }: IsoOptions) {
+  const bg = background === undefined ? (themed ? "var(--color-paper)" : "#F3F2ED") : background;
+  const stroke = themed ? "var(--iso-stroke)" : STROKE;
   const unit = 60;
   const boxes = motifBoxes(motif, seed).sort((a, b) => a.x + a.w / 2 + a.y + a.d / 2 + (a.z ?? 0) * 0.01 - (b.x + b.w / 2 + b.y + b.d / 2 + (b.z ?? 0) * 0.01));
 
@@ -204,13 +222,13 @@ export function isoSvg({ motif, seed = motif, aspect = 16 / 10, background = "#F
         let g = "";
         for (let gx = ox - (ox % step); gx < ox + W; gx += step) g += `<line x1="${gx.toFixed(1)}" y1="${oy}" x2="${gx.toFixed(1)}" y2="${oy + H}"/>`;
         for (let gy = oy - (oy % step); gy < oy + H; gy += step) g += `<line x1="${ox}" y1="${gy.toFixed(1)}" x2="${ox + W}" y2="${gy.toFixed(1)}"/>`;
-        return `<g stroke="#1A2329" stroke-opacity="0.05" stroke-width="1">${g}</g>`;
+        return `<g stroke="${stroke}" stroke-opacity="0.05" stroke-width="1">${g}</g>`;
       })()
     : "";
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${ox.toFixed(1)} ${oy.toFixed(1)} ${W.toFixed(1)} ${H.toFixed(1)}" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">${
-    background ? `<rect x="${ox}" y="${oy}" width="${W}" height="${H}" fill="${background}"/>` : ""
-  }${gridLines}<polygon points="${pts(floor)}" fill="none" stroke="${STROKE}" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="1.5 4"/>${boxes.map((b) => drawBox(b, unit)).join("")}</svg>`;
+    bg ? `<rect x="${ox}" y="${oy}" width="${W}" height="${H}" fill="${bg}"/>` : ""
+  }${gridLines}<polygon points="${pts(floor)}" fill="none" stroke="${stroke}" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="1.5 4"/>${boxes.map((b) => drawBox(b, unit, themed)).join("")}</svg>`;
 }
 
 export const isoDataUri = (o: IsoOptions) => `data:image/svg+xml;base64,${Buffer.from(isoSvg(o)).toString("base64")}`;

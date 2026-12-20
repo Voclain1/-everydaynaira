@@ -44,12 +44,12 @@ export function Footer() {
         <FooterCol title="EverydayNaira" links={TRUST} />
       </div>
       <div className="border-t border-line">
-        <div className="wrap flex flex-col gap-3 py-6 text-sm text-ink-2 md:flex-row md:items-center md:justify-between">
+        <div className="wrap flex flex-col gap-3 pb-32 pt-6 text-sm text-ink-2 md:flex-row md:items-center md:justify-between lg:pb-6">
           <p>© {new Date().getFullYear()} EverydayNaira. Written in Lagos.</p>
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             {LEGAL.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="hover:text-ink hover:underline underline-offset-4">{l.label}</Link>
+                <Link href={l.href} className="inline-block py-1.5 hover:text-ink hover:underline underline-offset-4 lg:py-0">{l.label}</Link>
               </li>
             ))}
             <li>
@@ -69,7 +69,7 @@ function FooterCol({ title, links }: { title: string; links: { href: string; lab
       <ul className="mt-4 space-y-2.5">
         {links.map((l) => (
           <li key={l.href}>
-            <Link href={l.href} className="text-ink-2 hover:text-ink hover:underline underline-offset-4">{l.label}</Link>
+            <Link href={l.href} prefetch={false} className="inline-block py-1 text-ink-2 hover:text-ink hover:underline underline-offset-4 lg:py-0">{l.label}</Link>
           </li>
         ))}
       </ul>

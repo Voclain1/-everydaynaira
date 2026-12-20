@@ -75,7 +75,7 @@ export function SaveCalculatorResult({
         {state === "saving" ? "Saving…" : "Save this result"}
       </button>
       {state === "error" && (
-        <p className="mt-2 text-sm text-red-800">Could not save — please try again.</p>
+        <p className="mt-2 text-sm text-danger">Could not save — please try again.</p>
       )}
     </div>
   );
