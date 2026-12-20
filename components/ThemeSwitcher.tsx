@@ -1,10 +1,15 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { IconMoon, IconSun, IconSystem } from "./Icons";
 
 /**
- * Floating theme switcher: System / Light / Dark segmented pill.
+ * Floating theme switcher: System / Light / Dark.
+ *
+ * Desktop shows the full segmented pill. Mobile (<lg) collapses to a
+ * single button showing the current choice so it covers as little of
+ * the screen as possible; tapping it expands the other two options,
+ * and it collapses again after a choice, an outside tap, or Escape.
  *
  * The choice persists in localStorage ("everydaynaira-theme");
  * "system" follows the OS and keeps following it live. First paint
@@ -67,8 +72,31 @@ const OPTIONS: { value: ThemePreference; label: string; Icon: typeof IconSun }[]
 
 export function ThemeSwitcher() {
   const preference = useSyncExternalStore(subscribe, readPreference, () => "system" as ThemePreference);
+  const [expanded, setExpanded] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  // Mobile expanded state: collapse on an outside tap or Escape.
+  useEffect(() => {
+    if (!expanded) return;
+    function onPointerDown(e: PointerEvent) {
+      if (rootRef.current && !rootRef.current.contains(e.target as Node)) setExpanded(false);
+    }
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key !== "Escape") return;
+      setExpanded(false);
+      toggleRef.current?.focus();
+    }
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [expanded]);
 
   function choose(next: ThemePreference) {
+    setExpanded(false);
     const root = document.documentElement;
     root.classList.add("theme-anim");
     window.setTimeout(() => root.classList.remove("theme-anim"), 300);
@@ -81,30 +109,56 @@ export function ThemeSwitcher() {
     window.dispatchEvent(new Event(EVENT));
   }
 
+  const current = OPTIONS.find((option) => option.value === preference) ?? OPTIONS[0];
+  const CurrentIcon = current.Icon;
+
   return (
     <div
+      ref={rootRef}
       role="group"
       aria-label="Colour theme"
       className="fixed right-4 bottom-[calc(env(safe-area-inset-bottom)+5.9rem)] z-40 flex items-center gap-1 rounded-full border border-line bg-card/90 p-1 shadow-[0_10px_30px_rgb(0_0_0/0.18)] backdrop-blur-md lg:right-6 lg:bottom-6"
     >
-      {OPTIONS.map(({ value, label, Icon }) => {
-        const active = preference === value;
-        return (
-          <button
-            key={value}
-            type="button"
-            aria-label={label}
-            aria-pressed={active}
-            title={label}
-            onClick={() => choose(value)}
-            className={`flex h-10 w-10 items-center justify-center rounded-full transition-colors ${
-              active ? "bg-lime text-on-lime" : "text-ink-2 hover:bg-paper-2 hover:text-ink"
-            }`}
-          >
-            <Icon size={18} />
-          </button>
-        );
-      })}
+      {/* Mobile only: one collapsed button showing the current choice. */}
+      <button
+        ref={toggleRef}
+        type="button"
+        aria-expanded={expanded}
+        aria-controls="theme-switcher-options"
+        aria-label={`Colour theme: ${current.label.replace(" theme", "")}. Tap to change theme`}
+        title="Change theme"
+        onClick={() => setExpanded((open) => !open)}
+        className="flex h-10 w-10 items-center justify-center rounded-full bg-lime text-on-lime transition-colors lg:hidden"
+      >
+        <CurrentIcon size={18} />
+      </button>
+      <div
+        id="theme-switcher-options"
+        className={`${expanded ? "flex" : "hidden"} items-center gap-1 lg:flex`}
+      >
+        {OPTIONS.map(({ value, label, Icon }) => {
+          const active = preference === value;
+          return (
+            <button
+              key={value}
+              type="button"
+              aria-label={label}
+              aria-pressed={active}
+              title={label}
+              onClick={() => choose(value)}
+              // On mobile the toggle already shows the active choice, so
+              // expanding reveals only the other two; desktop shows all.
+              className={`h-10 w-10 items-center justify-center rounded-full transition-colors ${
+                active
+                  ? "hidden bg-lime text-on-lime lg:flex"
+                  : "flex text-ink-2 hover:bg-paper-2 hover:text-ink"
+              }`}
+            >
+              <Icon size={18} />
+            </button>
+          );
+        })}
+      </div>
     </div>
   );
 }
