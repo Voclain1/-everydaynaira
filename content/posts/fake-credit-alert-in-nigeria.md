@@ -7,7 +7,7 @@ focusKeyword: "fake credit alert Nigeria how to confirm"
 keyTakeaways: ["An SMS alert or transfer screenshot can be faked; neither is proof of payment.", "Only money showing in your own bank app, USSD balance, or statement counts.", "Check the amount, sender name, account, and new balance before you release anything.", "Ask for the session ID or reference if a real transfer seems delayed.", "If you are caught, keep evidence and report to your bank and the police fast."]
 sources: [{publisher: "Pulse Nigeria", title: "How to Detect Fake Bank Alerts in Nigeria (Don't Get Scammed)", url: "https://www.pulse.ng/story/fake-bank-alerts-2025070711330123130"}, {publisher: "The Gazette", title: "Fake Bank Alerts in Nigeria: How to Spot and Protect", url: "https://thegazette.ng/fake-bank-alerts-nigeria/"}, {publisher: "Central Bank of Nigeria", title: "Complaint Lodgment", url: "https://www.cbn.gov.ng/FinInc/FinLit/LodgeComplaint.html"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-19T12:00:00+01:00"
+updated: "2026-12-20T12:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "How-To Guide"]
@@ -160,3 +160,5 @@ December brings another trap: fake Christmas giveaways using bank and fintech na
 ## The bottom line
 
 A credit alert is only a claim until the money shows in your own account. Check the amount, sender, account, and new balance in your app or by USSD before you release goods or cash. If it has not entered, it has not entered — no matter how real the beep sounded.
+
+Expecting a pension alert? Read [who gets the retired police pension top-up and when](/retired-police-pension-top-up-pencom/), and confirm any alert inside your own account first.

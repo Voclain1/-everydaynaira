@@ -635,3 +635,19 @@ Save as `image-inbox/13th-month-salary-states-nigeria-december-2026.png` · alt 
 ```
 a Nigerian woman civil servant in an Ankara blouse outside a modest government secretariat in warm late-afternoon light, looking down at her phone with a quiet relieved smile, colleagues blurred behind her and a danfo far in the background, phone screen blurred, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
 ```
+
+## JAMB 2027 Registration: Mock Choice Closes Today, Real Fees ₦7,200 / ₦8,700
+
+Save as `image-inbox/jamb-2027-registration-fees-mock-deadline.png` · alt text: "Nigerian student and parent checking a phone together at home before JAMB registration"
+
+```
+a Nigerian teenage student and parent at a home table checking a phone together, exercise books beside them, hopeful focused mood, phone screen blurred, no readable text or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
+
+## Retired Police Pension Top-Up Starts 21 December: Who Gets It and How
+
+Save as `image-inbox/retired-police-pension-top-up-pencom.png` · alt text: "Elderly Nigerian retired officer sitting at home checking his phone for a pension alert"
+
+```
+an elderly Nigerian retired officer at home in a chair checking his phone, reading glasses on, calm hopeful mood, family photos softly blurred behind, no readable text, insignia or logos. Editorial documentary photograph set in Nigeria, real everyday life, unposed. Shot on a full-frame camera with a 35mm lens at f/2.0, natural available light, gentle shadows, true-to-life colour with warm neutral tones and slightly muted saturation, fine natural film grain, realistic skin texture and pores, natural hands with five fingers, authentic Nigerian clothing, homes and streets. Composition with the subject in the centre third and calm space around it. No text, no readable screens, no logos or brand names, no watermarks.
+```
