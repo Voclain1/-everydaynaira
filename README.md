@@ -53,7 +53,7 @@ date: "2026-11-05T09:00:00+01:00"
 updated: "2026-11-05T09:00:00+01:00"
 category: "savings"          # budgeting | savings | banking | debt | income | money-safety
 tags: ["How-To Guide"]
-author: "editorial-desk"  # editorial-desk (guides/consumer) | research-desk (data/rates/trackers/calculators)
+author: "editorial-desk"  # benedict (flagship guides only) | editorial-desk (guides/consumer) | research-desk (data/rates/trackers/calculators)
 reviewedBy: "benedict"    # Founder & Editor-in-Chief reviews every guide
 description: "Meta description, 140–160 characters."
 tagline: "The one-paragraph summary shown under the title."

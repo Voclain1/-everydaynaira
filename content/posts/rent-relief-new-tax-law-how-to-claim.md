@@ -9,7 +9,7 @@ sources: [{publisher: "Federal Republic of Nigeria", title: "Nigeria Tax Act, 20
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-19T12:00:00+01:00"
 category: "income"
-author: "research-desk"
+author: "benedict"
 reviewedBy: "benedict"
 tags: ["Income", "How-To Guide"]
 image: "/images/posts/rent-relief-new-tax-law-how-to-claim.webp"

@@ -9,7 +9,7 @@ sources: ["cbn-fraud-and-scam", "ndpc-breach-portal", "efcc", "ncc-fraud", "nibs
 date: "2026-11-24T12:00:00+01:00"
 updated: "2026-12-18T12:00:00+01:00"
 category: "money-safety"
-author: "editorial-desk"
+author: "benedict"
 reviewedBy: "benedict"
 tags: ["Money Safety", "How-to guide"]
 image: "/images/posts/what-to-do-if-your-bvn-or-nin-has-been-compromised-in-nigeria.webp"

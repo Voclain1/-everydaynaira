@@ -61,7 +61,7 @@ Before any article is published, it passes a review checklist that confirms the 
 
 ## 6. Bylines, desks and review
 
-EverydayNaira articles carry one of two transparent team-desk bylines:
+EverydayNaira flagship guides carry the byline of Benedict Arinze Belolisah, our Founder & Editor-in-Chief. Other articles carry one of two transparent team-desk bylines:
 
 - **EverydayNaira Editorial Desk** — practical guides, explainers and consumer help, including bank problems, money safety, budgeting and debt.
 - **EverydayNaira Research Desk** — data-led work, including rates, fees, prices, tax and pension figures, trackers and calculators.

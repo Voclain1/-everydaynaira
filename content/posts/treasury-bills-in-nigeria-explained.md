@@ -9,7 +9,7 @@ sources: [{publisher: "Nairametrics", title: "Nigeria one-year T-bill rate climb
 date: "2026-12-09T12:00:00+01:00"
 updated: "2026-12-18T09:00:00+01:00"
 category: "savings"
-author: "research-desk"
+author: "benedict"
 reviewedBy: "benedict"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/treasury-bills-in-nigeria-explained.webp"

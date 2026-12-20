@@ -2,13 +2,13 @@
 title: "Who writes EverydayNaira"
 slug: "authors"
 description: "Meet the EverydayNaira Editorial Desk, Research Desk and founder-editor behind EverydayNaira and learn how the site approaches practical, trustworthy personal finance content for Nigerians."
-intro: "Two transparent team desks write EverydayNaira — the Editorial Desk and the Research Desk — and our Founder & Editor-in-Chief reviews everything they publish."
+intro: "Our Founder & Editor-in-Chief writes EverydayNaira's flagship guides himself; two transparent team desks — Editorial and Research — write the rest, and he reviews everything they publish."
 updated: "2026-12-21"
 ---
 
 EverydayNaira is not a large newsroom. It is an independent publication, with a strong focus on clarity, honesty, and useful financial explainers for everyday Nigerians.
 
-Our bylines are team desks, not invented people. The Editorial Desk covers guides, explainers and consumer help. The Research Desk covers data, rates, trackers and calculators. Every article is reviewed by Benedict Arinze Belolisah, our Founder & Editor-in-Chief, before it is published.
+Flagship guides carry Benedict Arinze Belolisah's own byline. Other bylines are team desks, not invented people. The Editorial Desk covers guides, explainers and consumer help. The Research Desk covers data, rates, trackers and calculators. Every desk article is reviewed by Benedict Arinze Belolisah, our Founder & Editor-in-Chief, before it is published.
 
 Our content is educational, not personalised financial advice. That means the goal is to explain money topics clearly and responsibly, not to tell readers what financial decision to make.
 

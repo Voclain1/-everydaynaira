@@ -157,9 +157,11 @@ function PostView({ post }: { post: Post }) {
                       <span className="block text-ink-2">{author.role}</span>
                     </span>
                   </Link>
-                  <span className="text-ink-2">
-                    Reviewed by <Link href={reviewer.url} className="font-medium text-ink hover:underline underline-offset-4">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief
-                  </span>
+                  {author.kind === "desk" && (
+                    <span className="text-ink-2">
+                      Reviewed by <Link href={reviewer.url} className="font-medium text-ink hover:underline underline-offset-4">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief
+                    </span>
+                  )}
                 </span>
                 <span className="hidden h-8 w-px bg-line sm:block" aria-hidden />
                 <span className="whitespace-nowrap">
@@ -285,9 +287,11 @@ function PostView({ post }: { post: Post }) {
               <p className="font-semibold">Written by {author.name}</p>
               <p className="text-sm text-ink-2">{author.role}</p>
               <p className="mt-1.5 leading-relaxed text-ink-2">{author.bio}</p>
-              <p className="mt-2 text-sm text-ink-2">
-                Reviewed by <Link href={reviewer.url} className="link font-medium">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief.
-              </p>
+              {author.kind === "desk" && (
+                <p className="mt-2 text-sm text-ink-2">
+                  Reviewed by <Link href={reviewer.url} className="link font-medium">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief.
+                </p>
+              )}
               <Link href={author.url} className="link mt-2 inline-block text-sm font-medium">About {author.kind === "desk" ? "this desk" : "the author"}</Link>
             </div>
           </section>
@@ -366,7 +370,7 @@ function PostView({ post }: { post: Post }) {
                 author.kind === "person"
                   ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: author.name, url: absUrl(author.url), jobTitle: author.role, image: author.image ? absUrl(author.image) : undefined }
                   : { "@type": "Organization", "@id": absUrl(author.url), name: author.name, url: absUrl(author.url), description: author.bio, parentOrganization: { "@id": absUrl("/#organization") }, logo: author.image ? absUrl(author.image) : undefined, image: author.image ? absUrl(author.image) : undefined },
-              editor: { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: reviewer.name, url: absUrl(reviewer.url), jobTitle: reviewer.role },
+              editor: author.kind === "desk" ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: reviewer.name, url: absUrl(reviewer.url), jobTitle: reviewer.role } : undefined,
               publisher: { "@id": absUrl("/#organization") },
               isPartOf: { "@id": absUrl("/#website") },
             },

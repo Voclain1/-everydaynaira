@@ -62,11 +62,12 @@ assert(read("app/robots.ts").includes('absUrl("/sitemap.xml")'),"robots sitemap 
 for(const [from,to] of Object.entries(links)){const dest=normal(to);assert(routes.has(dest),`Invalid redirect target ${from} -> ${to}`);assert(!redirected.has(dest),`Redirect chain ${from} -> ${to}`)}
 const deskCounts={};
 for(const {file,data} of posts){
-  assert(["editorial-desk","research-desk"].includes(data.author),`Post author must be a desk byline: ${file}`);
+  assert(["benedict","editorial-desk","research-desk"].includes(data.author),`Post author must be Benedict or a desk byline: ${file}`);
   assert(data.reviewedBy==="benedict",`Post must name the editor-in-chief as reviewer: ${file}`);
   deskCounts[data.author]=(deskCounts[data.author]??0)+1;
 }
 assert(deskCounts["editorial-desk"]>0&&deskCounts["research-desk"]>0,"Both desks must carry guides");
+assert(deskCounts.benedict>=10&&deskCounts.benedict<=15,"Flagship guides bylined to Benedict must number 10-15");
 for(const {file,data,content} of [...posts,...pages]){
   assert(data.slug && data.title && data.description,`Incomplete metadata in ${file}`);
   if(data.updated)assert(!Number.isNaN(Date.parse(data.updated)),`Invalid updated date in ${file}`);

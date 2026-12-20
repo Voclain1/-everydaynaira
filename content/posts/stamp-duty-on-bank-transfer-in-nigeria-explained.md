@@ -6,7 +6,7 @@ date: "2026-04-26T09:06:35+01:00"
 updated: "2026-12-13T22:00:00+01:00"
 category: "banking"
 tags: ["Explainer"]
-author: "research-desk"
+author: "benedict"
 reviewedBy: "benedict"
 description: "Since January 2026 the sender pays the ₦50 stamp duty on transfers of ₦10,000 or more. Who is exempt, why it appears on your statement, and how to challenge a wrong deduction."
 tagline: "That ₦50 stamp duty line on your statement moved sides in 2026. This guide explains who pays it now, which transfers are exempt, how it adds to your transfer fee, and what to do if it looks wrong."

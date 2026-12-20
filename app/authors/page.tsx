@@ -28,7 +28,7 @@ export default function Authors() {
           <Breadcrumbs items={[{ name: "Authors", href: "/authors/" }]} />
           <h1 className="display mt-10 text-[clamp(2.8rem,6.4vw,5rem)]">Who writes EverydayNaira</h1>
           <p className="mt-6 max-w-2xl text-[1.2rem] leading-relaxed text-ink-2">
-            Two transparent team desks write EverydayNaira — the Editorial Desk and the Research Desk — and our Founder & Editor-in-Chief reviews everything they publish.
+            Our Founder & Editor-in-Chief writes EverydayNaira’s flagship guides himself; two transparent team desks — Editorial and Research — write the rest, and he reviews everything they publish.
           </p>
         </div>
       </section>
@@ -36,7 +36,7 @@ export default function Authors() {
       <div className="wrap py-14 md:py-20">
         <div className="max-w-[68ch] space-y-4 text-lg leading-relaxed text-ink-2">
           <p>EverydayNaira is not a large newsroom. It is an independent publication, with a strong focus on clarity, honesty, and useful financial explainers for everyday Nigerians.</p>
-          <p>Our bylines are team desks, not invented people. The <strong>Editorial Desk</strong> covers guides, explainers and consumer help. The <strong>Research Desk</strong> covers data, rates, trackers and calculators. Every article is reviewed by Benedict Arinze Belolisah, our Founder &amp; Editor-in-Chief, before it is published.</p>
+          <p>Flagship guides carry Benedict Arinze Belolisah’s own byline. Other bylines are team desks, not invented people: the <strong>Editorial Desk</strong> covers guides, explainers and consumer help, and the <strong>Research Desk</strong> covers data, rates, trackers and calculators. Every desk article is reviewed by Benedict, our Founder &amp; Editor-in-Chief, before it is published.</p>
           <p>Our content is educational, not personalised financial advice. The goal is to explain money topics clearly and responsibly, not to tell readers what financial decision to make.</p>
         </div>
 
@@ -61,6 +61,16 @@ export default function Authors() {
                 <li key={e} className="border border-line px-3 py-1.5 text-sm">{e}</li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="text-[1.8rem] font-bold leading-tight tracking-[-0.03em]">Flagship guides by Benedict</h2>
+          <p className="mt-2 text-ink-2">{deskPosts("benedict").length} guides written by our Founder &amp; Editor-in-Chief.</p>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {deskPosts("benedict").slice(0, 6).map((post) => (
+              <PostCard key={post.slug} post={post} />
+            ))}
           </div>
         </section>
 
