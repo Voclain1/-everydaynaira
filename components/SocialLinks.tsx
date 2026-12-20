@@ -20,10 +20,11 @@ const HOVER: Record<SocialLinkId, string> = {
 };
 
 /**
- * Facebook / WhatsApp links for the header and footer.
+ * Social links for the header and footer (Facebook today; WhatsApp once
+ * the channel exists — see the TODO in lib/site.ts).
  *
- * URLs come from SOCIAL_LINKS in lib/site.ts — the single place to replace
- * the placeholder hrefs with the real profile/channel URLs.
+ * URLs come from SOCIAL_LINKS in lib/site.ts — the single place to edit
+ * the profile/channel URLs.
  *
  * Plain <a> elements, never next/link: these are external destinations, so
  * there is nothing to prefetch (keeps the PR #47 prefetch diet intact).

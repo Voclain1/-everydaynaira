@@ -13,31 +13,30 @@ export const SITE = {
  * Social profiles shown in the header and footer. This is the one place to
  * edit them — components/SocialLinks.tsx renders whatever is listed here.
  *
- * TODO (before merging / announcing): both URLs below are placeholders.
- * They have NOT been verified as live EverydayNaira accounts. Replace each
- * href with the real profile/channel URL once it exists, then remove this
- * note. Until then, do not add these URLs to structured data (`sameAs`),
- * metadata, or anywhere else that would present them as confirmed profiles.
+ * Facebook is the verified live Page (rebranded and confirmed 21 Dec 2026).
+ *
+ * TODO: WhatsApp Channel does not exist yet, so it is deliberately omitted
+ * rather than linking to a placeholder. Once the channel is created, add:
+ *   {
+ *     id: "whatsapp",
+ *     label: "WhatsApp",
+ *     href: "https://whatsapp.com/channel/<channel-id>",
+ *     ariaLabel: "EverydayNaira WhatsApp Channel (opens in a new tab)",
+ *   }
+ * The WhatsApp icon and hover styles in components/SocialLinks.tsx are
+ * already in place for that entry.
  */
 export const SOCIAL_LINKS = [
   {
     id: "facebook",
     label: "Facebook",
-    // TODO: placeholder — verify/replace with the real Facebook Page URL.
     href: "https://www.facebook.com/everydaynaira",
     ariaLabel: "EverydayNaira on Facebook (opens in a new tab)",
   },
-  {
-    id: "whatsapp",
-    label: "WhatsApp",
-    // TODO: placeholder — replace with the real WhatsApp Channel invite URL
-    // (https://whatsapp.com/channel/<channel-id>) once the channel exists.
-    href: "https://whatsapp.com/channel/TODO-REPLACE-WITH-REAL-CHANNEL-ID",
-    ariaLabel: "EverydayNaira WhatsApp Channel (opens in a new tab)",
-  },
 ] as const;
 
-export type SocialLinkId = (typeof SOCIAL_LINKS)[number]["id"];
+/** Includes "whatsapp" so its icon/styles stay typed ready for the TODO above. */
+export type SocialLinkId = (typeof SOCIAL_LINKS)[number]["id"] | "whatsapp";
 
 export type Author = {
   slug: string;
