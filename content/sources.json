@@ -941,5 +941,35 @@
     "publisher": "Google Trends",
     "title": "Nigeria Explore: fake alert rising searches (checked 19 December 2026)",
     "url": "https://trends.google.com/trending?geo=NG"
+  },
+  "jamb-2027-activity-schedule-2026-11-30": {
+    "date": "30 November 2026",
+    "publisher": "JAMB",
+    "title": "Important Dates to Note: 2027 UTME & DE Activity Schedule",
+    "url": "https://www.jamb.gov.ng/uploads/bulletins/6cdf0c79-08b9-4468-a12a-ea11929e75ad.pdf"
+  },
+  "jamb-2027-sales-notice-2026-12-04": {
+    "date": "4 December 2026",
+    "publisher": "JAMB",
+    "title": "Sales of 2027 UTME Application Documents in Nigeria and Designated Foreign Centres",
+    "url": "https://jamb.gov.ng/News"
+  },
+  "jamb-bulletin-2026-12-14": {
+    "date": "14 December 2026",
+    "publisher": "JAMB",
+    "title": "JAMB Weekly Bulletin, 14 December 2026: free profile-code generation and pre-registration portal",
+    "url": "https://www.jamb.gov.ng/uploads/bulletins/0f2a1aca-79d0-4b7b-b4d3-f51b7044d951.pdf"
+  },
+  "punch-pencom-police-verification-2026-12-16": {
+    "date": "16 December 2026",
+    "publisher": "Punch",
+    "title": "PenCom begins verification of retired police officers ahead of pension enhancement",
+    "url": "https://punchng.com/pencom-begins-verification-of-retired-police-officers-ahead-of-pension-enhancement/"
+  },
+  "tvc-police-pension-enhancement-2026-12-16": {
+    "date": "16 December 2026",
+    "publisher": "TVC News",
+    "title": "Police Pension Enhancement: FG Approves 80% Of Final Salary For 35 Years Service",
+    "url": "https://www.tvcnews.tv/police-pension-enhancement-fg-approves-80-of-final-salary-for-35-years-service/"
   }
 }

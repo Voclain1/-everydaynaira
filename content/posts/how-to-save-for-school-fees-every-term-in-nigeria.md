@@ -7,7 +7,7 @@ focusKeyword: "how to save for school fees in Nigeria every term"
 keyTakeaways: ["Calculate the full next-term cost, including known levies, books, uniforms and transport.","Subtract money already saved, then divide by actual paydays left before fees are due.","Keep school-fee savings separate from emergency and annual-rent reserves.","Use conservative income assumptions for trading or freelance income.","If there is a shortfall, discuss documented instalment options with the school early before choosing costly credit."]
 sources: ["cbn-finlit","efina-a2f-2023"]
 date: "2026-11-19T17:00:00+01:00"
-updated: "2026-12-16T12:00:00+01:00"
+updated: "2026-12-20T12:00:00+01:00"
 category: "savings"
 tags: ["School fees","Saving","Family budget"]
 author: "benedict"
@@ -141,3 +141,5 @@ No. They are known future expenses. Treat them as a sinking-fund target.
 **Find the complete term cost, count real paydays and fund the shortfall deliberately.** A school-fee plan is more effective when it begins immediately after the previous term rather than when a reminder arrives.
 
 Related guide: [recovering your money in January after December](/january-money-recovery-plan-nigeria/).
+
+Budgeting for JAMB too? Our [JAMB 2027 registration guide](/jamb-2027-registration-fees-mock-deadline/) breaks down the real ₦7,200 / ₦8,700 ePIN fees and deadlines.

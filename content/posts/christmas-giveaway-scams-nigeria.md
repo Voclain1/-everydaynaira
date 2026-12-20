@@ -8,7 +8,7 @@ focusKeyword: "Christmas giveaway scams Nigeria"
 keyTakeaways: ["On 4 December 2026, PalmPay warned customers about fake Christmas giveaways and promotions copying trusted brands. OPay has also denied a fake Christmas cash giveaway using its name.", "The scam is simple: a post or message promises free money, sends you to a link, and asks for your details, PIN, password or OTP. Once you share the OTP, the scammer enters your account and your Christmas money is gone.", "No real bank or fintech will ever ask for your PIN, password or OTP to give you a prize. If a giveaway is real, you will find it inside the official app or on the company's verified pages — not in a forwarded link.", "Social engineering — tricking people, not hacking computers — was 47% of reported fraud in Nigeria in 2025, according to NIBSS figures. That is why these messages work: they rush you.", "If you already clicked or shared an OTP, lock your account immediately, call your bank or fintech through the official app, and change your PIN and password."]
 sources: ["techcity-december-scams-nigeria-2026", "mosravo-palmpay-opay-giveaway-scam-2026", "tribune-nibss-social-engineering-fraud-2025", "thecable-palmpay-lock-code-2026"]
 date: "2026-12-16T09:00:00+01:00"
-updated: "2026-12-19T09:00:00+01:00"
+updated: "2026-12-20T12:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 tags: ["Money Safety", "Explainer"]
@@ -103,3 +103,5 @@ Share this with family — especially parents and anybody who forwards every giv
 Grant messages are circulating too: read [what is real and what is not confirmed about the YEIDEP ₦50,000–₦500,000 grant](/yeidep-grant-nigeria/) before clicking any registration link.
 
 The same caution applies to the real FG ₦50,000 NERSI grant: read [how NERSI selection and its five authorised providers actually work](/nersi-50000-grant-nigeria/) before trusting any registration link.
+
+Retired police families should also read [the police pension top-up guide](/retired-police-pension-top-up-pencom/) — verification is free, so any fee demand is a scam.
