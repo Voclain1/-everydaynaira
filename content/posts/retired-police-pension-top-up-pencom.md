@@ -4,7 +4,7 @@ seoTitle: "Police Pension Top-Up: Payment Starts 21 Dec"
 slug: "retired-police-pension-top-up-pencom"
 description: "Enhanced pensions for retired police officers start Monday 21 December 2026 for verified retirees. Who qualifies, what 80% means, and why verification is free."
 date: "2026-12-21T09:00:00+01:00"
-updated: "2026-12-21T09:00:00+01:00"
+updated: "2026-12-21T21:00:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "Enhanced police pensions start 21 December for verified retirees — and verification is free. Here is who gets what."
@@ -16,6 +16,8 @@ image: "/images/posts/retired-police-pension-top-up-pencom.webp"
 imageAlt: "Elderly Nigerian retired officer sitting at home checking his phone for a pension alert"
 sources: ["punch-pencom-police-verification-2026-12-16", "tvc-police-pension-enhancement-2026-12-16"]
 ---
+
+> **Update — Monday 21 December 2026.** PenCom says **14,883 verified retired police officers had already received the enhanced pension by Friday 18 December**, three days early (PenCom statement reported by Vanguard and Daily Post, 21 Dec). Together they received **₦2.8 billion** for the month, with the average pension rising from about **₦65,000 to about ₦188,000**. If yours has not changed yet, it may mean verification is not complete — contact your PFA. **Verification and payment are completely free. Do not pay anybody who asks for a fee to “release” your pension.**
 
 Good news for retired police officers — and for the children and grandchildren who help them check their alerts. From **Monday 21 December 2026**, verified retired police officers under the Contributory Pension Scheme start receiving enhanced monthly pensions.
 

@@ -8,7 +8,7 @@ focusKeyword: "petrol price Nigeria"
 keyTakeaways: ["Dangote cut petrol gantry price ₦28, from ₦1,082 to ₦1,054/litre, Thu 17 Dec 2026 — second cut in under three days.", "₦1,054 is what marketers pay at the refinery gate, not your pump price. Lagos pumps ₦1,125–₦1,170, Abuja ₦1,179–₦1,240 in 17 Dec reports; no pump fall confirmed yet.", "Private depots ₦1,068–₦1,075, so Dangote undercuts them by ₦14–₦21 — competition, not charity.", "If the full ₦28 reached you: 40 litres saves ₦1,120. Count it only when your station board moves."]
 sources: [{publisher: "Daily Post via NaijaToday", title: "Dangote Refinery Reduces Petrol Price (17 Dec 2026)", url: "https://www.naijatoday.ng/2026/12/dangote-refinery-reduces-petrol-price.html"}, {publisher: "PM News", title: "Petrol: Dangote refinery reduces price for second time in three days (17 Dec 2026)", url: "https://pmnewsnigeria.com/2026/12/17/petrol-dangote-refinery-reduces-price-for-second-time-in-three-days/"}, {publisher: "Within Nigeria", title: "NNPC Petrol Prices ₦1,149–₦1,205 (14 Dec 2026 list)", url: "https://www.withinnigeria.com/2026/12/15/nnpc-petrol-prices-today-nigeria-pump-prices-fall-to-%e2%82%a61149-%e2%82%a61205-in-lagos-abuja-and-5-other-states/"}, {publisher: "Leadership", title: "Nigeria Needs 830m Extra Litres Of Petrol (NMDPRA Nov factsheet, 17 Dec 2026)", url: "https://leadership.ng/nigeria-needs-830m-extra-litres-of-petrol-to-secure-year-end-demand/"}]
 date: "2026-12-18T09:00:00+01:00"
-updated: "2026-12-18T09:00:00+01:00"
+updated: "2026-12-21T21:00:00+01:00"
 category: "budgeting"
 author: "research-desk"
 reviewedBy: "benedict"
@@ -16,6 +16,8 @@ tags: ["Budgeting", "Explainer"]
 image: "/images/posts/dangote-petrol-price-cut-nigeria.webp"
 imageAlt: "Nigerian driver watching attendant fill car tank at filling station pump, price board blurred behind"
 ---
+
+> **Update — Monday 21 December 2026.** NNPC stations in parts of Abuja, including Gwarinpa, Kubwa Expressway and Jabi, cut petrol by ₦31 to **₦1,159 per litre** (Daily Post market survey, 21 Dec). Lagos was still **₦1,125–₦1,170** in the latest dated checks on 18 Dec. But do not assume more cuts are coming: depot prices ticked back up the same day, with Dangote-linked gantry reported at **₦1,100 per litre**, up ₦24 from ₦1,076 (Petroleumprice.ng, 21 Dec). So Abuja drivers got relief today, while the wholesale price moved the other way. Count a saving only when the board at your own station changes.
 
 You saw the headline: **Dangote petrol now ₦1,054.** Then you reached the filling station and the board still said ₦1,150. Nobody is necessarily cheating you — the two numbers are different prices. Let us break it down plainly.
 
