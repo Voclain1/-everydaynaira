@@ -2,7 +2,7 @@
 title: "Bank Transfer Failed but Money Was Deducted in Nigeria: What to Do"
 slug: "bank-transfer-failed-but-debited-in-nigeria"
 date: "2026-11-19T16:47:00+01:00"
-updated: "2026-12-18T09:00:00+01:00"
+updated: "2026-12-21T21:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
 author: "benedict"
@@ -15,6 +15,8 @@ sources: ["nibss-payment-failure","nibss-nip","cbn-complaints-page","cbn-consume
 image: "/images/posts/bank-transfer-failed-but-debited-in-nigeria.webp"
 imageAlt: "A person in a Lagos home checking a bank transfer status on a phone"
 ---
+
+> **Update — Monday 21 December 2026.** Two payment glitches were reported today: Paystack Verve-card payments failed from about **7:16am to 8:12am** before recovering, and Flutterwave reported a bank-transfer disruption from **12:31pm** affecting some Pay with Bank Transfer payments, with no recovery notice found by Monday evening. If you were debited during either window, **do not pay again yet**. Keep your reference, screenshot and time of payment, then follow the reversal steps below with the sending bank or merchant.
 
 > **Update — Friday 18 December 2026.** On Wednesday 16 December many Nigerians reported failed or delayed payments, including website payments (Technext, 16 Dec). NIBSS has **not** officially confirmed a nationwide outage — its status page showed most services running, with warnings on some institutions — so do not assume "NIBSS is down" explains your own failed transfer; it may sit with your bank or the receiving bank. Separately, Paystack confirmed delayed inward/outward transfers from partner downtime on 16 December (07:44–20:26 UTC), now resolved (Paystack status page).
 >
