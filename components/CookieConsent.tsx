@@ -51,7 +51,7 @@ export function CookieConsent() {
       <div className="mx-auto flex max-w-4xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="max-w-[62ch] leading-relaxed text-ink-2">
           We use cookies to understand how readers use EverydayNaira and, with your permission, to show adverts. Read our{" "}
-          <Link href="/cookie-policy/" className="link font-medium text-ink">
+          <Link prefetch={false} href="/cookie-policy/" className="link font-medium text-ink">
             cookie policy
           </Link>
           .

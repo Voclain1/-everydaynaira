@@ -113,7 +113,7 @@ export function RecommendedForYou() {
               Recommended for you
             </h2>
           </div>
-          <Link href="/dashboard/" className="btn btn-ghost shrink-0 !py-2.5 text-sm">
+          <Link prefetch={false} href="/dashboard/" className="btn btn-ghost shrink-0 !py-2.5 text-sm">
             Your dashboard
           </Link>
         </div>
@@ -122,7 +122,7 @@ export function RecommendedForYou() {
           {picks.map((p) => {
             const topic = topicByCategory(p.category);
             return (
-              <Link
+              <Link prefetch={false}
                 key={p.slug}
                 href={p.url}
                 className="group grid grid-cols-[6rem_1fr] gap-3 border-t border-line py-4 first:border-t-0 first:pt-0 sm:grid-cols-[9rem_1fr] sm:gap-4 sm:py-5"

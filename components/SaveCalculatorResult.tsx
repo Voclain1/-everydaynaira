@@ -31,7 +31,7 @@ export function SaveCalculatorResult({
   if (!user) {
     return (
       <p className="text-sm text-ink-2">
-        <Link href="/sign-in/?next=/tools/" className="link font-medium text-ink">
+        <Link prefetch={false} href="/sign-in/?next=/tools/" className="link font-medium text-ink">
           Sign in
         </Link>{" "}
         to save this result to your account.
@@ -56,7 +56,7 @@ export function SaveCalculatorResult({
     return (
       <p className="text-sm font-medium">
         Saved to your account — see it on your{" "}
-        <Link href="/dashboard/" className="link">
+        <Link prefetch={false} href="/dashboard/" className="link">
           dashboard
         </Link>
         .

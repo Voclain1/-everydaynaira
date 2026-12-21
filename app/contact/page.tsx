@@ -29,7 +29,7 @@ export default function Contact() {
           <aside className="mb-10 border border-line bg-card p-6">
             <p className="flex items-center gap-3 font-semibold"><span className="marker" />Before you write</p>
             <p className="mt-2 leading-relaxed text-ink-2">
-              We are a small editorial team, so we can’t offer one-on-one financial, legal, loan, or investment advice. If your question is about a money topic we cover, there’s a good chance a <Link href="/start-here/" className="link">guide already answers it</Link>.
+              We are a small editorial team, so we can’t offer one-on-one financial, legal, loan, or investment advice. If your question is about a money topic we cover, there’s a good chance a <Link prefetch={false} href="/start-here/" className="link">guide already answers it</Link>.
             </p>
           </aside>
           <ContactForm />
@@ -61,7 +61,7 @@ export default function Contact() {
                 ["/disclaimer/", "Read our disclaimer"],
               ].map(([h, l]) => (
                 <li key={h} className="border-t border-line">
-                  <Link href={h} className="block py-3 font-medium hover:bg-lime-wash">{l}</Link>
+                  <Link prefetch={false} href={h} className="block py-3 font-medium hover:bg-lime-wash">{l}</Link>
                 </li>
               ))}
             </ul>

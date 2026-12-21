@@ -41,7 +41,7 @@ export default function Tools() {
           </div>
           <nav aria-label="Calculators" className="mt-10 flex flex-wrap gap-2">
             {LIST.map(([id, l], i) => (
-              <Link key={id} href={`/tools/${id}/`} className="flex items-center gap-3 border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime hover:text-on-lime">
+              <Link prefetch={false} key={id} href={`/tools/${id}/`} className="flex items-center gap-3 border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime hover:text-on-lime">
                 <span className="font-mono text-sm text-ink-3">{String(i + 1).padStart(2, "0")}</span>
                 {l} calculator
               </Link>
@@ -60,13 +60,13 @@ export default function Tools() {
           <p className="flex items-center gap-3 font-medium"><span className="marker" /> Free printable resource</p>
           <h2 className="mt-4 text-2xl font-bold tracking-[-0.025em]">Bank transfer dispute checklist</h2>
           <p className="mt-3 max-w-2xl leading-relaxed text-ink-2">Save the important evidence, ask for the right transaction reference and copy a complaint letter without entering any personal banking details on our website.</p>
-          <Link href="/resources/bank-dispute-checklist/" className="btn btn-ghost mt-6">Open free evidence checklist</Link>
+          <Link prefetch={false} href="/resources/bank-dispute-checklist/" className="btn btn-ghost mt-6">Open free evidence checklist</Link>
         </section>
 
         <aside className="border-t-2 border-ink pt-6">
           <h2 className="font-bold">Disclaimer</h2>
           <p className="mt-2 max-w-[75ch] leading-relaxed text-ink-2">
-            These calculators are for educational purposes only. Results are estimates based on the figures you enter and standard calculation methods. They do not account for all possible fees, taxes, or individual circumstances. Always verify figures directly with your bank, lender, or financial institution before making a decision. EverydayNaira does not offer personalised financial advice. <Link href="/disclaimer/" className="link">Read the full disclaimer</Link>.
+            These calculators are for educational purposes only. Results are estimates based on the figures you enter and standard calculation methods. They do not account for all possible fees, taxes, or individual circumstances. Always verify figures directly with your bank, lender, or financial institution before making a decision. EverydayNaira does not offer personalised financial advice. <Link prefetch={false} href="/disclaimer/" className="link">Read the full disclaimer</Link>.
           </p>
         </aside>
       </div>

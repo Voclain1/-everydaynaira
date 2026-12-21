@@ -82,7 +82,7 @@ export function ModerationQueue() {
           <p className="font-semibold">{comment.display_name}</p>
           <p className="mt-0.5 text-sm text-ink-3">
             On{" "}
-            <Link href={`/${comment.post_slug}/`} className="link">
+            <Link prefetch={false} href={`/${comment.post_slug}/`} className="link">
               {comment.post_slug}
             </Link>{" "}
             ·{" "}

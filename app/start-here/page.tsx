@@ -101,7 +101,7 @@ export default function StartHere() {
               <ul className="self-end">
                 {s.links.map((l) => (
                   <li key={l.href} className="border-t border-line">
-                    <Link href={l.href} className="group flex items-center justify-between gap-3 py-3 font-medium hover:bg-lime-wash">
+                    <Link prefetch={false} href={l.href} className="group flex items-center justify-between gap-3 py-3 font-medium hover:bg-lime-wash">
                       {l.label} <Arrow className="shrink-0 transition-transform group-hover:translate-x-1" />
                     </Link>
                   </li>

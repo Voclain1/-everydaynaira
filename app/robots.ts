@@ -7,7 +7,9 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/dashboard/", "/sign-in/", "/sign-up/", "/auth/"],
+        // RSC payloads (?_rsc=) are for in-app navigation only; crawlers
+        // fetching them burn ISR reads without indexing anything new.
+        disallow: ["/api/", "/dashboard/", "/sign-in/", "/sign-up/", "/auth/", "/*?*_rsc=*"],
       },
     ],
     sitemap: absUrl("/sitemap.xml"),

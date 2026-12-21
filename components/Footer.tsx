@@ -49,7 +49,7 @@ export function Footer() {
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             {LEGAL.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="inline-block py-1.5 hover:text-ink hover:underline underline-offset-4 lg:py-0">{l.label}</Link>
+                <Link prefetch={false} href={l.href} className="inline-block py-1.5 hover:text-ink hover:underline underline-offset-4 lg:py-0">{l.label}</Link>
               </li>
             ))}
             <li>

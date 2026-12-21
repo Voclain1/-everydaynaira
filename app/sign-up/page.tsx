@@ -30,7 +30,7 @@ export default async function SignUpPage({
         </Suspense>
         <p className="mt-6 text-sm text-ink-2">
           Already have an account?{" "}
-          <Link href="/sign-in/" className="link font-medium text-ink">
+          <Link prefetch={false} href="/sign-in/" className="link font-medium text-ink">
             Sign in
           </Link>
           .
