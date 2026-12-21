@@ -1,15 +1,15 @@
 ---
-title: "JAMB 2027 Registration: Mock Choice Closes Today, Real Fees ₦7,200 / ₦8,700"
-seoTitle: "JAMB 2027: Mock Closes Today, Fees and Steps"
+title: "JAMB 2027 Registration Still Open: Real Fees ₦7,200 / ₦8,700, Mock Choice Closed"
+seoTitle: "JAMB 2027 Registration Still Open: Fees and Steps"
 slug: "jamb-2027-registration-fees-mock-deadline"
-description: "JAMB 2027 mock choice closes Sunday 20 December 2026. Real ePIN fees are ₦7,200 without mock and ₦8,700 with mock — here are the steps and charges to refuse."
+description: "JAMB 2027 registration is still open until 17 January 2027, though mock choice closed 20 December. Real ePIN fees: ₦7,200 / ₦8,700 — steps inside."
 date: "2026-12-20T12:00:00+01:00"
-updated: "2026-12-20T12:00:00+01:00"
+updated: "2026-12-21T08:39:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
-tagline: "Mock choice closes today. Here is the real fee, the correct steps, and the extra charges to refuse."
+tagline: "Registration is still open until 17 January 2027. Here is the real fee, the correct steps, and the extra charges to refuse."
 focusKeyword: "JAMB 2027 registration fees"
-keyTakeaways: ["Mock selection for the 2027 UTME closes Sunday 20 December 2026; after today the mock cannot be added, though UTME registration runs to 17 January 2027.", "Real ePIN fees are ₦7,200 without mock and ₦8,700 with mock, and CBT centre and bank charges are already inside those prices — pay no cash service charge at the centre.", "Get your profile code by texting NIN plus your 11-digit NIN to 55019 or 66019, or use the free option on JAMB's official website; pre-registration at prereg.jamb.gov.ng is free.", "ePIN sales close 15 January 2027, the mock holds 20 February 2027 and the main UTME runs 15–25 March 2027."]
+keyTakeaways: ["Mock selection for the 2027 UTME closed Sunday 20 December 2026, so the mock can no longer be added — but UTME registration is still open until 17 January 2027.", "Real ePIN fees are ₦7,200 without mock and ₦8,700 with mock, and CBT centre and bank charges are already inside those prices — pay no cash service charge at the centre.", "Get your profile code by texting NIN plus your 11-digit NIN to 55019 or 66019, or use the free option on JAMB's official website; pre-registration at prereg.jamb.gov.ng is free.", "ePIN sales close 15 January 2027, the mock holds 20 February 2027 and the main UTME runs 15–25 March 2027."]
 category: "budgeting"
 tags: ["Budgeting", "Explainer"]
 image: "/images/posts/jamb-2027-registration-fees-mock-deadline.webp"
@@ -17,7 +17,7 @@ imageAlt: "Nigerian student and parent checking a phone together at home before 
 sources: ["jamb-2027-activity-schedule-2026-11-30", "jamb-2027-sales-notice-2026-12-04", "jamb-bulletin-2026-12-14"]
 ---
 
-If you want the JAMB mock exam, today is your last day to choose it. **Mock selection for the 2027 UTME closes today, Sunday 20 December 2026.** Miss today and you can still register for the main exam until January — you just cannot add the mock later.
+Missed the JAMB mock? Do not panic. **Mock selection for the 2027 UTME closed on Sunday 20 December 2026,** so you cannot add the mock now — but registration for the main exam is still open until 17 January 2027.
 
 Let us break down the real cost, the correct steps, and the extra charges you should refuse to pay.
 
@@ -25,7 +25,7 @@ Let us break down the real cost, the correct steps, and the extra charges you sh
 
 - **UTME without mock: ₦7,200**
 - **UTME with mock: ₦8,700** — the mock adds ₦1,500
-- **Mock choice closes: today, 20 December 2026**
+- **Mock choice closed: 20 December 2026**
 - **ePIN sales close: 15 January 2027**
 - **Registration closes: 17 January 2027**
 - **Mock exam: 20 February 2027**
@@ -33,15 +33,15 @@ Let us break down the real cost, the correct steps, and the extra charges you sh
 
 These dates are on JAMB's official activity schedule. The fees are from JAMB's official sales notice of 4 December 2026.
 
-![JAMB 2027 fees and deadlines: UTME without mock ₦7,200, with mock ₦8,700; mock choice closes 20 December 2026, ePIN sales close 15 January 2027, registration closes 17 January 2027. CBT centre charges are already inside the ePIN price.](/images/posts/jamb-2027-registration-fees-mock-deadline-fees.webp)
+![JAMB 2027 fees and deadlines: UTME without mock ₦7,200, with mock ₦8,700; mock choice closed 20 December 2026, ePIN sales close 15 January 2027, registration closes 17 January 2027. CBT centre charges are already inside the ePIN price.](/images/posts/jamb-2027-registration-fees-mock-deadline-fees.webp)
 
 ## Is the mock worth ₦1,500?
 
-Our honest take: for a first-time candidate who has never sat a computer-based exam, yes — ₦1,500 to practise in a real CBT centre, with the real timing and screen, is money well spent. It removes fear on the main day.
+Mock choice closed on 20 December 2026, so this is now about whether you chose well — or whether to worry if you missed it.
 
-If you sat the UTME last year, or your school runs proper CBT practice, you can skip it and save the money. The mock does not count towards your UTME score either way.
+Our honest take: for a first-time candidate who has never sat a computer-based exam, the ₦1,500 to practise in a real CBT centre, with the real timing and screen, was money well spent. It removes fear on the main day.
 
-But decide today. After today, the choice is gone.
+If you missed it, or you sat the UTME last year, do not worry. The mock does not count towards your UTME score either way — what matters now is registering correctly before 17 January 2027.
 
 ## What the ₦7,200 actually covers
 
@@ -66,7 +66,7 @@ Read that table again: **the CBT centre charges are already inside the ePIN pric
 
 Before you send that SMS, check that your NIN details are correct. JAMB pulls your name and date of birth from your NIMC record. If your NIN name is wrong, your JAMB record will carry the same mistake — fix the NIN first, not after registration.
 
-**Step 2: Buy your ePIN.** Use your profile code and pay only through approved channels: ₦7,200 without mock, ₦8,700 with mock. Choose carefully before you pay — the two prices are different ePINs.
+**Step 2: Buy your ePIN.** Use your profile code and pay only through approved channels: ₦7,200 without mock, ₦8,700 with mock. The two prices are different ePINs, so check which one you are buying before you pay — and remember, mock choice closed on 20 December 2026, so it cannot be added now.
 
 **Step 3: Pre-register from home.** JAMB's pre-registration portal is **prereg.jamb.gov.ng**. You can fill in most of your details there yourself, free. Nobody should charge you to do pre-registration for you.
 
@@ -93,7 +93,7 @@ For parents budgeting January: the ePIN is the main cost, but add transport to t
 ## Frequently asked questions
 
 **Can I add the mock after 20 December?**
-No. Mock selection closes 20 December 2026. You can still register for the UTME alone until 17 January 2027.
+No. Mock selection closed on 20 December 2026. You can still register for the UTME alone until 17 January 2027.
 
 **How much is JAMB 2027 registration?**
 ₦7,200 without the mock exam, ₦8,700 with the mock. The CBT centre and bank charges are already inside those prices.
