@@ -39,7 +39,7 @@ export default async function SignInPage({
         </Suspense>
         <p className="mt-6 text-sm text-ink-2">
           No account yet?{" "}
-          <Link href="/sign-up/" className="link font-medium text-ink">
+          <Link prefetch={false} href="/sign-up/" className="link font-medium text-ink">
             Create one
           </Link>{" "}
           — it takes a minute, and it is free.

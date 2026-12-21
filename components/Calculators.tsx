@@ -85,7 +85,7 @@ function Shell({ id, title, intro, children, result, related, n, saveAction }: {
             <ul className="mt-2 space-y-1.5">
               {related.map((r) => (
                 <li key={r.href}>
-                  <Link href={r.href} className="link text-[0.95rem]">{r.label}</Link>
+                  <Link prefetch={false} href={r.href} className="link text-[0.95rem]">{r.label}</Link>
                 </li>
               ))}
             </ul>

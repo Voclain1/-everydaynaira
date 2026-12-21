@@ -59,12 +59,41 @@ const nextConfig: NextConfig = {
     ];
   },
   async headers() {
+    // Static HTML/RSC/feed responses: let Vercel's CDN hold them for an
+    // hour (stale-while-revalidate after that) instead of every hit —
+    // reader, bot or RSC prefetch — counting as an ISR read. Browsers
+    // still revalidate (max-age=0), auth/dashboard/API stay private
+    // below, and a new deployment serves fresh prerenders. This was
+    // ~35k ISR reads/day and Fluid CPU at 95% of the Hobby cap
+    // (Dec 2026) on a fully static site.
+    const cdnCache = [
+      { key: "Cache-Control", value: "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400" },
+    ];
+    const noStore = [{ key: "Cache-Control", value: "private, no-cache, no-store, max-age=0, must-revalidate" }];
     return [
       {
         // Slug-named post images/infographics: long browser/CDN cache.
         source: "/images/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }],
       },
+      ...[
+        "/",
+        "/:slug/",
+        "/guides/",
+        "/tools/",
+        "/tools/:slug/",
+        "/resources/:path*",
+        "/sitemap.xml",
+        "/feed.xml",
+        "/search-index.json",
+        "/robots.txt",
+        "/og/:slug/",
+      ].map((source) => ({ source, headers: cdnCache })),
+      // Never CDN-cache anything session- or user-specific. These come
+      // after the /:slug/ rule so they win for sign-in/sign-up.
+      ...["/sign-in/", "/sign-up/", "/dashboard/:path*", "/auth/:path*", "/api/:path*"].map(
+        (source) => ({ source, headers: noStore }),
+      ),
       {
         source: "/:path*",
         headers: [

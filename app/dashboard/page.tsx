@@ -48,7 +48,7 @@ export default async function DashboardPage() {
             Accounts are not set up yet — we are still connecting the sign-in service. Please check
             back soon.
           </p>
-          <Link href="/" className="btn btn-ghost mt-6">
+          <Link prefetch={false} href="/" className="btn btn-ghost mt-6">
             Back to the homepage
           </Link>
         </div>
@@ -166,7 +166,7 @@ export default async function DashboardPage() {
           <p className="mt-4 max-w-prose leading-relaxed text-ink-2">
             Nothing saved yet. Open any guide and press{" "}
             <strong className="text-ink">Save this guide</strong> to keep it here.{" "}
-            <Link href="/guides/" className="link font-medium text-ink">
+            <Link prefetch={false} href="/guides/" className="link font-medium text-ink">
               Browse all guides
             </Link>
             .
@@ -192,7 +192,7 @@ export default async function DashboardPage() {
           <ul className="mt-6 space-y-4">
             {historyPosts.map(({ post, progress, updatedAt }) => (
               <li key={post.slug} className="border border-line bg-card p-5">
-                <Link
+                <Link prefetch={false}
                   href={`/${post.slug}/`}
                   className="text-lg font-semibold leading-snug hover:underline decoration-lime-deep decoration-2 underline-offset-4"
                 >
@@ -218,7 +218,7 @@ export default async function DashboardPage() {
           <p className="mt-4 max-w-prose leading-relaxed text-ink-2">
             No saved results yet. Run any calculator and press{" "}
             <strong className="text-ink">Save this result</strong> to keep it here.{" "}
-            <Link href="/tools/" className="link font-medium text-ink">
+            <Link prefetch={false} href="/tools/" className="link font-medium text-ink">
               Open the calculators
             </Link>
             .

@@ -12,7 +12,7 @@ export function Breadcrumbs({ items }: { items: { name: string; href: string }[]
             <li key={it.href} className="flex items-center gap-2">
               {i > 0 && <span aria-hidden className="text-ink-3">/</span>}
               {i < all.length - 1 ? (
-                <Link href={it.href} className="hover:text-ink hover:underline underline-offset-4">{it.name}</Link>
+                <Link prefetch={false} href={it.href} className="hover:text-ink hover:underline underline-offset-4">{it.name}</Link>
               ) : (
                 <span aria-current="page" className="text-ink line-clamp-1">{it.name}</span>
               )}

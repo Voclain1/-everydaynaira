@@ -59,7 +59,7 @@ export function SaveGuideButton({ slug }: { slug: string }) {
   if (loading) return null;
   if (!user) {
     return (
-      <Link
+      <Link prefetch={false}
         href={`/sign-in/?next=/${slug}/`}
         className={`${pillBase} border border-ink/60 text-ink hover:bg-ink hover:text-paper`}
       >

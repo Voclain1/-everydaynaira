@@ -60,7 +60,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line/80 bg-paper/90 backdrop-blur-md">
       <div className="wrap flex h-[4.5rem] items-center justify-between gap-4 lg:gap-6">
-        <Link href="/" aria-label="EverydayNaira home" className="shrink-0">
+        <Link prefetch={false} href="/" aria-label="EverydayNaira home" className="shrink-0">
           <span className="sm:hidden">
             <LogoMark size={36} />
           </span>
@@ -87,7 +87,7 @@ export function Header() {
                 <ul className="grid grid-cols-2 border border-ink bg-card p-2 shadow-[6px_6px_0_0_var(--color-panel)]">
                   {TOPICS.map((t) => (
                     <li key={t.hub}>
-                      <Link href={t.hub} className="block p-3.5 hover:bg-lime-wash">
+                      <Link prefetch={false} href={t.hub} className="block p-3.5 hover:bg-lime-wash">
                         <span className="block font-semibold">{t.name}</span>
                         <span className="mt-1 block text-sm leading-snug text-ink-2">{t.summary}</span>
                       </Link>
@@ -98,7 +98,7 @@ export function Header() {
             )}
           </div>
           {NAV.map((n) => (
-            <Link key={n.href} href={n.href} aria-current={pathname === n.href ? "page" : undefined} className="nav-link">
+            <Link prefetch={false} key={n.href} href={n.href} aria-current={pathname === n.href ? "page" : undefined} className="nav-link">
               {n.label}
             </Link>
           ))}
@@ -159,7 +159,7 @@ export function Header() {
               </li>
               <AuthNavMobile />
             </ul>
-            <Link href="/#newsletter" className="btn btn-primary mt-6 w-full justify-center">Get weekly money tips</Link>
+            <Link prefetch={false} href="/#newsletter" className="btn btn-primary mt-6 w-full justify-center">Get weekly money tips</Link>
           </nav>
         </div>
       )}

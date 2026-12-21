@@ -276,8 +276,8 @@ export default async function CalculatorPageView({ params }: Params) {
             ))}
           </div>
           <p className="mt-6 text-sm text-ink-2">
-            Built by the <Link href="/authors/#research-desk" className="link font-medium">EverydayNaira Research Desk</Link> · Reviewed by{" "}
-            <Link href="/authors/#founder-editor" className="link font-medium">Benedict Arinze Belolisah</Link>, Founder &amp; Editor-in-Chief
+            Built by the <Link prefetch={false} href="/authors/#research-desk" className="link font-medium">EverydayNaira Research Desk</Link> · Reviewed by{" "}
+            <Link prefetch={false} href="/authors/#founder-editor" className="link font-medium">Benedict Arinze Belolisah</Link>, Founder &amp; Editor-in-Chief
           </p>
           <div className="mt-8">
             <ShareButtons title={page.title} url={url} description={page.description} />
@@ -316,7 +316,7 @@ export default async function CalculatorPageView({ params }: Params) {
           <ul className="mt-4 space-y-2">
             {page.related.map((r) => (
               <li key={r.href}>
-                <Link href={r.href} className="link">
+                <Link prefetch={false} href={r.href} className="link">
                   {r.label}
                 </Link>
               </li>
@@ -326,7 +326,7 @@ export default async function CalculatorPageView({ params }: Params) {
           <ul className="mt-3 flex flex-wrap gap-2">
             {others.map(([s, p]) => (
               <li key={s}>
-                <Link href={`/tools/${s}/`} className="flex items-center border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime hover:text-on-lime">
+                <Link prefetch={false} href={`/tools/${s}/`} className="flex items-center border border-ink bg-card px-4 py-2.5 font-medium hover:bg-lime hover:text-on-lime">
                   {p.name}
                 </Link>
               </li>
@@ -340,7 +340,7 @@ export default async function CalculatorPageView({ params }: Params) {
             This calculator is for educational purposes only. Results are estimates based on the figures you enter and standard calculation
             methods. They do not account for all possible fees, taxes, or individual circumstances. Always verify figures directly with your
             bank, lender, or financial institution before making a decision. EverydayNaira does not offer personalised financial advice.{" "}
-            <Link href="/disclaimer/" className="link">
+            <Link prefetch={false} href="/disclaimer/" className="link">
               Read the full disclaimer
             </Link>
             .

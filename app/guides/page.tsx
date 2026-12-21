@@ -42,7 +42,7 @@ export default function GuidesIndex() {
           <h2 id="browse-topics-heading" className="text-xl font-bold tracking-[-0.025em]">Explore by topic</h2>
           <nav aria-label="Browse guides by topic" className="no-scrollbar -mx-4 mt-5 flex snap-x gap-2.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
             {TOPICS.map((topic) => (
-              <Link key={topic.hub} href={topic.hub} className="inline-flex min-h-11 snap-start items-center gap-2 whitespace-nowrap rounded-full border border-line bg-card px-4 py-3 text-sm font-medium transition-colors hover:border-ink hover:bg-lime-wash">
+              <Link prefetch={false} key={topic.hub} href={topic.hub} className="inline-flex min-h-11 snap-start items-center gap-2 whitespace-nowrap rounded-full border border-line bg-card px-4 py-3 text-sm font-medium transition-colors hover:border-ink hover:bg-lime-wash">
                 {topic.name} <span className="font-mono text-ink-3">{counts[topic.category]}</span>
               </Link>
             ))}

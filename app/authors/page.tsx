@@ -85,7 +85,7 @@ export default function Authors() {
             </div>
             <p className="mt-5 max-w-[65ch] leading-relaxed text-ink-2">{desk.bio}</p>
             <p className="mt-3 max-w-[65ch] leading-relaxed text-ink-2">
-              Reviewed by <Link href={a.url} className="link font-medium">{a.name}</Link>, Founder &amp; Editor-in-Chief.
+              Reviewed by <Link prefetch={false} href={a.url} className="link font-medium">{a.name}</Link>, Founder &amp; Editor-in-Chief.
             </p>
             <ul className="mt-6 flex flex-wrap gap-2" aria-label={`${desk.name} areas covered`}>
               {desk.expertise.map((e) => (
@@ -114,9 +114,9 @@ export default function Authors() {
               Topics are chosen for practical usefulness to Nigerian readers. Where relevant, we prioritise verifiable sources such as the CBN, NBS, EFInA, NDIC and primary documentation. The site does not invent statistics, fees, policies, or expertise.
             </p>
             <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[0.95rem] font-medium">
-              <Link href="/editorial-policy/" className="link">Editorial policy</Link>
-              <Link href="/fact-checking-policy/" className="link">Fact-checking policy</Link>
-              <Link href="/disclaimer/" className="link">Disclaimer</Link>
+              <Link prefetch={false} href="/editorial-policy/" className="link">Editorial policy</Link>
+              <Link prefetch={false} href="/fact-checking-policy/" className="link">Fact-checking policy</Link>
+              <Link prefetch={false} href="/disclaimer/" className="link">Disclaimer</Link>
             </p>
           </div>
         </section>

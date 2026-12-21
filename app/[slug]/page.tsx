@@ -139,14 +139,14 @@ function PostView({ post }: { post: Post }) {
           <Breadcrumbs items={[{ name: topic.name, href: topic.hub }, { name: post.title, href: `/${post.slug}/` }]} />
           <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_minmax(0,26rem)] lg:items-end">
             <div>
-              <Link href={topic.hub} className="inline-flex items-center gap-2.5 text-[0.95rem] font-medium hover:underline underline-offset-4">
+              <Link prefetch={false} href={topic.hub} className="inline-flex items-center gap-2.5 text-[0.95rem] font-medium hover:underline underline-offset-4">
                 <span className="marker" /> {topic.name}
               </Link>
               <h1 className="display mt-5 text-[clamp(2.3rem,5vw,4rem)] !leading-[1.02]">{post.title}</h1>
               {post.tagline && <p className="mt-6 max-w-[42rem] text-[1.2rem] leading-relaxed text-ink-2">{post.tagline}</p>}
               <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-2">
                 <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                  <Link href={author.url} className="flex items-center gap-3 text-ink">
+                  <Link prefetch={false} href={author.url} className="flex items-center gap-3 text-ink">
                     {author.kind === "person" && author.image ? (
                       <Image src={author.image} alt={author.name} width={80} height={80} className="h-10 w-10 shrink-0 object-cover object-top" />
                     ) : (
@@ -159,7 +159,7 @@ function PostView({ post }: { post: Post }) {
                   </Link>
                   {author.kind === "desk" && (
                     <span className="text-ink-2">
-                      Reviewed by <Link href={reviewer.url} className="font-medium text-ink hover:underline underline-offset-4">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief
+                      Reviewed by <Link prefetch={false} href={reviewer.url} className="font-medium text-ink hover:underline underline-offset-4">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief
                     </span>
                   )}
                 </span>
@@ -171,7 +171,7 @@ function PostView({ post }: { post: Post }) {
                 <span className="text-ink-3" aria-hidden>/</span>
                 <span className="whitespace-nowrap">{post.readingMinutes} min read</span>
                 {post.reviewed && (
-                  <Link href="/fact-checking-policy/" className="flex items-center gap-2 whitespace-nowrap text-ink hover:underline underline-offset-4">
+                  <Link prefetch={false} href="/fact-checking-policy/" className="flex items-center gap-2 whitespace-nowrap text-ink hover:underline underline-offset-4">
                     <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 8.5l3 3 7-7" /></svg>
                     Fact-checked <time dateTime={post.reviewed}>{formatDate(post.reviewed)}</time>
                   </Link>
@@ -272,7 +272,7 @@ function PostView({ post }: { post: Post }) {
                 ))}
               </ol>
               <p className="mt-6 text-sm text-ink-3">
-                {post.reviewed ? `Fact-check date: ${formatDate(post.reviewed)}.` : `Last updated: ${formatDate(post.updated)}.`} Found something out of date? <Link href="/contact/" className="link">Tell us</Link> and we will check it against the source. Read our <Link href="/fact-checking-policy/" className="link">fact-checking policy</Link>.
+                {post.reviewed ? `Fact-check date: ${formatDate(post.reviewed)}.` : `Last updated: ${formatDate(post.updated)}.`} Found something out of date? <Link prefetch={false} href="/contact/" className="link">Tell us</Link> and we will check it against the source. Read our <Link prefetch={false} href="/fact-checking-policy/" className="link">fact-checking policy</Link>.
               </p>
             </section>
           )}
@@ -289,15 +289,15 @@ function PostView({ post }: { post: Post }) {
               <p className="mt-1.5 leading-relaxed text-ink-2">{author.bio}</p>
               {author.kind === "desk" && (
                 <p className="mt-2 text-sm text-ink-2">
-                  Reviewed by <Link href={reviewer.url} className="link font-medium">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief.
+                  Reviewed by <Link prefetch={false} href={reviewer.url} className="link font-medium">{reviewer.name}</Link>, Founder &amp; Editor-in-Chief.
                 </p>
               )}
-              <Link href={author.url} className="link mt-2 inline-block text-sm font-medium">About {author.kind === "desk" ? "this desk" : "the author"}</Link>
+              <Link prefetch={false} href={author.url} className="link mt-2 inline-block text-sm font-medium">About {author.kind === "desk" ? "this desk" : "the author"}</Link>
             </div>
           </section>
 
           <p className="mt-6 max-w-[68ch] text-sm leading-relaxed text-ink-3">
-            This guide is educational and is not personalised financial advice. Fees, rates and rules change; confirm current details with your bank or the relevant regulator. <Link href="/disclaimer/" className="link">Disclaimer</Link>.
+            This guide is educational and is not personalised financial advice. Fees, rates and rules change; confirm current details with your bank or the relevant regulator. <Link prefetch={false} href="/disclaimer/" className="link">Disclaimer</Link>.
           </p>
 
           <div className="mt-12 max-w-[68ch] border border-line bg-card p-6">
@@ -337,7 +337,7 @@ function PostView({ post }: { post: Post }) {
         <div className="wrap py-16 md:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 className="display text-[clamp(1.9rem,3.6vw,2.8rem)]">Keep reading</h2>
-            <Link href={topic.hub} className="btn btn-ghost">All {topic.name.toLowerCase()} guides <Arrow /></Link>
+            <Link prefetch={false} href={topic.hub} className="btn btn-ghost">All {topic.name.toLowerCase()} guides <Arrow /></Link>
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((p) => (
@@ -425,7 +425,7 @@ function HubView({ topic }: { topic: Topic }) {
         )}
 
         {featured && (
-          <Link href={`/${featured.slug}/`} className="group grid border border-ink bg-card md:grid-cols-2 md:divide-x md:divide-ink">
+          <Link prefetch={false} href={`/${featured.slug}/`} className="group grid border border-ink bg-card md:grid-cols-2 md:divide-x md:divide-ink">
             <PostCover post={featured} aspect={1.35} className="aspect-[1.35] self-center border-b border-ink md:border-b-0" />
             <div className="flex flex-col p-6 sm:p-10">
               <p className="text-sm text-ink-2">Start here in {topic.name.toLowerCase()}</p>
@@ -453,7 +453,7 @@ function HubView({ topic }: { topic: Topic }) {
               <h2 className="text-[1.7rem] font-bold leading-tight tracking-[-0.035em]">{topic.tool.title}</h2>
               <p className="mt-2 max-w-xl text-lg leading-relaxed">{topic.tool.body}</p>
             </div>
-            <Link href={`/tools/${topic.tool.id}/`} className="btn border-panel bg-panel text-lime hover:bg-card hover:text-ink">{topic.tool.cta} <Arrow /></Link>
+            <Link prefetch={false} href={`/tools/${topic.tool.id}/`} className="btn border-panel bg-panel text-lime hover:bg-card hover:text-ink">{topic.tool.cta} <Arrow /></Link>
           </section>
         )}
 
@@ -467,7 +467,7 @@ function HubView({ topic }: { topic: Topic }) {
           <ul className="mt-6 grid border-l border-t border-line sm:grid-cols-2 lg:grid-cols-5">
             {others.map((t) => (
               <li key={t.hub} className="border-b border-r border-line">
-                <Link href={t.hub} className="group block bg-card hover:bg-lime-wash">
+                <Link prefetch={false} href={t.hub} className="group block bg-card hover:bg-lime-wash">
                   <IsoArt motif={t.category} seed={t.hub} className="aspect-[16/10]" grid={false} background={null} />
                   <span className="flex items-center justify-between p-4 font-semibold">{t.name} <Arrow className="transition-transform group-hover:translate-x-1" /></span>
                 </Link>

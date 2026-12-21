@@ -131,7 +131,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
           )}
           {terms.length > 0 && docs && results.length === 0 && (
             <div className="p-5 text-ink-2">
-              <p>No guides match “{q}”. Try a broader word like “loan” or “savings”, or <Link href="/start-here/" onClick={onClose} className="link">start with the basics</Link>.</p>
+              <p>No guides match “{q}”. Try a broader word like “loan” or “savings”, or <Link prefetch={false} href="/start-here/" onClick={onClose} className="link">start with the basics</Link>.</p>
             </div>
           )}
           {terms.length > 0 && !docs && <p className="p-5 text-ink-3">Loading…</p>}
@@ -139,7 +139,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
             <ul id="search-results" role="listbox">
               {results.map((r, i) => (
                 <li key={r.u} id={`sr-${i}`} role="option" aria-selected={i === active}>
-                  <Link
+                  <Link prefetch={false}
                     href={r.u}
                     onClick={(e) => { e.preventDefault(); go(r.u); }}
                     onMouseEnter={() => setActive(i)}

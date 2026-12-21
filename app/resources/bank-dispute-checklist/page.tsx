@@ -43,11 +43,11 @@ export default function BankDisputeChecklistPage() {
           <div className="border-t-2 border-ink pt-5">
             <h2 className="text-lg font-bold">Choose the right guide</h2>
             <ul className="mt-4 space-y-3 text-sm leading-relaxed">
-              <li><Link className="link" href="/bank-transfer-failed-but-debited-in-nigeria/">Debited but recipient not credited</Link></li>
-              <li><Link className="link" href="/atm-debited-but-no-cash-dispensed-in-nigeria/">ATM debited but no cash</Link></li>
-              <li><Link className="link" href="/how-to-reverse-money-sent-to-wrong-account-in-nigeria/">Money sent to wrong account</Link></li>
-              <li><Link className="link" href="/what-to-do-after-an-unauthorized-debit-in-nigeria/">Unauthorised debit</Link></li>
-              <li><Link className="link" href="/how-to-report-a-bank-to-cbn-in-nigeria/">Escalate a complaint to CBN</Link></li>
+              <li><Link prefetch={false} className="link" href="/bank-transfer-failed-but-debited-in-nigeria/">Debited but recipient not credited</Link></li>
+              <li><Link prefetch={false} className="link" href="/atm-debited-but-no-cash-dispensed-in-nigeria/">ATM debited but no cash</Link></li>
+              <li><Link prefetch={false} className="link" href="/how-to-reverse-money-sent-to-wrong-account-in-nigeria/">Money sent to wrong account</Link></li>
+              <li><Link prefetch={false} className="link" href="/what-to-do-after-an-unauthorized-debit-in-nigeria/">Unauthorised debit</Link></li>
+              <li><Link prefetch={false} className="link" href="/how-to-report-a-bank-to-cbn-in-nigeria/">Escalate a complaint to CBN</Link></li>
             </ul>
           </div>
           <div className="mt-9 border border-line bg-card p-5">

@@ -29,7 +29,7 @@ export function AuthNav() {
   }
   if (user) {
     return (
-      <Link href="/dashboard/" className="btn btn-primary !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
+      <Link prefetch={false} href="/dashboard/" className="btn btn-primary !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
         <IconDashboard size={17} />
         Dashboard
       </Link>
@@ -37,11 +37,11 @@ export function AuthNav() {
   }
   return (
     <span className="flex items-center gap-1.5 sm:gap-2">
-      <Link href="/sign-in/" className="btn btn-ghost !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
+      <Link prefetch={false} href="/sign-in/" className="btn btn-ghost !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
         <IconUser size={17} />
         Sign in
       </Link>
-      <Link href="/sign-up/" className="btn btn-primary !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
+      <Link prefetch={false} href="/sign-up/" className="btn btn-primary !px-2.5 !py-2.5 text-sm sm:!px-4 sm:text-[0.975rem]">
         Sign up
       </Link>
     </span>
@@ -61,7 +61,7 @@ export function AuthNavMobile() {
   if (user) {
     return (
       <li>
-        <Link href="/dashboard/" className="btn btn-primary mt-4 w-full justify-center">
+        <Link prefetch={false} href="/dashboard/" className="btn btn-primary mt-4 w-full justify-center">
           <IconDashboard size={17} />
           Dashboard
         </Link>
@@ -71,13 +71,13 @@ export function AuthNavMobile() {
   return (
     <>
       <li>
-        <Link href="/sign-in/" className="btn btn-ghost mt-4 w-full justify-center">
+        <Link prefetch={false} href="/sign-in/" className="btn btn-ghost mt-4 w-full justify-center">
           <IconUser size={17} />
           Sign in
         </Link>
       </li>
       <li>
-        <Link href="/sign-up/" className="btn btn-primary mt-3 w-full justify-center">
+        <Link prefetch={false} href="/sign-up/" className="btn btn-primary mt-3 w-full justify-center">
           Sign up
         </Link>
       </li>

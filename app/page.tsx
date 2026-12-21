@@ -150,7 +150,7 @@ export default function Home() {
         <div className="wrap grid gap-8 py-8 sm:py-10 md:py-14 lg:grid-cols-[1.6fr_1fr] lg:gap-12">
           <article className="min-w-0">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-2">Top story — Banking</p>
-            <Link href={`/${lead.slug}/`} className="group block">
+            <Link prefetch={false} href={`/${lead.slug}/`} className="group block">
               <PostCover post={lead} aspect={16 / 9} className="mt-4 aspect-[16/9] overflow-hidden rounded-xl border border-ink" priority />
               <h1 className="display mt-5 text-[clamp(1.85rem,7.5vw,3.6rem)] leading-[1.05] group-hover:underline decoration-lime-deep decoration-[3px] underline-offset-[6px]">
                 {lead.title}
@@ -169,7 +169,7 @@ export default function Home() {
                 <HeadlineRow key={p.slug} post={p} />
               ))}
             </div>
-            <Link href="/start-here/" className="btn btn-primary mt-6 w-full justify-center">
+            <Link prefetch={false} href="/start-here/" className="btn btn-primary mt-6 w-full justify-center">
               Where do I start? <Arrow />
             </Link>
           </aside>
@@ -253,7 +253,7 @@ export default function Home() {
                   <ul className="mt-2 border-t border-line pt-4">
                     {topic.starters.map((s) => (
                       <li key={s.href} className="py-1.5">
-                        <Link href={s.href} className="text-[0.95rem] font-medium hover:bg-lime-wash">
+                        <Link prefetch={false} href={s.href} className="text-[0.95rem] font-medium hover:bg-lime-wash">
                           {s.label} →
                         </Link>
                       </li>
@@ -273,7 +273,7 @@ export default function Home() {
           <ul className="mt-8 grid border-l border-t border-ink sm:grid-cols-2 lg:grid-cols-5">
             {TOOLS.map((t) => (
               <li key={t.id} className="border-b border-r border-ink">
-                <Link href={`/tools/${t.id}/`} className="group flex h-full flex-col p-6 transition-colors hover:bg-lime hover:text-on-lime">
+                <Link prefetch={false} href={`/tools/${t.id}/`} className="group flex h-full flex-col p-6 transition-colors hover:bg-lime hover:text-on-lime">
                   <span className="flex h-11 w-11 items-center justify-center rounded-full border border-ink bg-card font-mono text-lg font-semibold text-ink">₦</span>
                   <h3 className="mt-5 text-lg font-bold tracking-[-0.03em] sm:mt-6 sm:text-xl">{t.name}</h3>
                   <p className="mt-2 leading-relaxed text-ink-2 group-hover:text-ink">{t.body}</p>
@@ -313,7 +313,7 @@ export default function Home() {
               <div key={x.t} className="border-t-2 border-ink pt-5">
                 <h3 className="text-lg font-semibold tracking-[-0.02em]">{x.t}</h3>
                 <p className="mt-2 leading-relaxed text-ink-2">{x.b}</p>
-                <Link href={x.href} className="link mt-3 inline-block text-[0.95rem] font-medium">
+                <Link prefetch={false} href={x.href} className="link mt-3 inline-block text-[0.95rem] font-medium">
                   {x.l}
                 </Link>
               </div>
