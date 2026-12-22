@@ -7,7 +7,13 @@ import { TOPICS } from "@/lib/topics";
 export function PreferencesForm({
   initial,
 }: {
-  initial: { newsletter: boolean; notify_new_posts: boolean; interests: string[] };
+  initial: {
+    newsletter: boolean;
+    notify_new_posts: boolean;
+    daily_reminder: boolean;
+    weekly_digest: boolean;
+    interests: string[];
+  };
 }) {
   const [prefs, setPrefs] = useState(initial);
   const [saved, setSaved] = useState(false);
@@ -19,7 +25,7 @@ export function PreferencesForm({
     window.setTimeout(() => setSaved(false), 2000);
   };
 
-  const toggle = (key: "newsletter" | "notify_new_posts") =>
+  const toggle = (key: "newsletter" | "notify_new_posts" | "daily_reminder" | "weekly_digest") =>
     void save({ ...prefs, [key]: !prefs[key] });
 
   const toggleInterest = (category: string) => {
@@ -56,6 +62,34 @@ export function PreferencesForm({
           <span className="block font-semibold">New post notifications</span>
           <span className="mt-0.5 block text-sm leading-relaxed text-ink-2">
             Tell me when a new guide is published. Used for account notifications when they arrive.
+          </span>
+        </span>
+      </label>
+      <label className="flex cursor-pointer items-start gap-3">
+        <input
+          type="checkbox"
+          checked={prefs.daily_reminder}
+          onChange={() => toggle("daily_reminder")}
+          className="mt-1 h-4 w-4 accent-ink"
+        />
+        <span>
+          <span className="block font-semibold">Daily check-in reminder</span>
+          <span className="mt-0.5 block text-sm leading-relaxed text-ink-2">
+            One gentle nudge a day if you have not checked in. Off by default; switch off anytime.
+          </span>
+        </span>
+      </label>
+      <label className="flex cursor-pointer items-start gap-3">
+        <input
+          type="checkbox"
+          checked={prefs.weekly_digest}
+          onChange={() => toggle("weekly_digest")}
+          className="mt-1 h-4 w-4 accent-ink"
+        />
+        <span>
+          <span className="block font-semibold">Your money week</span>
+          <span className="mt-0.5 block text-sm leading-relaxed text-ink-2">
+            A Sunday summary of your check-ins, saved guides and calculator results.
           </span>
         </span>
       </label>

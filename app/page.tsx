@@ -8,6 +8,7 @@ import { PostCard, PostCover } from "@/components/PostCard";
 import { PostMeta, postShortDate } from "@/components/PostMeta";
 import { NewsletterBand } from "@/components/Newsletter";
 import { RecommendedForYou } from "@/components/RecommendedForYou";
+import { DailyCheckIn } from "@/components/DailyCheckIn";
 
 export const metadata: Metadata = {
   title: { absolute: "EverydayNaira | Money Guides for Nigerians" },
@@ -216,6 +217,8 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <DailyCheckIn variant="compact" />
 
       <RecommendedForYou />
 
