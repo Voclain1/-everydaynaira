@@ -8,7 +8,7 @@ focusKeyword: "dollar rate Nigeria"
 keyTakeaways: ["On Thursday 17 December 2026 the official NFEM rate was ₦1,399.38 per dollar (Wednesday's closing figure) while parallel-market dealers quoted about ₦1,526 buying and ₦1,535 selling — a gap of roughly ₦136 per dollar, about 9.7%.", "Nigeria has two prices because dollars at the official window are limited and mostly go through banks to approved uses, while the parallel market is where anyone with naira can buy immediately — immediacy and scarcity cost extra.", "You get something close to the official rate mainly through your bank: card payments abroad, school fees, medical bills, BTA/PTA-type allowances and documented imports. Cash dollars for travel, rent or savings usually come from the parallel market.", "Foreign reserves fell $3.029 billion in a month, from $54.812 billion on 16 November to $51.783 billion on 15 December 2026 (Punch, 17 Dec). That pressures the naira, but the CBN says it targets stability, not a fixed rate — nobody can promise you next week's price.", "Changing $1,000 at ₦1,526 instead of ₦1,535 is ₦9,000 difference; at the official rate it would be about ₦136,000 more than the street selling price. Compare total naira received, count cash carefully, and never pay a 'processing fee' to anyone promising official-rate dollars on WhatsApp."]
 sources: [{publisher: "Punch", title: "Elections, festivity push naira to N1,525 as reserves fall $3.03bn (17 Dec 2026)", url: "https://punchng.com/elections-festivity-push-naira-to-n1525-as-reserves-fall-3-03bn/"}, {publisher: "Within Nigeria", title: "Dollar to Naira Today, December 17, 2026: Official NFEM Rate ₦1,399.38, Black Market ₦1,535", url: "https://www.withinnigeria.com/2026/12/17/dollar-to-naira-today-december-17-2026-official-nfem-rate-%e2%82%a61399-38-black-market-%e2%82%a61535/"}, {publisher: "TechEconomy", title: "Dollar to Naira Today: Parallel Market Sells at N1,535, Official Rate N1,399 (17 Dec 2026)", url: "https://techeconomy.ng/dollar-to-naira-exchange-rate-december-17-2026"}, {publisher: "NewsOne", title: "Exchange Rates Today, Dec 17, 2026: December Slide Continues for Naira", url: "https://newsone.ng/exchange-rates-today-dec-17-2026-december-slide-continues-for-naira/"}]
 date: "2026-12-18T09:00:00+01:00"
-updated: "2026-12-18T09:00:00+01:00"
+updated: "2026-12-22T11:00:00+01:00"
 category: "banking"
 author: "benedict"
 reviewedBy: "benedict"
@@ -16,6 +16,8 @@ tags: ["Banking", "Explainer"]
 image: "/images/posts/dollar-rate-nigeria-official-vs-parallel.webp"
 imageAlt: "Nigerian man at a bureau de change counter comparing dollar and naira notes before changing money"
 ---
+
+> **Update — Tuesday 22 December 2026.** Monday's official figures are out: the NFEM weighted average was **₦1,398.69 per dollar**, closing at **₦1,399.50** (CBN data via Business Post / MarketForces, 21–22 Dec). Street quotes do not agree with each other, so treat the parallel rate as a range: about **₦1,505 to ₦1,540** depending on dealer and city. That puts the gap at roughly **₦110–₦135 per dollar**. Before you change money, compare the total naira you will actually receive — not the first number somebody shouts.
 
 If you checked the dollar rate this week, you probably saw two numbers and wondered which one is the real one. On **Thursday 17 December 2026**, the official rate was **₦1,399.38 per dollar**, while parallel-market dealers were selling at about **₦1,535**.
 
