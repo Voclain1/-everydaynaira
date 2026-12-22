@@ -10,6 +10,8 @@ const TOPIC_CATEGORIES = new Set<string>(TOPICS.map((t) => t.category));
 export async function updatePreferences(prefs: {
   newsletter: boolean;
   notify_new_posts: boolean;
+  daily_reminder?: boolean;
+  weekly_digest?: boolean;
   interests: string[];
 }) {
   const supabase = await getSupabaseServer();
@@ -24,6 +26,8 @@ export async function updatePreferences(prefs: {
       user_id: user.id,
       newsletter: prefs.newsletter,
       notify_new_posts: prefs.notify_new_posts,
+      daily_reminder: prefs.daily_reminder ?? false,
+      weekly_digest: prefs.weekly_digest ?? false,
       interests,
     },
     { onConflict: "user_id" },
@@ -65,6 +69,8 @@ export async function deleteAccount() {
   const { error } = await supabase.rpc("delete_current_user");
   if (error) {
     const tables: { name: string; key: string }[] = [
+      { name: "daily_checkins", key: "user_id" },
+      { name: "challenge_enrolments", key: "user_id" },
       { name: "push_subscriptions", key: "user_id" },
       { name: "calculator_snapshots", key: "user_id" },
       { name: "reading_history", key: "user_id" },

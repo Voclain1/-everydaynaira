@@ -9,6 +9,7 @@ import { describeRecommendationBasis, pickRecommendations } from "@/lib/recommen
 import { SignOutButton } from "@/components/SignOutButton";
 import { ModerationQueue } from "@/components/ModerationQueue";
 import { PushToggle } from "@/components/PushToggle";
+import { DailyCheckIn } from "@/components/DailyCheckIn";
 import * as DashboardClient from "./DashboardClient";
 
 export const dynamic = "force-dynamic";
@@ -35,7 +36,13 @@ type SnapshotRow = {
   results: Record<string, unknown>;
   created_at: string;
 };
-type PreferencesRow = { newsletter: boolean; notify_new_posts: boolean; interests: string[] };
+type PreferencesRow = {
+  newsletter: boolean;
+  notify_new_posts: boolean;
+  daily_reminder?: boolean;
+  weekly_digest?: boolean;
+  interests: string[];
+};
 type ProfileRow = { display_name: string | null; is_admin: boolean | null };
 
 export default async function DashboardPage() {
@@ -73,7 +80,7 @@ export default async function DashboardPage() {
       .limit(10),
     supabase
       .from("preferences")
-      .select("newsletter, notify_new_posts, interests")
+      .select("newsletter, notify_new_posts, daily_reminder, weekly_digest, interests")
       .eq("user_id", user.id)
       .maybeSingle(),
     supabase.from("profiles").select("display_name, is_admin").eq("id", user.id).maybeSingle(),
@@ -82,7 +89,17 @@ export default async function DashboardPage() {
   const savedRows = (savedRes.data ?? []) as SavedRow[];
   const historyRows = (historyRes.data ?? []) as HistoryRow[];
   const snapshotRows = (snapshotsRes.data ?? []) as SnapshotRow[];
-  const prefs = (prefsRes.data ?? null) as PreferencesRow | null;
+  // Before the retention migration runs, the new preference columns do
+  // not exist; fall back to the original columns so interests still load.
+  const prefs = (
+    prefsRes.error
+      ? ((await supabase
+          .from("preferences")
+          .select("newsletter, notify_new_posts, interests")
+          .eq("user_id", user.id)
+          .maybeSingle()).data ?? null)
+      : (prefsRes.data ?? null)
+  ) as PreferencesRow | null;
   const profile = (profileRes.data ?? null) as ProfileRow | null;
 
   const savedPosts = savedRows
@@ -125,6 +142,29 @@ export default async function DashboardPage() {
         </div>
         <SignOutButton className="btn btn-ghost !py-2.5 text-sm" />
       </header>
+
+      <DailyCheckIn />
+
+      <section aria-labelledby="money-week" className="mt-12">
+        <h2 id="money-week" className="display text-[1.7rem]">
+          Your money week
+        </h2>
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+          {[
+            { label: "Guides saved", value: savedPosts.length },
+            { label: "Guides in progress", value: historyPosts.filter((h) => h.progress < 100).length },
+            { label: "Calculator results kept", value: snapshotRows.length },
+          ].map((stat) => (
+            <div key={stat.label} className="border border-line bg-card p-5">
+              <p className="display text-[2rem]">{stat.value}</p>
+              <p className="mt-1 text-sm text-ink-2">{stat.label}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-4 max-w-prose leading-relaxed text-ink-2">
+          Small numbers, honestly counted. The goal is a money habit you can keep, not a score to chase.
+        </p>
+      </section>
 
       <section aria-labelledby="recommended" className="mt-12">
         <h2 id="recommended" className="display text-[1.7rem]">
@@ -192,7 +232,8 @@ export default async function DashboardPage() {
           <ul className="mt-6 space-y-4">
             {historyPosts.map(({ post, progress, updatedAt }) => (
               <li key={post.slug} className="border border-line bg-card p-5">
-                <Link prefetch={false}
+                <Link
+                  prefetch={false}
                   href={`/${post.slug}/`}
                   className="text-lg font-semibold leading-snug hover:underline decoration-lime-deep decoration-2 underline-offset-4"
                 >
@@ -249,6 +290,8 @@ export default async function DashboardPage() {
             initial={{
               newsletter: prefs?.newsletter ?? false,
               notify_new_posts: prefs?.notify_new_posts ?? false,
+              daily_reminder: prefs?.daily_reminder ?? false,
+              weekly_digest: prefs?.weekly_digest ?? false,
               interests: prefs?.interests ?? [],
             }}
           />
