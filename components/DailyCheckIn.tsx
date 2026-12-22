@@ -17,7 +17,6 @@ import {
 
 type State =
   | { kind: "loading" }
-  | { kind: "signed-out" }
   | { kind: "unavailable" }
   | { kind: "ready"; dates: string[]; todayAnswer: CheckInAnswer | null; challenge: string | null };
 
@@ -34,16 +33,9 @@ export function DailyCheckIn({ variant = "full" }: { variant?: "full" | "compact
   const today = lagosToday();
 
   useEffect(() => {
-    if (loading) return;
-    if (!user) {
-      setState({ kind: "signed-out" });
-      return;
-    }
+    if (loading || !user) return;
     const client = getSupabaseBrowser();
-    if (!client) {
-      setState({ kind: "unavailable" });
-      return;
-    }
+    if (!client) return;
     let mounted = true;
     void (async () => {
       const [checkIns, enrolment] = await Promise.all([
@@ -78,7 +70,7 @@ export function DailyCheckIn({ variant = "full" }: { variant?: "full" | "compact
     };
   }, [loading, user, today]);
 
-  if (state.kind === "loading" || state.kind === "signed-out" || state.kind === "unavailable") {
+  if (!user || state.kind === "loading" || state.kind === "unavailable") {
     return null;
   }
 
