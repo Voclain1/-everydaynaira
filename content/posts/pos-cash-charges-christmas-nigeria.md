@@ -59,7 +59,7 @@ This is the one that hurts. If the POS debits you and no cash comes out:
 - **Do not pay again** at another agent until you know where the first debit stands.
 - Keep the **receipt, reference number, time and agent location**. Screenshot your debit alert.
 - Ask the agent for the transaction status printout, then complain to **your own bank** with the reference — our [failed transfer but debited guide](/bank-transfer-failed-but-debited-in-nigeria/) walks through the reversal steps and timelines.
-- If your bank refuses to help, our [report a bank to the CBN guide](/report-a-bank-to-cbn-in-nigeria/) shows the escalation route.
+- If your bank refuses to help, our [report a bank to the CBN guide](/how-to-report-a-bank-to-cbn-in-nigeria/) shows the escalation route.
 
 ## The honest bottom line
 
