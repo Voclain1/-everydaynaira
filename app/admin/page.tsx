@@ -62,13 +62,8 @@ export default async function AdminPage() {
   const todayLagos = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Lagos" }).format(new Date());
   const weekAgo = new Date(Date.now() - 7 * 24 * 3600 * 1000).toISOString();
 
-  type CountQuery = ReturnType<ReturnType<typeof db.from>["select"]>;
-  const count = async (table: string, filter?: (q: CountQuery) => CountQuery) => {
-    let q = db.from(table).select("*", { count: "exact", head: true }) as CountQuery;
-    if (filter) q = filter(q);
-    const { count: c, error } = await q;
-    return error ? null : (c ?? 0);
-  };
+  const head = (table: string) => db.from(table).select("*", { count: "exact", head: true });
+  const num = (r: { count: number | null; error: unknown }) => (r.error ? null : (r.count ?? 0));
 
   const [
     usersCount,
@@ -85,16 +80,16 @@ export default async function AdminPage() {
     commentsRes,
     checkinsRes,
   ] = await Promise.all([
-    count("profiles"),
-    count("profiles", (q) => q.gte("created_at", weekAgo)),
-    count("comments"),
-    count("comments", (q) => q.eq("status", "pending")),
-    count("push_subscriptions"),
-    count("daily_checkins", (q) => q.eq("checkin_date", todayLagos)),
-    count("daily_checkins"),
-    count("challenge_enrolments", (q) => q.is("completed_at", null)),
-    count("preferences", (q) => q.eq("newsletter", true)),
-    count("saved_guides"),
+    head("profiles").then(num),
+    head("profiles").gte("created_at", weekAgo).then(num),
+    head("comments").then(num),
+    head("comments").eq("status", "pending").then(num),
+    head("push_subscriptions").then(num),
+    head("daily_checkins").eq("checkin_date", todayLagos).then(num),
+    head("daily_checkins").then(num),
+    head("challenge_enrolments").is("completed_at", null).then(num),
+    head("preferences").eq("newsletter", true).then(num),
+    head("saved_guides").then(num),
     db.from("profiles").select("id, display_name, is_admin, created_at").order("created_at", { ascending: false }).limit(50),
     db.from("comments").select("id, post_slug, display_name, body, status, created_at").order("created_at", { ascending: false }).limit(30),
     db.from("daily_checkins").select("user_id, checkin_date, answer, created_at").order("created_at", { ascending: false }).limit(15),
