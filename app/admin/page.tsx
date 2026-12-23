@@ -6,6 +6,7 @@ import { getSupabaseAdmin } from "@/lib/supabase/admin";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { formatDate, getAllPosts } from "@/lib/content";
 import { ModerationQueue } from "@/components/ModerationQueue";
+import { lagosToday } from "@/lib/habits";
 
 export const dynamic = "force-dynamic";
 
@@ -59,8 +60,9 @@ export default async function AdminPage() {
   const admin = getSupabaseAdmin();
   const db = admin ?? supabase;
   const posts = getAllPosts();
-  const todayLagos = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Lagos" }).format(new Date());
-  const weekAgo = new Date(Date.now() - 7 * 24 * 3600 * 1000).toISOString();
+  const todayLagos = lagosToday();
+  const weekAgo = new Date(`${todayLagos}T00:00:00Z`).getTime() - 7 * 24 * 3600 * 1000;
+  const weekAgoIso = new Date(weekAgo).toISOString();
 
   const head = (table: string) => db.from(table).select("*", { count: "exact", head: true });
   const num = async (q: PromiseLike<{ count: number | null; error: unknown }>) => { const r = await q; return r.error ? null : (r.count ?? 0); };
@@ -81,7 +83,7 @@ export default async function AdminPage() {
     checkinsRes,
   ] = await Promise.all([
     num(head("profiles")),
-    num(head("profiles").gte("created_at", weekAgo)),
+    num(head("profiles").gte("created_at", weekAgoIso)),
     num(head("comments")),
     num(head("comments").eq("status", "pending")),
     num(head("push_subscriptions")),
