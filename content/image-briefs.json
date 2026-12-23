@@ -322,5 +322,13 @@
   "minimum-wage-nigeria-new-wage-or-demand": {
     "scene": "Nigerian workers waiting at a Lagos bus stop in early morning light — a teacher, a nurse and a civil servant — tired but dignified, unposed",
     "alt": "Nigerian workers waiting at a bus stop in Lagos in the early morning"
+  },
+  "pos-cash-charges-christmas-nigeria": {
+    "scene": "POS agent at a Lagos roadside kiosk handing small naira notes to a customer, terminal on the counter, Christmas market crowd soft in background, morning light, screens blurred",
+    "alt": "POS agent in Lagos handing cash to a customer at a roadside kiosk during the Christmas cash squeeze"
+  },
+  "green-africa-50000-fare-nigeria": {
+    "scene": "Nigerian travellers with suitcases in a domestic airport terminal in the morning, generic green-and-white turboprop visible through large windows, no readable signs or logos, phone screens blurred",
+    "alt": "Nigerian travellers with luggage in a domestic airport terminal, a turboprop aircraft outside the window"
   }
 }
