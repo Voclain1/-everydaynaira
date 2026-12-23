@@ -63,7 +63,7 @@ export default async function AdminPage() {
   const weekAgo = new Date(Date.now() - 7 * 24 * 3600 * 1000).toISOString();
 
   const head = (table: string) => db.from(table).select("*", { count: "exact", head: true });
-  const num = (r: { count: number | null; error: unknown }) => (r.error ? null : (r.count ?? 0));
+  const num = async (q: PromiseLike<{ count: number | null; error: unknown }>) => { const r = await q; return r.error ? null : (r.count ?? 0); };
 
   const [
     usersCount,
@@ -80,16 +80,16 @@ export default async function AdminPage() {
     commentsRes,
     checkinsRes,
   ] = await Promise.all([
-    head("profiles").then(num),
-    head("profiles").gte("created_at", weekAgo).then(num),
-    head("comments").then(num),
-    head("comments").eq("status", "pending").then(num),
-    head("push_subscriptions").then(num),
-    head("daily_checkins").eq("checkin_date", todayLagos).then(num),
-    head("daily_checkins").then(num),
-    head("challenge_enrolments").is("completed_at", null).then(num),
-    head("preferences").eq("newsletter", true).then(num),
-    head("saved_guides").then(num),
+    num(head("profiles")),
+    num(head("profiles").gte("created_at", weekAgo)),
+    num(head("comments")),
+    num(head("comments").eq("status", "pending")),
+    num(head("push_subscriptions")),
+    num(head("daily_checkins").eq("checkin_date", todayLagos)),
+    num(head("daily_checkins")),
+    num(head("challenge_enrolments").is("completed_at", null)),
+    num(head("preferences").eq("newsletter", true)),
+    num(head("saved_guides")),
     db.from("profiles").select("id, display_name, is_admin, created_at").order("created_at", { ascending: false }).limit(50),
     db.from("comments").select("id, post_slug, display_name, body, status, created_at").order("created_at", { ascending: false }).limit(30),
     db.from("daily_checkins").select("user_id, checkin_date, answer, created_at").order("created_at", { ascending: false }).limit(15),
