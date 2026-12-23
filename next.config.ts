@@ -91,7 +91,7 @@ const nextConfig: NextConfig = {
       ].map((source) => ({ source, headers: cdnCache })),
       // Never CDN-cache anything session- or user-specific. These come
       // after the /:slug/ rule so they win for sign-in/sign-up.
-      ...["/sign-in/", "/sign-up/", "/dashboard/:path*", "/auth/:path*", "/api/:path*"].map(
+      ...["/sign-in/", "/sign-up/", "/dashboard/:path*", "/admin/:path*", "/auth/:path*", "/api/:path*"].map(
         (source) => ({ source, headers: noStore }),
       ),
       {

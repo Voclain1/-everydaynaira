@@ -6,7 +6,7 @@ import { updateSession } from "@/lib/supabase/middleware";
  * Supabase session cookie so signed-in readers stay signed in.
  *
  * Scoped to the only routes whose server rendering reads the session
- * (dashboard + auth callback). Public guides are static and auth UI is
+ * (dashboard, admin + auth callback). Public guides are static and auth UI is
  * client-side (browser client refreshes its own token), so running this
  * on every page/prefetch only burned Vercel Fluid CPU (94% of Hobby
  * allowance, Dec 2026) without changing what readers see.
@@ -16,5 +16,5 @@ export default async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/dashboard/:path*", "/auth/:path*"],
+  matcher: ["/dashboard/:path*", "/admin/:path*", "/auth/:path*"],
 };
