@@ -12,6 +12,8 @@ focusKeyword: "POS charges Nigeria"
 keyTakeaways: ["A Leadership survey reported 21 December 2026 found Lagos POS charges of ₦100–₦200 per ₦5,000 and ₦200–₦400 per ₦10,000; in Imo, up to ₦1,200 per ₦40,000. These are local snapshots, not a national rate.", "CBN November 2026 data: cash outside banks hit a record ₦5.50 trillion — 92.15% of all naira notes — leaving only ₦468.69 billion inside banks. Agents cannot withdraw what banks do not have.", "Some FCT bank counters were paying out only ₦10,000–₦20,000 over the counter in the same survey. No CBN statement on the shortage or POS fees had been found by 23 December.", "Pay less: ask the charge before you hand over your card, compare two agents, use transfer where the seller accepts it, and never pay a second time if you are debited without cash — keep the reference and follow the reversal steps."]
 category: "banking"
 tags: ["Banking", "Explainer"]
+image: "/images/posts/pos-cash-charges-christmas-nigeria.webp"
+imageAlt: "POS agent in Lagos handing cash to a customer at a roadside kiosk during the Christmas cash squeeze"
 sources: [{publisher: "Leadership via TheRadar", title: "Christmas cash squeeze: POS fees hit ₦1,200 for ₦40,000 in places as banks ration notes (21 Dec 2026)", url: "https://theradar.ng/business/christmas-cash-squeeze-pos-fees-hit-naira1200-for-naira40000-in-places-as-banks-ration-notes"}, {publisher: "Punch analysis via The Business Times NG", title: "Cash outside banks hits ₦5.50tn in November 2026 — CBN data (22 Dec 2026)", url: "https://thebusinesstimesng.com/cash-outside-banks-hits-n5-50tn-november-2026/"}, {publisher: "FXRates", title: "Nigeria cash outside banks November 2026 — CBN money supply (21 Dec 2026)", url: "https://fxrates.ng/news/nigeria-cash-outside-banks-november-2026-cbn-money-supply"}]
 ---
 
@@ -31,6 +33,8 @@ A market survey by Leadership, reported on **Monday 21 December 2026**, found ch
 The same survey found some bank counters in the FCT paying out only **₦10,000–₦20,000** over the counter.
 
 Hear this clearly: these are **place-by-place snapshots, not a national rate**. Your street may be cheaper or dearer. And by Wednesday 23 December, we had found **no CBN statement** on the shortage or on POS fees — so anybody quoting you an "official POS charge" is guessing.
+
+![POS cash squeeze on 23 December 2026: Lagos agents charged ₦200 to ₦400 per ₦10,000 in a 21 December survey, up to ₦1,200 per ₦40,000 in Imo; CBN November data puts ₦5.50 trillion, 92.15% of notes, outside banks, with only ₦468.69 billion inside. Charges are local snapshots, not a national rate.](/images/posts/pos-cash-squeeze-dec23.webp)
 
 ## Why cash is scarce: the ₦5.50 trillion clue
 

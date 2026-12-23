@@ -12,6 +12,8 @@ focusKeyword: "Green Africa 50000 fare"
 keyTakeaways: ["Green Africa launched ₦50,000 entry fares on all its domestic routes, reported Tuesday 22 December 2026 — Lagos, Abuja, Port Harcourt, Benin City, Owerri, Ilorin, Akure and Ibadan.", "The catch comes first: seats per flight are limited and you must book at least 60 days ahead, so booking on 23 December only covers travel from about 21 February 2027. It is not a Christmas fare.", "Reports do not state how many seats per flight, whether ₦50,000 includes taxes and fees, the travel window, or when the offer ends. Confirm the final total on greenafrica.com before you pay.", "For contrast, festive-season return fares surveyed this week ran ₦348,905–₦781,500 for 22 December to 5 January travel. The ₦50,000 fare is for people who can plan two months ahead."]
 category: "budgeting"
 tags: ["Budgeting", "Explainer"]
+image: "/images/posts/green-africa-50000-fare-nigeria.webp"
+imageAlt: "Nigerian travellers with luggage in a domestic airport terminal, a turboprop aircraft outside the window"
 sources: [{publisher: "BusinessDay", title: "Green Africa launches ₦50,000 airfares across all routes (22 Dec 2026)", url: "https://businessday.ng/aviation/article/green-africa-launches-n50000-airfares-across-all-routes/?amp"}, {publisher: "Nigerian Waves", title: "Green Africa ₦50,000 fares on domestic routes + 60-day rule (22 Dec 2026)", url: "https://nigerianwaves.com/green-africa-n50000-fares-domestic-routes/"}]
 ---
 
@@ -24,6 +26,8 @@ BusinessDay reported on **Tuesday 22 December 2026** that Green Africa launched 
 **Lagos, Abuja, Port Harcourt, Benin City, Owerri, Ilorin, Akure and Ibadan.**
 
 That is the good news. Now the part the forwarded messages leave out.
+
+![Green Africa ₦50,000 fare terms on 23 December 2026: entry fare on all domestic routes, limited seats, book at least 60 days ahead so travel starts from about 21 February 2027; taxes, seats per flight and offer end date are unstated, so confirm the final total on greenafrica.com. It is not a Christmas fare.](/images/posts/green-africa-50000-fare-dec23.webp)
 
 ## The catch: book 60 days ahead, limited seats
 
