@@ -65,7 +65,21 @@ export default async function AdminPage() {
   const weekAgoIso = new Date(weekAgo).toISOString();
 
   const head = (table: string) => db.from(table).select("*", { count: "exact", head: true });
-  const num = async (q: PromiseLike<{ count: number | null; error: unknown }>) => { const r = await q; return r.error ? null : (r.count ?? 0); };
+  // Never swallow a failed read into a silent 0/empty list: record which
+  // table failed and why, and show it in the banner below. (Missing
+  // service_role grants made every cross-user read fail this way.)
+  const loadErrors: string[] = [];
+  const num = async (
+    label: string,
+    q: PromiseLike<{ count: number | null; error: { message: string } | null }>,
+  ) => {
+    const r = await q;
+    if (r.error) {
+      loadErrors.push(`${label}: ${r.error.message}`);
+      return null;
+    }
+    return r.count ?? 0;
+  };
 
   const [
     usersCount,
@@ -82,32 +96,68 @@ export default async function AdminPage() {
     commentsRes,
     checkinsRes,
   ] = await Promise.all([
-    num(head("profiles")),
-    num(head("profiles").gte("created_at", weekAgoIso)),
-    num(head("comments")),
-    num(head("comments").eq("status", "pending")),
-    num(head("push_subscriptions")),
-    num(head("daily_checkins").eq("checkin_date", todayLagos)),
-    num(head("daily_checkins")),
-    num(head("challenge_enrolments").is("completed_at", null)),
-    num(head("preferences").eq("newsletter", true)),
-    num(head("saved_guides")),
+    num("profiles", head("profiles")),
+    num("profiles (new)", head("profiles").gte("created_at", weekAgoIso)),
+    num("comments", head("comments")),
+    num("comments (pending)", head("comments").eq("status", "pending")),
+    num("push_subscriptions", head("push_subscriptions")),
+    num("daily_checkins (today)", head("daily_checkins").eq("checkin_date", todayLagos)),
+    num("daily_checkins", head("daily_checkins")),
+    num("challenge_enrolments", head("challenge_enrolments").is("completed_at", null)),
+    num("preferences", head("preferences").eq("newsletter", true)),
+    num("saved_guides", head("saved_guides")),
     db.from("profiles").select("id, display_name, is_admin, created_at").order("created_at", { ascending: false }).limit(50),
     db.from("comments").select("id, post_slug, display_name, body, status, created_at").order("created_at", { ascending: false }).limit(30),
     db.from("daily_checkins").select("user_id, checkin_date, answer, created_at").order("created_at", { ascending: false }).limit(15),
   ]);
 
-  const profiles = (profilesRes.data ?? []) as ProfileRow[];
+  if (profilesRes.error) loadErrors.push(`profiles list: ${profilesRes.error.message}`);
+  if (commentsRes.error) loadErrors.push(`comments list: ${commentsRes.error.message}`);
+  if (checkinsRes.error) loadErrors.push(`check-ins list: ${checkinsRes.error.message}`);
+
+  const profileRows = (profilesRes.data ?? []) as ProfileRow[];
   const comments = (commentsRes.data ?? []) as CommentRow[];
   const recentCheckins = (checkinsRes.data ?? []) as { user_id: string; answer: string; created_at: string }[];
-  const nameById = new Map(profiles.map((p) => [p.id, p.display_name ?? "Reader"]));
 
-  // Emails live in auth.users — only readable via the service role.
+  // auth.users is the source of truth for accounts (a profile row is
+  // created by trigger on signup). The Auth admin API needs no table
+  // grant, so users still list correctly even if a profiles read fails.
   const emailById = new Map<string, string>();
+  let authUsers: { id: string; email: string | null; created_at: string; display_name: string | null }[] = [];
   if (admin) {
-    const { data } = await admin.auth.admin.listUsers({ page: 1, perPage: 200 });
-    for (const u of data?.users ?? []) if (u.email) emailById.set(u.id, u.email);
+    const { data, error } = await admin.auth.admin.listUsers({ page: 1, perPage: 200 });
+    if (error) loadErrors.push(`auth users: ${error.message}`);
+    authUsers = (data?.users ?? []).map((u) => ({
+      id: u.id,
+      email: u.email ?? null,
+      created_at: u.created_at,
+      display_name:
+        (u.user_metadata?.display_name as string | undefined) ??
+        (u.user_metadata?.full_name as string | undefined) ??
+        null,
+    }));
+    for (const u of authUsers) if (u.email) emailById.set(u.id, u.email);
   }
+
+  const profileById = new Map(profileRows.map((p) => [p.id, p]));
+  const profiles: ProfileRow[] = authUsers.length
+    ? authUsers
+        .map((u) => ({
+          id: u.id,
+          display_name: profileById.get(u.id)?.display_name ?? u.display_name,
+          is_admin: profileById.get(u.id)?.is_admin ?? u.id === user.id,
+          created_at: u.created_at,
+        }))
+        .sort((a, b) => b.created_at.localeCompare(a.created_at))
+        .slice(0, 50)
+    : profileRows;
+  const nameById = new Map(profiles.map((p) => [p.id, p.display_name ?? "Reader"]));
+  const usersTotal = usersCount ?? (authUsers.length || null);
+  const usersNewWeek =
+    newUsersWeek ??
+    (authUsers.length
+      ? authUsers.filter((u) => new Date(u.created_at).getTime() >= weekAgo).length
+      : null);
 
   const fmt = (n: number | null) => (n === null ? "—" : n.toLocaleString("en-NG"));
 
@@ -132,6 +182,21 @@ export default async function AdminPage() {
             </a>
           ))}
         </nav>
+        {loadErrors.length > 0 && (
+          <div role="alert" className="mt-5 border border-line bg-card p-4 text-sm">
+            <p className="font-semibold">Some stats could not be loaded — they are not zero.</p>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-ink-2">
+              {loadErrors.map((e) => (
+                <li key={e}>{e}</li>
+              ))}
+            </ul>
+            <p className="mt-2 text-ink-2">
+              If this says permission denied, run
+              supabase/migrations/20261224090000_admin_service_role_grants.sql in the
+              Supabase SQL editor, then reload.
+            </p>
+          </div>
+        )}
         {!admin && (
           <p role="alert" className="mt-5 border border-line bg-card p-4 text-sm">
             SUPABASE_SECRET_KEY is not set on the server, so cross-user stats are limited by
@@ -143,7 +208,7 @@ export default async function AdminPage() {
       <section id="overview" aria-labelledby="overview-h" className="mt-12">
         <h2 id="overview-h" className="display text-[1.7rem]">Overview</h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <Stat label="Registered users" value={fmt(usersCount)} hint={`${fmt(newUsersWeek)} new in 7 days`} />
+          <Stat label="Registered users" value={fmt(usersTotal)} hint={`${fmt(usersNewWeek)} new in 7 days`} />
           <Stat label="Published posts" value={posts.length} hint="Guides live on the site" />
           <Stat label="Comments" value={fmt(commentsTotal)} hint={`${fmt(commentsPending)} waiting for approval`} />
           <Stat label="Push subscribers" value={fmt(pushCount)} />
@@ -177,7 +242,7 @@ export default async function AdminPage() {
                 </tr>
               ))}
               {profiles.length === 0 && (
-                <tr><td className="p-3 text-ink-2" colSpan={4}>No users yet.</td></tr>
+                <tr><td className="p-3 text-ink-2" colSpan={4}>{profilesRes.error ? "Users could not be loaded — see the notice above." : "No users yet."}</td></tr>
               )}
             </tbody>
           </table>
@@ -238,7 +303,7 @@ export default async function AdminPage() {
               <p className="mt-2 whitespace-pre-line leading-relaxed text-ink-2">{c.body}</p>
             </li>
           ))}
-          {comments.length === 0 && <li className="text-ink-2">No comments yet.</li>}
+          {comments.length === 0 && <li className="text-ink-2">{commentsRes.error ? "Comments could not be loaded — see the notice above." : "No comments yet."}</li>}
         </ul>
       </section>
 
@@ -253,7 +318,7 @@ export default async function AdminPage() {
               · {formatDate(c.created_at)}
             </li>
           ))}
-          {recentCheckins.length === 0 && <li className="text-ink-2">No check-ins yet.</li>}
+          {recentCheckins.length === 0 && <li className="text-ink-2">{checkinsRes.error ? "Check-ins could not be loaded — see the notice above." : "No check-ins yet."}</li>}
         </ul>
       </section>
     </div>
