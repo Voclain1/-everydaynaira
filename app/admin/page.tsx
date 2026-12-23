@@ -62,8 +62,9 @@ export default async function AdminPage() {
   const todayLagos = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Lagos" }).format(new Date());
   const weekAgo = new Date(Date.now() - 7 * 24 * 3600 * 1000).toISOString();
 
-  const count = async (table: string, filter?: (q: any) => any) => {
-    let q = db.from(table).select("*", { count: "exact", head: true });
+  type CountQuery = ReturnType<ReturnType<typeof db.from>["select"]>;
+  const count = async (table: string, filter?: (q: CountQuery) => CountQuery) => {
+    let q = db.from(table).select("*", { count: "exact", head: true }) as CountQuery;
     if (filter) q = filter(q);
     const { count: c, error } = await q;
     return error ? null : (c ?? 0);
