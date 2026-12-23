@@ -7,7 +7,7 @@ focusKeyword: "cooking gas price Nigeria"
 keyTakeaways: ["On 10 December 2026, Dangote Refinery raised its cooking gas (LPG) price from ₦1,000 to ₦1,100 per kg. That is a 10% rise.", "That ₦1,100 is the refinery gate price, not what you pay. Retail gas was already selling at about ₦1,500 to ₦1,800 per kg this week.", "At those retail prices, a 12.5kg refill costs about ₦18,750 to ₦22,500. A 6kg refill costs about ₦9,000 to ₦10,800.", "If sellers pass the full ₦100 rise to you, a 12.5kg refill will cost ₦1,250 more, and a 6kg refill ₦600 more.", "Compare two or three gas plants before you refill. The price difference between sellers can be bigger than the rise itself."]
 sources: ["businessday-cooking-gas-festive-2026", "businesstimesng-dangote-cooking-gas-2026", "pluboard-dangote-cooking-gas-2026"]
 date: "2026-12-12T12:00:00+01:00"
-updated: "2026-12-18T09:00:00+01:00"
+updated: "2026-12-23T13:00:00+01:00"
 category: "budgeting"
 author: "research-desk"
 reviewedBy: "benedict"
@@ -15,6 +15,8 @@ tags: ["Budgeting", "Explainer"]
 image: "/images/posts/cooking-gas-price-nigeria.webp"
 imageAlt: "Nigerian woman refilling a cooking gas cylinder at a gas plant"
 ---
+
+> **Update — Wednesday 23 December 2026.** The wholesale price has come back down: Dangote cut its cooking-gas gantry price from **₦1,100 to ₦1,000 per kg, effective Tuesday 22 December** — reversing the 10 December rise. But your refill has not followed yet: retail gas was still **₦1,600–₦2,000 per kg** in Lagos reports on 22 December, with a 12.5kg refill up to **₦22,500**, and Guardian market checks published 23 December put South-South retail around **₦1,800 per kg**. If the full ₦100 cut reached you, a 12.5kg refill would cost **₦1,250 less** — no retailer cut had been confirmed by 23 December. Ask the per-kg price before you refill this Christmas, and compare two plants.
 
 Christmas is coming, and the cooking will be plenty. But this week, cooking gas got more expensive.
 
