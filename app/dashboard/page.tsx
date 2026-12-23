@@ -317,6 +317,11 @@ export default async function DashboardPage() {
           <h2 id="moderation" className="display text-[1.7rem]">
             Comment moderation
           </h2>
+          <p className="mt-3">
+            <Link prefetch={false} href="/admin/" className="btn btn-primary !py-2.5 text-sm">
+              Open site admin dashboard
+            </Link>
+          </p>
           <ModerationQueue />
         </section>
       )}
