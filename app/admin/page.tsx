@@ -6,6 +6,7 @@ import { getSupabaseAdmin } from "@/lib/supabase/admin";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { formatDate, getAllPosts } from "@/lib/content";
 import { ModerationQueue } from "@/components/ModerationQueue";
+import { CommentActions } from "@/components/CommentActions";
 import { lagosToday } from "@/lib/habits";
 
 export const dynamic = "force-dynamic";
@@ -192,7 +193,8 @@ export default async function AdminPage() {
             </ul>
             <p className="mt-2 text-ink-2">
               If this says permission denied, run
-              supabase/migrations/20261224090000_admin_service_role_grants.sql in the
+              supabase/migrations/20261224090000_admin_service_role_grants.sql and
+              supabase/migrations/20261224100000_comment_moderation_grants.sql in the
               Supabase SQL editor, then reload.
             </p>
           </div>
@@ -293,7 +295,13 @@ export default async function AdminPage() {
             <li key={c.id} className="border border-line bg-card p-5">
               <p className="font-semibold">
                 {c.display_name}{" "}
-                <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-ink-3">{c.status}</span>
+                <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-ink-3">
+                  {c.status === "approved"
+                    ? "Approved — live on the guide"
+                    : c.status === "pending"
+                      ? "Waiting for approval"
+                      : c.status}
+                </span>
               </p>
               <p className="mt-0.5 text-sm text-ink-3">
                 On{" "}
@@ -301,6 +309,7 @@ export default async function AdminPage() {
                 · {formatDate(c.created_at)}
               </p>
               <p className="mt-2 whitespace-pre-line leading-relaxed text-ink-2">{c.body}</p>
+              <CommentActions id={c.id} status={c.status} />
             </li>
           ))}
           {comments.length === 0 && <li className="text-ink-2">{commentsRes.error ? "Comments could not be loaded — see the notice above." : "No comments yet."}</li>}
