@@ -23,6 +23,7 @@ import { CookieConsent } from "@/components/CookieConsent";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { InstallPrompt } from "@/components/InstallPrompt";
 import { PushPopup } from "@/components/PushPopup";
+import { ChristmasPopup } from "@/components/ChristmasPopup";
 import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 import { MobileNav } from "@/components/MobileNav";
 import { JsonLd } from "@/components/JsonLd";
@@ -99,6 +100,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <InstallPrompt />
         <CookieConsent />
         <PushPopup />
+        <ChristmasPopup />
       </body>
     </html>
   );
