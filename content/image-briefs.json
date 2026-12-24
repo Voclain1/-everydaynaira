@@ -330,5 +330,13 @@
   "green-africa-50000-fare-nigeria": {
     "scene": "Nigerian travellers with suitcases in a domestic airport terminal in the morning, generic green-and-white turboprop visible through large windows, no readable signs or logos, phone screens blurred",
     "alt": "Nigerian travellers with luggage in a domestic airport terminal, a turboprop aircraft outside the window"
+  },
+  "kogi-tenancy-law-nigeria": {
+    "scene": "a Nigerian tenant in Kogi State viewing a modest house with an agent, holding a notebook with rent figures, keys in the agent's hand, natural morning light, paperwork blurred, no readable text or logos",
+    "alt": "A Nigerian tenant in Kogi State viewing a modest house with an agent, holding a notebook with rent figures"
+  },
+  "fg-women-business-grant-nigeria": {
+    "scene": "a Nigerian woman trader at her market stall arranging goods, phone face-down beside her ledger, morning market light, hopeful but unposed, screens and paperwork blurred, no readable text or logos",
+    "alt": "Nigerian woman trader at her market stall arranging goods, waiting for news of a business grant"
   }
 }
