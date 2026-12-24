@@ -2,14 +2,15 @@
 
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
+import { GoogleSignInButton } from "@/components/GoogleSignInButton";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 
 /**
  * Shared email + password form for /sign-in and /sign-up, plus the
- * Google sign-in button. The button is wired to Supabase OAuth, but it
- * stays inert until the Google provider is enabled in the Supabase
- * dashboard with a Google Cloud OAuth client.
+ * Google sign-in button. Google runs through Google Identity Services
+ * on our own origin (see GoogleSignInButton) so readers never see a
+ * supabase.co URL; email + password below is always available.
  */
 export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: string }) {
   const router = useRouter();
@@ -62,17 +63,6 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
     }
   };
 
-  const signInWithGoogle = async () => {
-    const client = getSupabaseBrowser();
-    if (!client) return;
-    setError("");
-    const { error } = await client.auth.signInWithOAuth({
-      provider: "google",
-      options: { redirectTo: `${window.location.origin}/auth/callback` },
-    });
-    if (error) setError(error.message);
-  };
-
   if (sent) {
     return (
       <div className="mt-6">
@@ -87,9 +77,7 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
 
   return (
     <div className="mt-6">
-      <button type="button" onClick={signInWithGoogle} className="btn w-full justify-center bg-card">
-        Continue with Google
-      </button>
+      <GoogleSignInButton mode={mode} next={next} onError={setError} />
       <div className="my-6 flex items-center gap-3 text-sm text-ink-3" aria-hidden>
         <span className="h-px flex-1 bg-line" /> or with email{" "}
         <span className="h-px flex-1 bg-line" />
