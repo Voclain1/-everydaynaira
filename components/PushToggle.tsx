@@ -73,6 +73,16 @@ export function PushToggle({ compact = false, onSubscribed }: { compact?: boolea
       }
       const registration = await navigator.serviceWorker.getRegistration();
       const subscription = registration ? await registration.pushManager.getSubscription() : null;
+      if (subscription) {
+        // Self-heal: a local subscription may exist while the server has
+        // no row (subscribe saves failed before 25 Dec 2026, yet the UI
+        // showed "on" and clicking would only disable). Re-save silently
+        // so admin count and sending match what the reader sees.
+        const json = subscription.toJSON();
+        if (json.endpoint && json.keys?.p256dh && json.keys?.auth) {
+          await saveSubscription("POST", json).catch(() => undefined);
+        }
+      }
       if (mounted) setState(subscription ? "on" : "off");
     };
     // Deferred like the cookie banner: state updates stay out of the
