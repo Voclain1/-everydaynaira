@@ -7,7 +7,7 @@ focusKeyword: "treasury bills Nigeria how to buy"
 keyTakeaways: ["Treasury bills are short-term Federal Government debt sold in 91, 182 and 364-day tenors.", "The primary auction minimum is ₦50,001,000, but banks sell smaller amounts in the secondary market.", "The stop rate is a discount rate, so your true yield on the money you actually pay is higher.", "Since an October 2025 tax directive, 10% withholding tax applies to treasury bill interest, despite older pages that still say tax-free.", "Rates change at every auction, so always check the latest result before you buy."]
 sources: [{publisher: "Nairametrics", title: "Nigeria one-year T-bill rate climbs 10bps to 17.85% despite N3.54 trillion in bids, highest since January 7 (17 Dec 2026)", url: "https://nairametrics.com/2026/12/17/nigerias-one-year-t-bill-rate-climbs-10bps-to-17-85-despite-n3-54-trillion-in-bids-highest-since-january-7/"}, {publisher: "Nairametrics", title: "CBN raises 364-day Treasury Bills rate to 17.75%, highest since January 2026", url: "https://nairametrics.com/2026/12/10/cbn-raises-364-day-treasury-bills-rate-to-17-75-highest-since-january-2026/"}, {publisher: "Nairametrics", title: "Investors commit N1.48 trillion to 364-day NTBs as CBN allots N1.39 trillion", url: "https://nairametrics.com/2026/12/03/investors-commit-n1-48-trillion-to-364-day-ntbs-as-cbn-allots-n1-39-trillion/"}, {publisher: "Stanbic IBTC Bank", title: "Treasury Bills", url: "https://www.stanbicibtcbank.com/nigeriabank/corporate-and-investment/global-markets/Products-and-Services/Treasury-Bills"}, {publisher: "Legal 500", title: "FIRS Imposes 10% Withholding Tax On Interest From Short-Term Instruments", url: "https://www.legal500.com/intelligence/nigeria/tax/firs-imposes-10-withholding-tax-on-interest-from-short-term-instruments"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-18T09:00:00+01:00"
+updated: "2026-12-24T10:30:00+01:00"
 category: "savings"
 author: "benedict"
 reviewedBy: "benedict"
@@ -15,6 +15,8 @@ tags: ["Savings", "Explainer"]
 image: "/images/posts/treasury-bills-in-nigeria-explained.webp"
 imageAlt: "A Nigerian saver reviewing a treasury bill statement on a phone beside a calendar and notebook"
 ---
+
+> **Update — Thursday 24 December 2026.** At Wednesday **23 December's** auction (settlement 24 December), investors bid **₦4.29 trillion** for ₦1 trillion offered and **₦1.28 trillion** was allotted. Stop rates: 91-day **16.49%**, 182-day **16.66%**, 364-day **17.72%** — the one-year rate down from 17.85% on 16 December. Cowry Asset put true yields at 17.21% / 18.19% / **21.59%** (MarketForces Africa, 23 Dec). The primary auction is institutional; the retail route is your bank or broker in the secondary market, or a money-market fund. Rates stay quotable until the next auction — always confirm the rate you are actually offered before you pay.
 
 Many Nigerians hear about treasury bills from a bank officer or social media, but the words can sound hard: discount rate, stop rate, true yield, tenor. This guide explains them in simple words. If you are still deciding where short-term money should sit, first read [where to keep short-term savings in Nigeria](/where-to-keep-short-term-savings-in-nigeria/).
 
