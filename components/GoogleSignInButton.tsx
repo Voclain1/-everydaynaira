@@ -106,7 +106,9 @@ export function GoogleSignInButton({
   const [attempt, setAttempt] = useState(0);
   // Keep the latest callbacks/values without re-initialising GIS.
   const latest = useRef({ next, onError, router });
-  latest.current = { next, onError, router };
+  useEffect(() => {
+    latest.current = { next, onError, router };
+  });
 
   useEffect(() => {
     let cancelled = false;
