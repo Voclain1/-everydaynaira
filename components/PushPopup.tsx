@@ -70,8 +70,12 @@ export function PushPopup() {
 
     const maybeShow = async () => {
       if (cancelled) return;
-      // Don't stack on the install prompt; check again shortly.
-      if (document.querySelector('[aria-label="Install EverydayNaira"]')) {
+      // Don't stack on the install prompt or the Christmas card
+      // popup; check again shortly.
+      if (
+        document.querySelector('[aria-label="Install EverydayNaira"]') ||
+        document.querySelector('[aria-labelledby="christmas-popup-title"]')
+      ) {
         timers.push(setTimeout(() => void maybeShow(), 15_000));
         return;
       }
