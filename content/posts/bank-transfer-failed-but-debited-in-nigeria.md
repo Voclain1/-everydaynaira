@@ -2,7 +2,7 @@
 title: "Bank Transfer Failed but Money Was Deducted in Nigeria: What to Do"
 slug: "bank-transfer-failed-but-debited-in-nigeria"
 date: "2026-11-19T16:47:00+01:00"
-updated: "2026-12-21T21:00:00+01:00"
+updated: "2026-12-25T08:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
 author: "benedict"
@@ -11,10 +11,14 @@ description: "Debited for a failed Nigerian bank transfer? Check the status, gat
 tagline: "The money left your account. The receiver has nothing. Here is how to find out where the transfer stands without paying twice."
 focusKeyword: "bank transfer failed but money deducted in Nigeria"
 keyTakeaways: ["A debit alert alone does not prove the recipient was credited: confirm the status before sending again.","Collect the transaction reference, time, amount, sender bank and receiving bank before opening a dispute.","NIBSS says failed transfers are generally expected to reverse immediately or within 24 hours, but investigation and exceptions can take longer.","Complain to your sending bank first and request a tracking number; escalate an unresolved complaint through the CBN process.","Never pay a stranger or share an OTP to 'release' a reversal."]
-sources: ["nibss-payment-failure","nibss-nip","cbn-complaints-page","cbn-consumer-protection-regs","cbn-how-to-complain","technext-nibss-downtime-2026-12-16","paystack-delayed-transfers-2026-12-16"]
+sources: ["nibss-payment-failure","nibss-nip","cbn-complaints-page","cbn-consumer-protection-regs","cbn-how-to-complain","technext-nibss-downtime-2026-12-16","paystack-delayed-transfers-2026-12-16", {publisher: "NaijaSabi", title: "Are banks open on 28 December and 1 January? Nigeria holiday hours (24 Dec 2026)", url: "https://naijasabi.com.ng/are-banks-open-on-28-december-and-1-january-nigeria-holiday-hours/"}, {publisher: "NaijaFrontierNews", title: "Christmas: Nigerian banks announce early closures, customers given fresh banking advisory (24 Dec 2026)", url: "https://naijafrontiernews.com/2026/12/24/christmas-nigerian-banks-announce-early-closures-customers-given-fresh-banking-advisory/"}]
 image: "/images/posts/bank-transfer-failed-but-debited-in-nigeria.webp"
 imageAlt: "A person in a Lagos home checking a bank transfer status on a phone"
 ---
+
+> **Update — Friday 25 December 2026: banks shut today, Monday and New Year's Day — disputes wait to Tuesday 29 December.** Branches are closed **Friday 25 December, Monday 28 December 2026 and Friday 1 January 2027** for the public holidays; apps, USSD, ATMs and POS keep running. If you were debited for a failed transfer, an automatic reversal may still come, but a dispute needing manual reconciliation will not be handled by back-office staff until **Tuesday 29 December** (reported practice, not a CBN circular). Cheques lodged 24 December clear no earlier than 29 December. Today, keep your **receipt and session ID**, screenshot the debit, log the complaint in your app now, and **do not pay again** until you know where the first debit stands. Nobody needs your PIN or OTP to reverse your money.
+
+![Bank holiday update 25 December 2026: bank branches are shut Friday 25 December, Monday 28 December and Friday 1 January, while apps, USSD, ATMs and POS keep running; a failed-but-debited dispute needing manual reconciliation will not be handled by back-office staff until Tuesday 29 December, and cheques lodged 24 December clear no earlier than 29 December. Keep your receipt and session ID, screenshot the debit, and log the complaint in your app now.](/images/posts/bank-holiday-dec25.webp)
 
 > **Update — Monday 21 December 2026.** Two payment glitches were reported today: Paystack Verve-card payments failed from about **7:16am to 8:12am** before recovering, and Flutterwave reported a bank-transfer disruption from **12:31pm** affecting some Pay with Bank Transfer payments, with no recovery notice found by Monday evening. If you were debited during either window, **do not pay again yet**. Keep your reference, screenshot and time of payment, then follow the reversal steps below with the sending bank or merchant.
 
