@@ -87,16 +87,26 @@ export async function POST(request: Request) {
   }
 
   const { user } = await getCurrentUser();
-  const { error } = await supabase.from("push_subscriptions").upsert(
-    {
-      user_id: user?.id ?? null,
-      endpoint,
-      p256dh,
-      auth,
-      user_agent: (request.headers.get("user-agent") ?? "").slice(0, 300) || null,
-    },
-    { onConflict: "endpoint" },
-  );
+  // No upsert/onConflict: push_subscriptions has no unique constraint on
+  // endpoint (verified live 25 Dec 2026: POST returned 500 "there is no
+  // unique or exclusion constraint matching the ON CONFLICT
+  // specification", so subscribers stayed at 0 even after PR #62).
+  // Delete-then-insert with the secret key works with today's schema;
+  // migration 20261225020000 adds the unique index for the future.
+  const row = {
+    user_id: user?.id ?? null,
+    endpoint,
+    p256dh,
+    auth,
+    user_agent: (request.headers.get("user-agent") ?? "").slice(0, 300) || null,
+  };
+  const { error: deleteError } = await supabase
+    .from("push_subscriptions")
+    .delete()
+    .eq("endpoint", endpoint);
+  const { error } = deleteError
+    ? { error: deleteError }
+    : await supabase.from("push_subscriptions").insert(row);
   if (error) {
     console.error("push subscribe: could not save subscription", error);
     return NextResponse.json(
