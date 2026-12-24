@@ -18,6 +18,8 @@ imageAlt: "A Nigerian borrower checking a loan app name against the FCCPC regist
 
 > **Update — Thursday 24 December 2026: airtime/data lenders are a separate list.** FinancialLensNG reported on **23 December** that the FCCPC register of approved airtime/data lending companies now lists **nine** firms, up from five in April. Two catches matter: the register gives **corporate names only, no app names**, and it does **not** list telcos' or banks' own direct airtime-borrowing services — so absence from this list does not by itself mean a service is illegal. This register is separate from the cash loan-app register above; the two are not interchangeable. **Flag:** this rests on one outlet reporting the register, with no FCCPC statement date found — check the company name in the app's terms against the FCCPC register itself before you accept airtime credit.
 
+![FCCPC airtime and data lending register reported 23 December 2026 lists nine approved firms by corporate name only with no app names; telco and bank direct services are not listed, so absence alone does not mean illegal; single-source report.](/images/posts/fccpc-airtime-lenders-dec24.webp)
+
 When money is tight, a loan app promising cash in five minutes can look like help. But some apps charge hidden fees, demand access to your contacts and photos, and shame borrowers who pay late. Before you tap "borrow", check whether the lender is on the official register. We will not give a static top-10 list, because copied lists go stale. Check the source each time.
 
 Also read [how to check if a loan app is approved in Nigeria](/how-to-check-if-a-loan-app-is-approved-in-nigeria/).

@@ -21,6 +21,8 @@ sources: [{publisher: "Leadership via TheRadar", title: "Christmas cash squeeze:
 >
 > **Banks this Christmas:** FirstBank branches were to close **1pm today** and Polaris Bank halls **2pm today and 31 December** (bank notices reported 23 December — these times are bank-specific, not all banks). Branches are shut **Friday 25 December, Monday 28 December and Friday 1 January** for the holidays; apps, USSD, ATMs and POS keep running. FirstBank said on 23 December its FirstMobile app was under temporary maintenance; one outlet reported on 24 December that it is working again, but **no bank statement confirming restoration was quoted — that claim is unverified**, so check inside the app before you rely on it.
 
+![Cash and banks on Christmas Eve 24 December 2026: some POS operators charged ₦400 per ₦10,000 in Lagos, Abuja and Kano checks, only 1 of 4 ATMs dispensing at one Lagos bank, FirstBank closing 1pm and Polaris 2pm; FirstMobile restoration unverified.](/images/posts/pos-cash-charges-christmas-nigeria-dec24.webp)
+
 If a POS agent charged you double this week, you are not imagining it — and the agent may not simply be greedy. Cash itself has become scarce inside the banking system, right when Christmas spending needs it most.
 
 ## What people are actually paying

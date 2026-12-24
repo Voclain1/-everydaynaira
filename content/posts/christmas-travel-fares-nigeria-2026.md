@@ -18,6 +18,8 @@ imageAlt: "Nigerian family with travel bags walking to a train at a station"
 
 > **Update — Thursday 24 December 2026.** Lagos park checks published by Punch on **23 December** found fares rising again: Lagos–Benin up to **₦27,500** (from ₦19,000), Lagos–Port Harcourt **₦50,100**, Lagos–Onitsha **₦40,000 at the counter** while roadside parks charged **₦50,000–₦70,000** for the same route, and Lagos–Abuja **₦45,000** official with one traveller paying **₦55,000** to an unofficial reseller after the counter said sold out. A park worker alleged some operators buy tickets early and resell them — **that is an allegation, not proven**. These are one city's checks on one day; fares differ by operator, route and date. Buy at the official counter or online early; a stranger outside with tickets at +₦10,000 is charging a markup, not the fare.
 
+![Lagos Christmas fares in Punch park checks on 23 December 2026: Lagos–Benin ₦27,500, Lagos–Port Harcourt ₦50,100, Lagos–Onitsha ₦40,000 at counter versus ₦50,000 to ₦70,000 roadside.](/images/posts/christmas-travel-fares-dec24.webp)
+
 Many Nigerians will travel home this Christmas. But this year, the journey itself may cost more than the celebration.
 
 Bus fares have gone up. Flight tickets have gone up even more. But there is one piece of good news: **train fares will be half price from 17 December**. Let us look at all three, so you can choose with clear eyes.

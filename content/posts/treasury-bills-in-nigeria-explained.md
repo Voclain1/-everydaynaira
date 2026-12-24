@@ -18,6 +18,8 @@ imageAlt: "A Nigerian saver reviewing a treasury bill statement on a phone besid
 
 > **Update — Thursday 24 December 2026.** At Wednesday **23 December's** auction (settlement 24 December), investors bid **₦4.29 trillion** for ₦1 trillion offered and **₦1.28 trillion** was allotted. Stop rates: 91-day **16.49%**, 182-day **16.66%**, 364-day **17.72%** — the one-year rate down from 17.85% on 16 December. Cowry Asset put true yields at 17.21% / 18.19% / **21.59%** (MarketForces Africa, 23 Dec). The primary auction is institutional; the retail route is your bank or broker in the secondary market, or a money-market fund. Rates stay quotable until the next auction — always confirm the rate you are actually offered before you pay.
 
+![Treasury bill auction 23 December 2026 stop rates: 91-day 16.49% true yield 17.21%, 182-day 16.66% true yield 18.19%, 364-day 17.72% true yield 21.59%; ₦4.29 trillion bid, ₦1.28 trillion allotted.](/images/posts/treasury-bills-auction-dec24.webp)
+
 Many Nigerians hear about treasury bills from a bank officer or social media, but the words can sound hard: discount rate, stop rate, true yield, tenor. This guide explains them in simple words. If you are still deciding where short-term money should sit, first read [where to keep short-term savings in Nigeria](/where-to-keep-short-term-savings-in-nigeria/).
 
 ## What is a treasury bill?

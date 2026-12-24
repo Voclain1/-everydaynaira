@@ -19,6 +19,8 @@ imageAlt: "Nigerian woman pricing bags of rice at a busy Lagos market stall"
 
 > **Update — Thursday 24 December 2026.** Guardian market analysis published **23 December** put a large household's pot of stew at about **₦173,812, up 30.6%** from about ₦133,000 last December. Financial Vanguard checks reported the same day found Enugu foreign rice (50kg) at **₦95,000 vs ₦62,000** last December and Lagos foreign rice at **₦85,000 vs ₦65,000**. A further market survey today reported a full-grown chicken at **₦30,000** and 50kg rice at **₦79,000–₦123,000** depending on market and brand. Surveys disagree in places and prices are not uniform nationwide — budget on today's figures in your market, not last Christmas's, and protect January rent and school-fees money.
 
+![Christmas food market checks reported 23 December 2026: pot of stew ₦173,812 up 30.6%, Enugu foreign rice 50kg ₦95,000 versus ₦62,000 last December, full-grown chicken ₦30,000 in a market survey; surveys disagree.](/images/posts/christmas-food-prices-dec24.webp)
+
 Yesterday we told you inflation fell to **13.92%** in November. Today, let us talk about your Christmas pot — because the market is telling a different story.
 
 A fresh Nairametrics survey of **61 food items** across four Lagos markets — Mushin, Daleko, Mile 12 and Oyingbo — published **15 December 2026**, shows the big Christmas staples jumping hard in just one month. Rice up. Garri up more. Chicken up. Only the fresh pepper-and-tomato side of the list gave families small relief.
