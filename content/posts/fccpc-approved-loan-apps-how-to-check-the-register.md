@@ -7,7 +7,7 @@ focusKeyword: "FCCPC approved loan apps list"
 keyTakeaways: ["Check loan apps on the FCCPC's official register of digital money lenders, not on screenshots or blog lists.", "Match both the app name and the legal company name behind it; similar names are a known trick.", "Approval, conditional approval, watchlist and delisted mean different things, so read which list the name is on.", "The DEON Regulations 2025 require clear terms, disclosure of rates and fees, and an end to harassment and privacy abuse.", "If an app is not on the register, or its terms are hidden, do not borrow from it."]
 sources: [{publisher: "Federal Competition and Consumer Protection Commission", title: "Registration of Digital Money Lenders", url: "https://fccpc.gov.ng/registration-of-digital-money-lenders/"}, {publisher: "Federal Competition and Consumer Protection Commission", title: "Digital Lending: FCCPC Tackles Abuses, Issues Landmark Regulations", url: "https://fccpc.gov.ng/digital-lending-fccpc-tackles-abuses-issues-landmark-regulations/"}, {publisher: "Federal Competition and Consumer Protection Commission", title: "Digital Lending Rule: FCCPC Goes After Violators", url: "https://fccpc.gov.ng/digital-lending-rule-fccpc-goes-after-violators/"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-24T10:30:00+01:00"
 category: "debt"
 author: "editorial-desk"
 reviewedBy: "benedict"
@@ -15,6 +15,10 @@ tags: ["Debt", "Explainer"]
 image: "/images/posts/fccpc-approved-loan-apps-how-to-check-the-register.webp"
 imageAlt: "A Nigerian borrower checking a loan app name against the FCCPC register on a phone before tapping borrow"
 ---
+
+> **Update — Thursday 24 December 2026: airtime/data lenders are a separate list.** FinancialLensNG reported on **23 December** that the FCCPC register of approved airtime/data lending companies now lists **nine** firms, up from five in April. Two catches matter: the register gives **corporate names only, no app names**, and it does **not** list telcos' or banks' own direct airtime-borrowing services — so absence from this list does not by itself mean a service is illegal. This register is separate from the cash loan-app register above; the two are not interchangeable. **Flag:** this rests on one outlet reporting the register, with no FCCPC statement date found — check the company name in the app's terms against the FCCPC register itself before you accept airtime credit.
+
+![FCCPC airtime and data lending register reported 23 December 2026 lists nine approved firms by corporate name only with no app names; telco and bank direct services are not listed, so absence alone does not mean illegal; single-source report.](/images/posts/fccpc-airtime-lenders-dec24.webp)
 
 When money is tight, a loan app promising cash in five minutes can look like help. But some apps charge hidden fees, demand access to your contacts and photos, and shame borrowers who pay late. Before you tap "borrow", check whether the lender is on the official register. We will not give a static top-10 list, because copied lists go stale. Check the source each time.
 

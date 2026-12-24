@@ -4,7 +4,7 @@ seoTitle: "POS Charges Nigeria Christmas: Cash Squeeze Explained"
 slug: "pos-cash-charges-christmas-nigeria"
 description: "POS agents charged ₦200–₦400 per ₦10,000 in parts of Lagos on 21 December 2026, while some banks rationed counter cash. Here is why cash is scarce and how to pay less."
 date: "2026-12-23T13:00:00+01:00"
-updated: "2026-12-23T13:00:00+01:00"
+updated: "2026-12-24T10:30:00+01:00"
 author: "editorial-desk"
 reviewedBy: "benedict"
 tagline: "The cash is in the country — it is just not in the banks. That is why your POS agent is charging Christmas prices."
@@ -16,6 +16,12 @@ image: "/images/posts/pos-cash-charges-christmas-nigeria.webp"
 imageAlt: "POS agent in Lagos handing cash to a customer at a roadside kiosk during the Christmas cash squeeze"
 sources: [{publisher: "Leadership via TheRadar", title: "Christmas cash squeeze: POS fees hit ₦1,200 for ₦40,000 in places as banks ration notes (21 Dec 2026)", url: "https://theradar.ng/business/christmas-cash-squeeze-pos-fees-hit-naira1200-for-naira40000-in-places-as-banks-ration-notes"}, {publisher: "Punch analysis via The Business Times NG", title: "Cash outside banks hits ₦5.50tn in November 2026 — CBN data (22 Dec 2026)", url: "https://thebusinesstimesng.com/cash-outside-banks-hits-n5-50tn-november-2026/"}, {publisher: "FXRates", title: "Nigeria cash outside banks November 2026 — CBN money supply (21 Dec 2026)", url: "https://fxrates.ng/news/nigeria-cash-outside-banks-november-2026-cbn-money-supply"}]
 ---
+
+> **Update — Thursday 24 December 2026 (Christmas Eve).** The squeeze has spread: Daily Trust reporting published today found cash scarcity in **Lagos, Abuja and Kano**, many ATMs empty or dispensing limited amounts, only **1 of 4 ATMs** dispensing at one Lagos bank, and some POS operators charging **₦400 per ₦10,000**. Agents described sourcing notes from petrol-station attendants for a fee. These are reporter checks in named cities, **not a national rate**, and no CBN statement on the shortage had been found. If you still need Christmas cash, go early, expect queues, ask the charge first, and transfer where you can instead of paying to withdraw.
+>
+> **Banks this Christmas:** FirstBank branches were to close **1pm today** and Polaris Bank halls **2pm today and 31 December** (bank notices reported 23 December — these times are bank-specific, not all banks). Branches are shut **Friday 25 December, Monday 28 December and Friday 1 January** for the holidays; apps, USSD, ATMs and POS keep running. FirstBank said on 23 December its FirstMobile app was under temporary maintenance; one outlet reported on 24 December that it is working again, but **no bank statement confirming restoration was quoted — that claim is unverified**, so check inside the app before you rely on it.
+
+![Cash and banks on Christmas Eve 24 December 2026: some POS operators charged ₦400 per ₦10,000 in Lagos, Abuja and Kano checks, only 1 of 4 ATMs dispensing at one Lagos bank, FirstBank closing 1pm and Polaris 2pm; FirstMobile restoration unverified.](/images/posts/pos-cash-charges-christmas-nigeria-dec24.webp)
 
 If a POS agent charged you double this week, you are not imagining it — and the agent may not simply be greedy. Cash itself has become scarce inside the banking system, right when Christmas spending needs it most.
 

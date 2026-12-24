@@ -8,7 +8,7 @@ focusKeyword: "Christmas food prices Nigeria 2026"
 keyTakeaways: ["In four Lagos markets surveyed by Nairametrics on 15 December 2026, a 50kg bag of Royal Stallion short-grain rice rose from ₦58,200 in November to ₦75,000 in December — up 28.9% in one month.", "Mama's Pride long-grain rice rose from ₦90,200 to ₦105,000 per 50kg bag (+16.4%), and white garri recorded the biggest jump: ₦26,000 to ₦35,000 per 50kg bag (+34.6%).", "Not everything rose: tomatoes, onions, pepper and palm oil got cheaper than in November. Of 61 items surveyed, 36 rose, 18 fell and 7 stayed the same.", "This sits beside the national picture: food inflation was 17.94% in November 2026 (NBS), even as headline inflation eased to 13.92%. Festive demand is pushing December staples higher still.", "Buy dry staples early if you can store them, compare at least two or three sellers, lean on the items that got cheaper, and protect your January money before you enter the market."]
 sources: ["nairametrics-christmas-food-shopping-lagos-2026", "businessday-nbs-inflation-november-2026"]
 date: "2026-12-16T09:00:00+01:00"
-updated: "2026-12-17T09:00:00+01:00"
+updated: "2026-12-24T10:30:00+01:00"
 category: "budgeting"
 author: "research-desk"
 reviewedBy: "benedict"
@@ -16,6 +16,10 @@ tags: ["Budgeting", "Explainer"]
 image: "/images/posts/christmas-food-prices-nigeria-2026.webp"
 imageAlt: "Nigerian woman pricing bags of rice at a busy Lagos market stall"
 ---
+
+> **Update — Thursday 24 December 2026.** Guardian market analysis published **23 December** put a large household's pot of stew at about **₦173,812, up 30.6%** from about ₦133,000 last December. Financial Vanguard checks reported the same day found Enugu foreign rice (50kg) at **₦95,000 vs ₦62,000** last December and Lagos foreign rice at **₦85,000 vs ₦65,000**. A further market survey today reported a full-grown chicken at **₦30,000** and 50kg rice at **₦79,000–₦123,000** depending on market and brand. Surveys disagree in places and prices are not uniform nationwide — budget on today's figures in your market, not last Christmas's, and protect January rent and school-fees money.
+
+![Christmas food market checks reported 23 December 2026: pot of stew ₦173,812 up 30.6%, Enugu foreign rice 50kg ₦95,000 versus ₦62,000 last December, full-grown chicken ₦30,000 in a market survey; surveys disagree.](/images/posts/christmas-food-prices-dec24.webp)
 
 Yesterday we told you inflation fell to **13.92%** in November. Today, let us talk about your Christmas pot — because the market is telling a different story.
 
