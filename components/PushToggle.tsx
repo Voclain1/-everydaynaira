@@ -1,8 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { getSupabaseBrowser } from "@/lib/supabase/client";
-import { useAuth } from "@/lib/supabase/use-auth";
 
 const VAPID_PUBLIC_KEY = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY ?? "";
 
@@ -18,14 +16,37 @@ function urlBase64ToUint8Array(base64: string): Uint8Array<ArrayBuffer> {
 type PushState = "checking" | "unsupported" | "unconfigured" | "off" | "on" | "denied";
 
 /**
- * "Get notified about new guides" switch. Subscriptions live in the
- * push_subscriptions table; sending happens server-side (see
- * app/api/push/notify). Renders nothing useful — and says so — when the
- * browser has no push support or the VAPID key is not set yet, the same
- * graceful pattern Sprint 6 uses for unconfigured Supabase.
+ * "Get notified about new guides" switch. The browser subscription is
+ * saved by POST /api/push/subscribe/ (server-side, secret key) and
+ * sending happens in app/api/push/notify. Saving straight from the
+ * browser with an upsert cannot work: ON CONFLICT DO UPDATE needs
+ * SELECT privilege + policy, which push_subscriptions deliberately
+ * withholds from anon/authenticated so endpoints stay private. That
+ * mismatch silently kept subscribers at zero until Dec 2026.
+ * Renders nothing useful — and says so — when the browser has no push
+ * support or the VAPID key is not set yet.
  */
+
+async function saveSubscription(method: "POST" | "DELETE", body: unknown) {
+  const response = await fetch("/api/push/subscribe/", {
+    method,
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  if (!response.ok) {
+    const data = (await response.json().catch(() => null)) as {
+      error?: string;
+      detail?: string;
+    } | null;
+    throw new Error(data?.detail || data?.error || `HTTP ${response.status}`);
+  }
+}
+
+function errorDetail(error: unknown): string {
+  if (error instanceof Error && error.message) return error.message;
+  return "unknown error";
+}
 export function PushToggle({ compact = false, onSubscribed }: { compact?: boolean; onSubscribed?: () => void }) {
-  const { user } = useAuth();
   const [state, setState] = useState<PushState>("checking");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
@@ -74,31 +95,44 @@ export function PushToggle({ compact = false, onSubscribed }: { compact?: boolea
         setState(permission === "denied" ? "denied" : "off");
         return;
       }
-      const registration = await navigator.serviceWorker.ready;
-      const subscription = await registration.pushManager.subscribe({
+      // Register explicitly instead of only awaiting serviceWorker.ready:
+      // ready never resolves if registration failed or never ran.
+      const registration = await navigator.serviceWorker.register("/sw.js");
+      await navigator.serviceWorker.ready;
+      const applicationServerKey = urlBase64ToUint8Array(VAPID_PUBLIC_KEY);
+      let subscription = await registration.pushManager.getSubscription();
+      if (subscription) {
+        // A subscription created under a different VAPID key makes
+        // subscribe() throw InvalidStateError; drop it and re-subscribe.
+        const existingKey = subscription.options.applicationServerKey;
+        const sameKey =
+          existingKey !== null &&
+          existingKey.byteLength === applicationServerKey.byteLength &&
+          new Uint8Array(existingKey).every(
+            (byte, index) => byte === applicationServerKey[index],
+          );
+        if (!sameKey) {
+          await subscription.unsubscribe();
+          subscription = null;
+        }
+      }
+      subscription ??= await registration.pushManager.subscribe({
         userVisibleOnly: true,
-        applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY),
+        applicationServerKey,
       });
       const json = subscription.toJSON();
-      const client = getSupabaseBrowser();
-      if (client && json.endpoint && json.keys?.p256dh && json.keys?.auth) {
-        const { error } = await client.from("push_subscriptions").upsert(
-          {
-            user_id: user?.id ?? null,
-            endpoint: json.endpoint,
-            p256dh: json.keys.p256dh,
-            auth: json.keys.auth,
-            user_agent: navigator.userAgent.slice(0, 300),
-          },
-          { onConflict: "endpoint" },
-        );
-        if (error) throw new Error(error.message);
+      if (!json.endpoint || !json.keys?.p256dh || !json.keys?.auth) {
+        throw new Error("browser returned an incomplete subscription");
       }
+      await saveSubscription("POST", json);
       setState("on");
       setMessage("Notifications on. We will tell you when a new guide is published.");
       onSubscribed?.();
-    } catch {
-      setMessage("Could not switch notifications on. Please try again.");
+    } catch (error) {
+      console.error("push enable failed", error);
+      setMessage(
+        `Could not switch notifications on (${errorDetail(error)}). Please try again.`,
+      );
     } finally {
       setBusy(false);
     }
@@ -113,13 +147,15 @@ export function PushToggle({ compact = false, onSubscribed }: { compact?: boolea
       if (subscription) {
         const endpoint = subscription.endpoint;
         await subscription.unsubscribe();
-        const client = getSupabaseBrowser();
-        if (client) await client.from("push_subscriptions").delete().eq("endpoint", endpoint);
+        await saveSubscription("DELETE", { endpoint });
       }
       setState("off");
       setMessage("Notifications off.");
-    } catch {
-      setMessage("Could not switch notifications off. Please try again.");
+    } catch (error) {
+      console.error("push disable failed", error);
+      setMessage(
+        `Could not switch notifications off (${errorDetail(error)}). Please try again.`,
+      );
     } finally {
       setBusy(false);
     }
