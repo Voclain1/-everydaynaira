@@ -38,6 +38,8 @@ export function Footer() {
             { href: "/start-here/", label: "Start here" },
             { href: "/guides/", label: "All guides" },
             { href: "/tools/", label: "Calculators" },
+            { href: "/community/", label: "Community" },
+            { href: "/help/", label: "Money problem? Start here" },
             { href: "/feed.xml", label: "RSS feed" },
           ]}
         />
