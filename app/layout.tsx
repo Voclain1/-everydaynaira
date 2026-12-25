@@ -25,6 +25,7 @@ import { InstallPrompt } from "@/components/InstallPrompt";
 import { PushPopup } from "@/components/PushPopup";
 import { ChristmasPopup } from "@/components/ChristmasPopup";
 import { Preloader } from "@/components/Preloader";
+import { TodayTicker } from "@/components/TodayTicker";
 import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 import { MobileNav } from "@/components/MobileNav";
 import { JsonLd } from "@/components/JsonLd";
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <Preloader />
         <Header />
+        <TodayTicker />
         <main id="main">{children}</main>
         <Footer />
         <JsonLd
