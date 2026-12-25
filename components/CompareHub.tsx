@@ -6,11 +6,11 @@ function Field({label,value,set,suffix}:{label:string;value:string;set:(v:string
  return <label className="block"><span className="label">{label}</span><span className="relative block"><input inputMode="decimal" value={value} onChange={e=>set(e.target.value.replace(/[^\d.]/g,""))} className="field font-medium tabular-nums" placeholder="0"/>{suffix&&<span className="absolute right-3 top-1/2 -translate-y-1/2 text-sm text-ink-3">{suffix}</span>}</span></label>
 }
 type Row={name:string;a:string;b:string;c:string};
-function CompareTable({rows,setRows,labels,score,scoreLabel}:{rows:Row[];setRows:(r:Row[])=>void;labels:[string,string,string];score:(r:Row)=>number;scoreLabel:string}){
+function CompareTable({rows,setRows,labels,score,scoreLabel,highest}:{rows:Row[];setRows:(r:Row[])=>void;labels:[string,string,string];score:(r:Row)=>number;scoreLabel:string;highest?:boolean}){
  const scores=rows.map(score); const valid=scores.filter(x=>x>0); const best=highest?Math.max(...valid):Math.min(...valid);
  const upd=(i:number,k:keyof Row,v:string)=>setRows(rows.map((r,j)=>j===i?{...r,[k]:v}:r));
  return <div className="space-y-3">{rows.map((r,i)=><div key={i} className={`border p-4 ${scores[i]===best&&best>0?"border-ink bg-lime-wash":"border-line bg-card"}`}>
-  <div className="flex items-center justify-between gap-3"><input aria-label="Name" value={r.name} onChange={e=>upd(i,"name",e.target.value)} className="min-w-0 flex-1 bg-transparent text-lg font-bold outline-none"/>{scores[i]===best&&best>0&&<span className="shrink-0 bg-lime px-2 py-1 text-xs font-bold">Lowest cost</span>}</div>
+  <div className="flex items-center justify-between gap-3"><input aria-label="Name" value={r.name} onChange={e=>upd(i,"name",e.target.value)} className="min-w-0 flex-1 bg-transparent text-lg font-bold outline-none"/>{scores[i]===best&&best>0&&<span className="shrink-0 bg-lime px-2 py-1 text-xs font-bold">{highest?"Earns most":"Lowest cost"}</span>}</div>
   <div className="mt-4 grid gap-3 sm:grid-cols-3"><Field label={labels[0]} value={r.a} set={v=>upd(i,"a",v)}/><Field label={labels[1]} value={r.b} set={v=>upd(i,"b",v)}/><Field label={labels[2]} value={r.c} set={v=>upd(i,"c",v)}/></div>
   <p className="mt-4 text-sm text-ink-2">{scoreLabel}: <strong className="text-xl text-ink">{scores[i]>0?naira(scores[i]):"—"}</strong></p></div>)}
  </div>
