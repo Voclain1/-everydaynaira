@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { OpportunitiesDatabase } from "@/components/OpportunitiesDatabase";
 export const metadata: Metadata = {
   title: "Grants and opportunities in Nigeria — deadlines and scam checks",
-  description: "Filter Nigerian grants and programmes by who they are for, check honest status and deadlines, run a scam check, and opt in to deadline alerts.",
+  description: "Find Nigerian grants and programmes for you, check deadlines, spot scam messages, and sign up for deadline reminders.",
   alternates: { canonical: "/opportunities/" },
 };
 export default function Page() { return <OpportunitiesDatabase />; }
