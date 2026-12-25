@@ -221,6 +221,12 @@ export default function Home() {
       </section>
 
       <OpportunitiesStrip />
+      <section className="border-b border-line"><div className="wrap flex flex-wrap items-center justify-between gap-4 py-8">
+        <div><p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-2">Community</p>
+        <h2 className="display mt-1 text-[clamp(1.5rem,3vw,2.1rem)]">Ask a money question. Share what things cost.</h2>
+        <p className="mt-1 text-ink-2">Clear answers and real prices from people near you, checked before they show.</p></div>
+        <Link prefetch={false} href="/community/" className="btn btn-primary !py-2.5 text-sm">Join in</Link>
+      </div></section>
       <DailyCheckIn variant="compact" />
 
       <RecommendedForYou />
