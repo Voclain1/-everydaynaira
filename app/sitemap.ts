@@ -19,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absUrl("/"), lastModified: latest, changeFrequency: "weekly", priority: 1 },
     { url: absUrl("/start-here/"), changeFrequency: "monthly", priority: 0.8 },
     { url: absUrl("/guides/"), lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
+    { url: absUrl("/today/"), lastModified: latest, changeFrequency: "daily", priority: 0.9 },
+    { url: absUrl("/opportunities/"), lastModified: latest, changeFrequency: "weekly", priority: 0.9 },
     { url: absUrl("/tools/"), changeFrequency: "monthly", priority: 0.8 },
     ...["budget-calculator", "emergency-fund-calculator", "savings-goal-calculator", "loan-calculator", "paye-calculator"].map((slug) => ({
       url: absUrl(`/tools/${slug}/`),

@@ -24,6 +24,7 @@ import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { InstallPrompt } from "@/components/InstallPrompt";
 import { PushPopup } from "@/components/PushPopup";
 import { ChristmasPopup } from "@/components/ChristmasPopup";
+import { Preloader } from "@/components/Preloader";
 import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 import { MobileNav } from "@/components/MobileNav";
 import { JsonLd } from "@/components/JsonLd";
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-lime focus:text-on-lime focus:px-4 focus:py-2">
           Skip to content
         </a>
+        <Preloader />
         <Header />
         <main id="main">{children}</main>
         <Footer />

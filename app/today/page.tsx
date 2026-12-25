@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import {TodayBoard} from "@/components/HubSurfaces";
+export const metadata:Metadata={title:"Today Board — prices and rates in Nigeria",description:"Dollar, petrol, cooking gas, treasury bills and transport figures, dated and explained simply.",alternates:{canonical:"/today/"}};
+export default function Page(){return <><TodayBoard/><section className="wrap py-10"><h1 className="display text-4xl">How to use this board</h1><p className="mt-4 max-w-prose text-ink-2">Every figure carries its date. Ranges mean sellers disagree — confirm the final price before you pay. We never upgrade a reported figure into a confirmed one.</p></section></>}
