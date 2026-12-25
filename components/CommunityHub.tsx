@@ -51,7 +51,7 @@ export function CommunityHub() {
 
   useEffect(() => {
     const client = getSupabaseBrowser();
-    if (!client) { setQuestions([]); setPrices([]); return; }
+    if (!client) return;
     let live = true;
     const load = (slug: string, set: (r: Row[]) => void) =>
       client.from("comments").select("id, display_name, body, created_at")
