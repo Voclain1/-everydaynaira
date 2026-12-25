@@ -87,7 +87,7 @@ html[data-theme="dark"] {
     color: var(--color-ink);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 6.75rem;
   }
   html[data-theme="dark"] {
     color-scheme: dark;
@@ -502,7 +502,7 @@ html[data-theme="dark"] {
 @keyframes preloader-out{to{opacity:0;visibility:hidden}}
 
 /* Inner-page Today ticker: slim, continuous, non-disruptive */
-.ticker{display:flex;align-items:stretch;height:2rem;overflow:hidden;border-bottom:1px solid var(--color-line);background:var(--color-panel);color:var(--color-panel-ink);font-size:.8125rem;line-height:1}
+.ticker{position:sticky;top:4.5rem;z-index:39;display:flex;align-items:stretch;height:2rem;overflow:hidden;border-bottom:1px solid var(--color-line);background:var(--color-panel);color:var(--color-panel-ink);font-size:.8125rem;line-height:1}
 .ticker-label{display:flex;align-items:center;gap:.35rem;flex:none;padding:0 .65rem;background:var(--color-lime);color:var(--color-on-lime);font-size:.65rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;z-index:1}
 .ticker-viewport{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 1.5rem,#000 calc(100% - 1.5rem),transparent)}
 .ticker-track{display:flex;width:max-content;height:100%;animation:ticker-scroll 42s linear infinite;will-change:transform}
