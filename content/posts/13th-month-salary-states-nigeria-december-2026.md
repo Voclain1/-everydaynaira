@@ -4,7 +4,7 @@ seoTitle: "13th-Month Salary: Which States Are Paying?"
 slug: "13th-month-salary-states-nigeria-december-2026"
 description: "Delta has started paying. Enugu and Oyo have approved or promised. Here is the honest state-by-state picture for December 2026, with pensioners and flat bonuses separated."
 date: "2026-12-19T12:00:00+01:00"
-updated: "2026-12-19T12:00:00+01:00"
+updated: "2026-12-25T10:00:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "Approving, promising and paying are three different things. Here is which states have actually paid 13th month, which have only approved it, and where pensioners stand."
@@ -14,8 +14,12 @@ category: "income"
 tags: ["Income", "Explainer"]
 image: "/images/posts/13th-month-salary-states-nigeria-december-2026.webp"
 imageAlt: "Nigerian civil servant checking a bank alert on her phone outside a government office in December"
-sources: ["punch-enugu-13th-month-2026-12-19", "punch-oyo-13th-month-2026-12-12", "delta-state-gov-13th-month-law-2026-10-28", "punch-delta-payment-2026-12-18", "tvc-ebonyi-bonus-2026-12-10", "anambra-state-gov-bonus-2026-11-20"]
+sources: ["punch-enugu-13th-month-2026-12-19", "punch-oyo-13th-month-2026-12-12", "delta-state-gov-13th-month-law-2026-10-28", "punch-delta-payment-2026-12-18", "tvc-ebonyi-bonus-2026-12-10", "anambra-state-gov-bonus-2026-11-20", "vistaone-adamawa-13th-month-2026-12-24", "newsbreed-adamawa-13th-month-2026-12-25"]
 ---
+
+> **Update — Friday 25 December 2026: Adamawa reportedly landing.** A 24 December report, quoting an unnamed source in the Accountant-General's Office, says Adamawa's 13th-month payment began **23 December**, landing in batches by bank, with Zenith Bank users first and some workers still waiting on Christmas Eve. Treat this as **reported, not officially confirmed**: the amount — basic or full pay — is still unstated, and whether local-government workers, primary-school teachers, health workers and pensioners are covered is **unconfirmed**, with reports conflicting. If you are a state civil servant and no alert has come, check with your ministry's accounts unit before assuming you were skipped.
+
+![Adamawa 13th-month update, 25 December 2026: payment reportedly began 23 December, first alerts reported for Zenith Bank users, local-government and pensioner coverage unconfirmed, amount unstated.](/images/posts/adamawa-13th-month-dec25.webp)
 
 Every December, the same question travels from office to office: "Is our state paying 13th month?" This year several governors have said yes. But approving a payment, promising it, and money landing in accounts are three different things. This tracker, updated as at **19 December 2026**, separates them — and only lists states we could verify, not a copied list of all 36 states.
 
