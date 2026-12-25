@@ -1,3 +1,4 @@
+import { OPPORTUNITY_DATABASE } from "@/lib/opportunities";
 export const TODAY_BOARD=[
  {label:"Dollar — official",value:"₦1,396.50",note:"NFEM close, 24 Dec",href:"/dollar-rate-nigeria-official-vs-parallel/"},
  {label:"Dollar — parallel",value:"₦1,474–₦1,510",note:"Quotes conflict; check before you pay",href:"/dollar-rate-nigeria-official-vs-parallel/"},
@@ -6,9 +7,7 @@ export const TODAY_BOARD=[
  {label:"Train fares",value:"50% off",note:"Five routes, to 18 Jan 2027",href:"/christmas-travel-cost-nigeria-2026/"},
  {label:"Minimum wage",value:"₦70,000",note:"₦250,000 claim unverified",href:"/minimum-wage-nigeria-new-wage-or-demand/"},
 ];
-export const OPPORTUNITIES=[
- {title:"Tony Elumelu Foundation 2027",type:"Grant",status:"Opens 1 Jan 2027",amount:"US$5,000",deadline:"Closing date to verify",href:"/opportunities/",note:"Apply only through TEFConnect when it opens."},
- {title:"NELFUND student loan",type:"Student loan",status:"Open",amount:"Fees + ₦20,000 upkeep",deadline:"31 Jan 2027",href:"/nelfund-student-loan-deadline-how-to-apply/",note:"₦40,000 upkeep claim is not confirmed."},
- {title:"FG women business grant",type:"Grant",status:"No portal yet",amount:"₦50,000–₦10m reported",deadline:"No deadline published",href:"/women-business-grant-nigeria/",note:"Anyone charging a fee to apply is a red flag."},
- {title:"YEIDEP",type:"Programme",status:"Check status",amount:"Varies",deadline:"Dates conflict — verify",href:"/yeidep-grant-nigeria/",note:"Use official channels only."},
-];
+export const OPPORTUNITIES=OPPORTUNITY_DATABASE.slice(0,4).map(x=>({
+ title:x.title,type:x.type,status:x.status==="Opens soon"?"Opens 1 Jan 2027":x.status,
+ amount:x.amount,deadline:x.deadlineLabel,href:x.href,note:x.scamCheck,
+}));
