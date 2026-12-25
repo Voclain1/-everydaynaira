@@ -9,6 +9,7 @@ import { PostMeta, postShortDate } from "@/components/PostMeta";
 import { NewsletterBand } from "@/components/Newsletter";
 import { RecommendedForYou } from "@/components/RecommendedForYou";
 import { DailyCheckIn } from "@/components/DailyCheckIn";
+import { TodayBoard, OpportunitiesStrip } from "@/components/HubSurfaces";
 
 export const metadata: Metadata = {
   title: { absolute: "EverydayNaira | Money Guides for Nigerians" },
@@ -114,6 +115,7 @@ export default function Home() {
         </div>
       </section>
 
+      <TodayBoard />
       {/* ---------- Topic rail: one-thumb section navigation ---------- */}
       <nav aria-label="Sections" className="border-b border-line bg-paper-2/50">
         <div className="wrap">
@@ -218,6 +220,7 @@ export default function Home() {
         </div>
       </section>
 
+      <OpportunitiesStrip />
       <DailyCheckIn variant="compact" />
 
       <RecommendedForYou />
