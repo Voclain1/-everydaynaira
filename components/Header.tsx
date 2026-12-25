@@ -15,6 +15,7 @@ import { TOPICS } from "@/lib/topics";
 const NAV = [
   { href: "/guides/", label: "All guides" },
   { href: "/start-here/", label: "Start here" },
+  { href: "/compare/", label: "Compare" },
   { href: "/tools/", label: "Calculators" },
   { href: "/about-everydaynaira/", label: "About" },
 ];
