@@ -11,19 +11,19 @@ function daysUntil(iso: string | undefined, today: number | null) {
 }
 function deadlineText(x: Opportunity, today: number | null) {
   const d = daysUntil(x.deadlineISO, today);
-  if (d !== null) return d < 0 ? "Deadline passed — verify" : d === 0 ? "Closes today" : `${d} day${d === 1 ? "" : "s"} left`;
+  if (d !== null) return d < 0 ? "Deadline passed — check again" : d === 0 ? "Closes today" : `${d} day${d === 1 ? "" : "s"} left`;
   const o = daysUntil(x.opensISO, today);
   if (o !== null && o > 0) return `Opens in ${o} day${o === 1 ? "" : "s"}`;
   return x.deadlineLabel;
 }
 const statusStyle: Record<string, string> = {
   Open: "bg-lime text-on-lime", "Opens soon": "bg-panel text-lime",
-  "No portal yet": "bg-danger text-white", "Check status": "bg-paper-2 text-ink border border-line",
+  "Not open yet": "bg-danger text-white", "Check before applying": "bg-paper-2 text-ink border border-line",
 };
 
 export function OpportunitiesDatabase() {
   const [query, setQuery] = useState(""); const [type, setType] = useState("All types");
-  const [audience, setAudience] = useState("Everyone"); const [status, setStatus] = useState("All statuses");
+  const [audience, setAudience] = useState("Everyone"); const [status, setStatus] = useState("All");
   const [sort, setSort] = useState("deadline"); const [today, setToday] = useState<number | null>(null);
   const [alertTopics, setAlertTopics] = useState<string[]>([]);
   const [scamText, setScamText] = useState(""); const [scamResult, setScamResult] = useState<string[]>([]);
@@ -34,7 +34,7 @@ export function OpportunitiesDatabase() {
   const rows = useMemo(() => OPPORTUNITY_DATABASE.filter(x =>
     (type === "All types" || x.type === type) &&
     (audience === "Everyone" || x.audiences.includes(audience)) &&
-    (status === "All statuses" || x.status === status) &&
+    (status === "All" || x.status === status) &&
     `${x.title} ${x.type} ${x.summary} ${x.audiences.join(" ")}`.toLowerCase().includes(query.toLowerCase())
   ).sort((a, b) => sort === "title" ? a.title.localeCompare(b.title)
     : (a.deadlineISO || a.opensISO || "9999").localeCompare(b.deadlineISO || b.opensISO || "9999")),
@@ -46,7 +46,7 @@ export function OpportunitiesDatabase() {
   const checkScam = () => {
     const t = scamText.toLowerCase(); const flags: string[] = [];
     if (/pay|fee|₦|naira|transfer|registration charge/.test(t)) flags.push("It mentions payment or a fee — real grants should not charge you to apply.");
-    if (/whatsapp|telegram|dm me|inbox/.test(t)) flags.push("It pushes you to WhatsApp/Telegram/DM instead of an official portal.");
+    if (/whatsapp|telegram|dm me|inbox/.test(t)) flags.push("It pushes you to WhatsApp/Telegram/DM instead of an official website.");
     if (/otp|pin|bvn|nin|password/.test(t)) flags.push("It asks for OTP, PIN, BVN, NIN or password — never share these to apply.");
     if (/urgent|today only|slots? (left|remaining)|hurry|expires in/.test(t)) flags.push("It uses urgency pressure — slow down and verify on the official channel.");
     if (/bit\.ly|tinyurl|t\.me|wa\.me/.test(t)) flags.push("It uses a shortened/chat link that hides the real destination.");
@@ -55,9 +55,9 @@ export function OpportunitiesDatabase() {
   const select = "field h-11 w-full text-sm";
   return <>
     <section className="border-b border-line bg-panel text-panel-ink"><div className="wrap py-8 md:py-12">
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-lime">Opportunities database · verified status</p>
+      <p className="text-xs font-bold uppercase tracking-[0.2em] text-lime">Grants and programmes · checked for you</p>
       <h1 className="display mt-2 text-[clamp(2rem,7vw,4rem)] leading-[1.02]">Know before you apply.<br/>Act before deadline.</h1>
-      <p className="mt-4 max-w-prose text-panel-ink/75">Grants and programmes with honest status labels. “No portal yet” means do not pay anyone to apply.</p>
+      <p className="mt-4 max-w-prose text-panel-ink/75">Grants and programmes, clearly labelled. “Not open yet” means do not pay anyone to apply.</p>
       <div className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
         <label className="sr-only" htmlFor="opp-search">Search opportunities</label>
         <input id="opp-search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Search grant, student, women…" className={`${select} lg:col-span-1`} />
@@ -78,7 +78,7 @@ export function OpportunitiesDatabase() {
             <div><dt className="font-bold text-ink-2">Amount</dt><dd>{x.amount}</dd></div>
             <div><dt className="font-bold text-ink-2">Deadline</dt><dd>{x.deadlineLabel}</dd></div>
             <div><dt className="font-bold text-ink-2">For</dt><dd>{x.audiences.join(", ")}</dd></div>
-            <div><dt className="font-bold text-ink-2">Official channel</dt><dd>{x.officialChannel}</dd></div>
+            <div><dt className="font-bold text-ink-2">Where to apply</dt><dd>{x.officialChannel}</dd></div>
           </dl>
           <p className="mt-4 rounded-xl bg-lime-wash p-3 text-sm"><strong>Scam check:</strong> {x.scamCheck}</p>
           <div className="mt-4 flex items-center justify-between gap-3 pt-1 mt-auto">
@@ -87,7 +87,7 @@ export function OpportunitiesDatabase() {
           </div>
         </article>)}
       </div>
-      {rows.length === 0 && <p className="mt-6 rounded-2xl border border-line bg-card p-6">Nothing matches those filters yet. Try “Everyone” or clear the search.</p>}
+      {rows.length === 0 && <p className="mt-6 rounded-2xl border border-line bg-card p-6">Nothing matches that search yet. Try “Everyone” or clear the search box.</p>}
     </section>
     <section className="border-y border-line bg-paper-2/60"><div className="wrap grid gap-8 py-10 md:grid-cols-2">
       <div>
@@ -100,14 +100,14 @@ export function OpportunitiesDatabase() {
       </div>
       <div>
         <h2 className="display text-3xl">Deadline alerts</h2>
-        <p className="mt-2 text-ink-2">Pick topics, then opt in by email or browser notification. Nothing is sent unless you opt in.</p>
+        <p className="mt-2 text-ink-2">Pick what you care about, then sign up by email or turn on alerts. We will not send you anything unless you sign up.</p>
         <div className="mt-4 flex flex-wrap gap-2">{["Grants", "Student", "Women", "Entrepreneur", "Deadlines"].map(topic =>
           <button key={topic} type="button" aria-pressed={alertTopics.includes(topic)} onClick={() => toggleTopic(topic)}
             className={`min-h-11 rounded-full border px-4 py-2 text-sm font-semibold ${alertTopics.includes(topic) ? "border-ink bg-lime text-on-lime" : "border-line bg-card"}`}>{topic}</button>)}
         </div>
         <div className="mt-5"><NewsletterForm source="opportunities-alerts" /></div>
         <div className="mt-4"><PushToggle /></div>
-        <p className="mt-3 text-xs text-ink-3">Topic choices are saved on this device for now; email/push opt-in uses the existing EverydayNaira systems.</p>
+        <p className="mt-3 text-xs text-ink-3">Choose what matters to you. We will only email or alert you if you sign up.</p>
       </div>
     </div></section>
   </>;
