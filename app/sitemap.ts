@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllDocPages, getAllPosts } from "@/lib/content";
 import { TOPICS } from "@/lib/topics";
+import { LIFE, STATES } from "@/lib/places";
 import { absUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -24,6 +25,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absUrl("/help/"), lastModified: latest, changeFrequency: "weekly", priority: 0.9 },
     { url: absUrl("/compare/"), lastModified: latest, changeFrequency: "weekly", priority: 0.9 },
     { url: absUrl("/community/"), lastModified: latest, changeFrequency: "weekly", priority: 0.9 },
+    { url: absUrl("/states/"), lastModified: "2026-12-26", changeFrequency: "weekly", priority: 0.9 },
+    ...STATES.map((p) => ({ url: absUrl(`/states/${p.slug}/`), lastModified: "2026-12-26", changeFrequency: "weekly" as const, priority: 0.85 })),
+    { url: absUrl("/life/"), lastModified: "2026-12-26", changeFrequency: "weekly", priority: 0.9 },
+    ...LIFE.map((p) => ({ url: absUrl(`/life/${p.slug}/`), lastModified: "2026-12-26", changeFrequency: "weekly" as const, priority: 0.85 })),
     { url: absUrl("/tools/"), changeFrequency: "monthly", priority: 0.8 },
     ...["budget-calculator", "emergency-fund-calculator", "savings-goal-calculator", "loan-calculator", "paye-calculator"].map((slug) => ({
       url: absUrl(`/tools/${slug}/`),

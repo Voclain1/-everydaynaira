@@ -18,7 +18,8 @@ const NAV = [
   { href: "/compare/", label: "Compare" },
   { href: "/community/", label: "Community" },
   { href: "/tools/", label: "Calculators" },
-  { href: "/about-everydaynaira/", label: "About" },
+  { href: "/states/", label: "States" },
+  { href: "/life/", label: "Life" },
 ];
 
 export function Header() {

@@ -227,6 +227,16 @@ export default function Home() {
         <p className="mt-1 text-ink-2">Clear answers and real prices from people near you, checked before they show.</p></div>
         <Link prefetch={false} href="/community/" className="btn btn-primary !py-2.5 text-sm">Join in</Link>
       </div></section>
+      <section className="border-b border-line bg-paper-2/60"><div className="wrap py-10">
+        <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-2">Near you · For your stage</p>
+        <h2 className="display mt-2 text-[clamp(1.6rem,3.4vw,2.4rem)]">Money by state. Money by life stage.</h2>
+        <p className="mt-2 max-w-2xl leading-relaxed text-ink-2">Rent, transport, food, fees and deadlines — checked, plain and linked to the right guides and calculators.</p>
+        <div className="mt-6 flex flex-wrap gap-2">
+          {[["Lagos","/states/lagos/"],["Abuja","/states/abuja/"],["Rivers","/states/rivers/"],["Kano","/states/kano/"],["Student","/life/student/"],["NYSC","/life/nysc/"],["Trader","/life/trader/"],["Parent","/life/parent/"]].map(([label,href]) => (
+            <Link key={href} prefetch={false} href={href} className="flex min-h-11 items-center rounded-full border border-line bg-card px-4 py-2 text-sm font-semibold hover:border-ink">{label}</Link>
+          ))}
+        </div>
+      </div></section>
       <DailyCheckIn variant="compact" />
 
       <RecommendedForYou />
