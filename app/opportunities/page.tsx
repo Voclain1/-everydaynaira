@@ -1,3 +1,8 @@
-import type {Metadata} from "next";import {OpportunitiesStrip} from "@/components/HubSurfaces";
-export const metadata:Metadata={title:"Grants and opportunities in Nigeria",description:"Verified status, amounts, deadlines and scam checks for Nigerian grants and programmes.",alternates:{canonical:"/opportunities/"}};
-export default function Page(){return <><OpportunitiesStrip/><section className="wrap py-10"><h1 className="display text-4xl">Act before deadline.</h1><p className="mt-4 max-w-prose text-ink-2">No portal yet means do not pay anyone to apply. Always use the official channel named in the guide.</p></section></>}
+import type { Metadata } from "next";
+import { OpportunitiesDatabase } from "@/components/OpportunitiesDatabase";
+export const metadata: Metadata = {
+  title: "Grants and opportunities in Nigeria — deadlines and scam checks",
+  description: "Find Nigerian grants and programmes for you, check deadlines, spot scam messages, and sign up for deadline reminders.",
+  alternates: { canonical: "/opportunities/" },
+};
+export default function Page() { return <OpportunitiesDatabase />; }
