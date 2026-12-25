@@ -16,6 +16,7 @@ const NAV = [
   { href: "/guides/", label: "All guides" },
   { href: "/start-here/", label: "Start here" },
   { href: "/compare/", label: "Compare" },
+  { href: "/community/", label: "Community" },
   { href: "/tools/", label: "Calculators" },
   { href: "/about-everydaynaira/", label: "About" },
 ];
@@ -70,7 +71,7 @@ export function Header() {
           </span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-6 lg:flex xl:gap-8">
+        <nav aria-label="Main" className="hidden items-center gap-5 lg:flex xl:gap-7">
           <div className="relative" onMouseLeave={() => setTopics(false)}>
             <button
               type="button"
