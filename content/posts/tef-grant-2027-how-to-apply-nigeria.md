@@ -82,8 +82,6 @@ Be especially careful with:
 
 Also, do not mix TEF up with other programmes going round. The [FG women's business grant](/fg-women-business-grant-nigeria/) is a different programme for women, with its own portal and registration not open yet. [YEIDEP](/yeidep-grant-nigeria/) is a youth programme with its own rules and date confusion. And the [NERSI ₦50,000 grant](/nersi-50000-grant-nigeria/) has no application at all. A message that blends these names together is a scam wearing a familiar face.
 
-You can keep an eye on all of them, with honest status labels, on our [opportunities page](/opportunities/).
-
 ## FAQ
 
 ### When does TEF 2027 open and close?

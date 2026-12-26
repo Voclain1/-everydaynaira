@@ -82,7 +82,7 @@ Our guide on [fake job and investment scams on WhatsApp](/how-to-spot-fake-job-a
 3. **Before travel day:** check your airline's messages for any vPASS instructions for your route, especially if you are not flying from Lagos or Abuja.
 4. **At the airport:** arrive earlier than usual for your first vPASS trip. New systems always have a slow first week, and your flight will not wait.
 
-While you are planning the trip, our [Christmas travel fares guide](/christmas-travel-fares-nigeria-2026/) and the [Green Africa ₦50,000 fare guide](/green-africa-50000-fare-nigeria/) can help you think through the cost side. You can also see other deadlines worth watching on our [opportunities page](/opportunities/), and if a money problem comes up on the road, start with our [money problem helpers](/help/).
+While you are planning the trip, our [Christmas travel fares guide](/christmas-travel-fares-nigeria-2026/) and the [Green Africa ₦50,000 fare guide](/green-africa-50000-fare-nigeria/) can help you think through the cost side.
 
 ## FAQ
 
