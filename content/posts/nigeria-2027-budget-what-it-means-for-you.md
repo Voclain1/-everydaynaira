@@ -13,6 +13,8 @@ keyTakeaways: ["President Bola Tinubu is expected to present the 2027 Appropriat
 category: "budgeting"
 tags: ["Budgeting", "Explainer"]
 sources: [{publisher: "Punch", title: "Reps confirm Tinubu's Dec 29 2027 budget presentation (22 Dec 2026)", url: "https://punchng.com/reps-confirm-tinubus-dec-29-budget-presentation/"}, {publisher: "Premium Times", title: "Tinubu to present 2027 budget before National Assembly (22 Dec 2026)", url: "https://www.premiumtimesng.com/news/top-news/934291-tinubu-to-present-2027-budget-before-national-assembly.html"}]
+image: "/images/posts/nigeria-2027-budget-what-it-means-for-you.webp"
+imageAlt: "Nigerian family at home working through household costs with a notebook and calculator"
 ---
 
 On **Tuesday 29 December 2026 at 1pm**, President Bola Tinubu is expected to stand before senators and House of Representatives members together and present the **2027 budget**. You will hear a lot of big numbers that day. Some will matter to you. Many will not, at least not straight away.

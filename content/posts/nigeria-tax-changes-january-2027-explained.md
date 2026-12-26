@@ -13,6 +13,8 @@ keyTakeaways: ["Three tax orders signed on 30 November 2026 take effect on 1 Jan
 category: "income"
 tags: ["Income", "Explainer"]
 sources: [{publisher: "TheCable", title: "Nigeria's new tax orders: What changes in January (2 Dec 2026)", url: "https://www.thecable.ng/nigerias-new-tax-orders-what-changes-in-january/"}, {publisher: "Nigerian Tribune", title: "FG signs three new tax instruments ahead of January 2027 implementation (30 Nov 2026)", url: "https://tribuneonlineng.com/fg-signs-three-new-tax-instruments-ahead-of-january-2027-implementation/amp/"}]
+image: "/images/posts/nigeria-tax-changes-january-2027-explained.webp"
+imageAlt: "Nigerian shop owner checking her receipt book and calculator at the counter"
 ---
 
 Every December, the same fear starts moving from phone to phone: "Tax is going up in January, everything will cost more." This year there really are tax changes starting on **1 January 2027**, so the fear has something to feed on. But the real changes are more specific, and in some places kinder, than the rumours.
