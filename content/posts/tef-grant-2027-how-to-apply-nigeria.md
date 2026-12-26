@@ -12,6 +12,8 @@ focusKeyword: "TEF grant 2027 how to apply"
 keyTakeaways: ["The Tony Elumelu Foundation Entrepreneurship Programme opens for 2027 applications on 1 January 2027 on TEFConnect, and applying is free.", "Selected entrepreneurs get US$5,000 in non-refundable seed capital, business training and a mentor. It is not a loan and the foundation does not take a share of your business.", "You can apply if you are African, 18 or older, living in Africa, with a business idea or a business no more than five years old.", "The 2027 closing date has not been separately confirmed. In past years the window closed around 1 March, so prepare early and do not rely on a forwarded deadline."]
 category: "income"
 tags: ["Income", "Explainer"]
+image: "/images/posts/tef-grant-2027-how-to-apply-nigeria.webp"
+imageAlt: "Nigerian entrepreneur preparing her TEF grant application at her shop counter"
 sources: [{publisher: "Tony Elumelu Foundation", title: "TEF Entrepreneurship Programme (checked 26 Dec 2026)", url: "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme"}, {publisher: "TheRadar", title: "TEF 2027 opens 1 January: $5,000 grant, how to apply (22 Dec 2026)", url: "https://theradar.ng/business/tef-2027-opens-1-january-dollar5000-seed-grant-free-to-apply-and-your-id-name-must-match"}]
 ---
 
