@@ -12,6 +12,8 @@ focusKeyword: "vPASS registration Nigeria"
 keyTakeaways: ["From 1 January 2027, scheduled domestic airlines that have not joined vPASS may not board passengers. Lagos and Abuja come first, with other domestic airports to follow.", "Registration is free and you only do it once: on the vPASS app, at an airport kiosk, or with authorised airport staff.", "Nigerians need a valid NIN and a face scan. When you buy a ticket, you give the last six digits of your NIN and your date of birth.", "Do not pay anybody to register you. If someone asks for money, your bank PIN or a one-time code, walk away."]
 category: "money-safety"
 tags: ["Money Safety", "Explainer"]
+image: "/images/posts/vpass-registration-nigeria-domestic-flights.webp"
+imageAlt: "Nigerian traveller registering for vPASS on her phone in a domestic airport terminal"
 sources: [{publisher: "TravelMarketNews", title: "Nigeria V-Pass for domestic flights from 1 January 2027 (checked 25 Dec 2026)", url: "https://travelmarketnews.com/nigeria-v-pass-face-verification-domestic-flights-1-january-2027-december-2026"}, {publisher: "Tribune Online", title: "No vPASS, no boarding: how to register before your next domestic flight", url: "https://tribuneonlineng.com/no-vpass-no-boarding-how-to-register-before-your-next-domestic-flight/amp/"}]
 ---
 
