@@ -4,12 +4,12 @@ import { LIFE } from "@/lib/places";
 import { ogFor } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Money by Life Stage: Student, NYSC, Trader and Parent",
-  description: "Money help by life stage in Nigeria: student deadlines, NYSC planning, trader profit and parent school-fee planning. Checked 26 December 2026.",
+  title: "Money by Life Stage in Nigeria: Student, NYSC, Trader, Parent",
+  description: "Money by life stage in Nigeria: NELFUND and JAMB deadlines, NYSC allowance planning, trader true profit, parent school fees, worked examples and grants.",
   alternates: { canonical: "/life/" },
   ...ogFor("life", "Money by life stage in Nigeria"),
 };
 
 export default function Life() {
-  return <PlaceIndex title="Money by life stage" intro="A student, a corps member, a trader and a parent do not face the same money problems. Pick your stage and get deadlines, checklists, calculators and safe next steps in plain words." pages={LIFE} base="/life/" />;
+  return <PlaceIndex title="Money by life stage" intro="A student, a corps member, a trader and a parent do not face the same money problems or deadlines. Pick your stage for dated snapshots, worked examples, step-by-step plans, checklists, calculators and safe next steps in plain words." pages={LIFE} base="/life/" />;
 }

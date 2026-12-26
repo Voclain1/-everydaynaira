@@ -20,10 +20,23 @@ export function PlaceIndex({ title, intro, pages, base }: { title: string; intro
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink-2">{p.kind === "state" ? "Place" : "Life"}</p>
               <h2 className="display mt-2 text-3xl group-hover:underline decoration-lime-deep decoration-2 underline-offset-4">{p.name}</h2>
               <p className="mt-3 leading-relaxed text-ink-2">{p.description}</p>
+              <p className="mt-4 border-t border-line pt-4 text-sm leading-relaxed text-ink-2"><span className="font-bold text-ink">What to know now: </span>{p.now[0]}</p>
               <p className="mt-4 font-semibold">Open page →</p>
             </Link>
           ))}
         </div>
+        <section className="mt-12 grid gap-5 md:grid-cols-3">
+          {[
+            ["1. Check what is current", "Every page starts with dated notes and a snapshot table, so you can see what changed and when we last checked it."],
+            ["2. Count the full cost", "Worked examples show rent plus transport, fees plus food, or sales minus every cost, with the method you can reuse."],
+            ["3. Follow the plan", "Each page ends with a step-by-step plan, a checklist, warnings, questions people ask and links to guides and calculators."],
+          ].map(([h, b]) => (
+            <div key={h} className="rounded-xl border border-line bg-card p-6">
+              <h2 className="font-bold">{h}</h2>
+              <p className="mt-2 leading-relaxed text-ink-2">{b}</p>
+            </div>
+          ))}
+        </section>
         <aside className="mt-10 border-t-2 border-ink pt-6">
           <h2 className="font-bold">Keep going</h2>
           <p className="mt-2 max-w-[75ch] leading-relaxed text-ink-2">
@@ -50,6 +63,8 @@ export function PlaceDetail({ page, base, others }: { page: PlacePage; base: str
         url: absUrl(url),
         dateModified: "2026-12-26",
         inLanguage: "en-NG",
+        about: page.name,
+        isPartOf: { "@type": "WebSite", name: "EverydayNaira", url: absUrl("/") },
       }} />
       <JsonLd data={{
         "@context": "https://schema.org",
@@ -72,6 +87,21 @@ export function PlaceDetail({ page, base, others }: { page: PlacePage; base: str
             </ul>
           </section>
 
+          <section>
+            <h2 className="display text-[clamp(1.8rem,4vw,2.6rem)]">{page.name} snapshot: figures and dates</h2>
+            <p className="mt-3 max-w-[75ch] leading-relaxed text-ink-2">Checked {page.checked}. A snapshot is not a promise: prices and dates change, so confirm before a big payment.</p>
+            <div className="mt-6 overflow-x-auto rounded-xl border border-line">
+              <table className="w-full min-w-[34rem] text-left text-[0.95rem]">
+                <thead className="bg-paper-2"><tr><th className="p-4 font-bold">Item</th><th className="p-4 font-bold">Figure or date</th><th className="p-4 font-bold">What it means</th></tr></thead>
+                <tbody className="divide-y divide-line">
+                  {page.snapshot.map((r) => (
+                    <tr key={r.label}><th className="p-4 align-top font-semibold">{r.label}</th><td className="p-4 align-top font-bold">{r.value}</td><td className="p-4 align-top leading-relaxed text-ink-2">{r.note}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
           {page.sections.map((s) => (
             <section key={s.heading}>
               <h2 className="display text-[clamp(1.8rem,4vw,2.6rem)]">{s.heading}</h2>
@@ -81,6 +111,43 @@ export function PlaceDetail({ page, base, others }: { page: PlacePage; base: str
               </ul>
             </section>
           ))}
+
+          <section className="rounded-xl border border-line bg-card p-6 md:p-8">
+            <h2 className="display text-[clamp(1.8rem,4vw,2.6rem)]">{page.example.title}</h2>
+            <p className="mt-3 leading-relaxed text-ink-2">{page.example.intro}</p>
+            <div className="mt-6 divide-y divide-line border-y border-line">
+              {page.example.rows.map((r) => (
+                <div key={r.label} className="flex flex-wrap items-baseline justify-between gap-2 py-3">
+                  <span className="leading-relaxed">{r.label}</span><span className="font-bold">{r.amount}</span>
+                </div>
+              ))}
+            </div>
+            <p className="mt-5 leading-relaxed"><span className="font-bold">Lesson: </span>{page.example.lesson}</p>
+          </section>
+
+          <section>
+            <h2 className="display text-[clamp(1.8rem,4vw,2.6rem)]">{page.plan.title}</h2>
+            <ol className="mt-6 space-y-4">
+              {page.plan.steps.map((step, i) => (
+                <li key={step} className="flex gap-4 leading-relaxed">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink font-bold text-paper">{i + 1}</span>
+                  <span className="pt-1">{step}</span>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          <section className="rounded-xl border border-line bg-lime-wash p-6 md:p-8">
+            <h2 className="display text-3xl">Check before you pay or apply</h2>
+            <ul className="mt-5 space-y-4">
+              {page.verify.map((v) => (
+                <li key={v.label} className="leading-relaxed">
+                  <Link prefetch={false} href={v.href} className="link font-bold">{v.label}</Link>
+                  <span className="block text-ink-2">{v.note}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
 
           <section>
             <h2 className="display text-[clamp(1.8rem,4vw,2.6rem)]">Questions people ask</h2>
