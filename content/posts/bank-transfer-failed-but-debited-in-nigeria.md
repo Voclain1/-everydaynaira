@@ -2,19 +2,25 @@
 title: "Bank Transfer Failed but Money Was Deducted in Nigeria: What to Do"
 slug: "bank-transfer-failed-but-debited-in-nigeria"
 date: "2026-11-19T16:47:00+01:00"
-updated: "2026-12-25T08:00:00+01:00"
+updated: "2026-12-27T08:00:00+01:00"
 category: "banking"
 tags: ["Banking","How-to guide"]
 author: "benedict"
 reviewedBy: "benedict"
 description: "Debited for a failed Nigerian bank transfer? Check the status, gather your session ID, raise a dispute and know when to escalate."
-tagline: "The money left your account. The receiver has nothing. Here is how to find out where the transfer stands without paying twice."
+tagline: "The money left your account. The receiver has nothing. Let us work out where the transfer stands, without paying twice."
 focusKeyword: "bank transfer failed but money deducted in Nigeria"
 keyTakeaways: ["A debit alert alone does not prove the recipient was credited: confirm the status before sending again.","Collect the transaction reference, time, amount, sender bank and receiving bank before opening a dispute.","NIBSS says failed transfers are generally expected to reverse immediately or within 24 hours, but investigation and exceptions can take longer.","Complain to your sending bank first and request a tracking number; escalate an unresolved complaint through the CBN process.","Never pay a stranger or share an OTP to 'release' a reversal."]
-sources: ["nibss-payment-failure","nibss-nip","cbn-complaints-page","cbn-consumer-protection-regs","cbn-how-to-complain","technext-nibss-downtime-2026-12-16","paystack-delayed-transfers-2026-12-16", {publisher: "NaijaSabi", title: "Are banks open on 28 December and 1 January? Nigeria holiday hours (24 Dec 2026)", url: "https://naijasabi.com.ng/are-banks-open-on-28-december-and-1-january-nigeria-holiday-hours/"}, {publisher: "NaijaFrontierNews", title: "Christmas: Nigerian banks announce early closures, customers given fresh banking advisory (24 Dec 2026)", url: "https://naijafrontiernews.com/2026/12/24/christmas-nigerian-banks-announce-early-closures-customers-given-fresh-banking-advisory/"}]
+sources: ["nibss-payment-failure","nibss-nip","cbn-complaints-page","cbn-consumer-protection-regs","cbn-how-to-complain","technext-nibss-downtime-2026-12-16","paystack-delayed-transfers-2026-12-16", {publisher: "NaijaSabi", title: "Are banks open on 28 December and 1 January? Nigeria holiday hours (24 Dec 2026)", url: "https://naijasabi.com.ng/are-banks-open-on-28-december-and-1-january-nigeria-holiday-hours/"}, {publisher: "NaijaFrontierNews", title: "Christmas: Nigerian banks announce early closures, customers given fresh banking advisory (24 Dec 2026)", url: "https://naijafrontiernews.com/2026/12/24/christmas-nigerian-banks-announce-early-closures-customers-given-fresh-banking-advisory/"}, {publisher: "Paystack", title: "Nigerian-issued card payments degraded, 26 Dec 2026 (resolved 15:10 WAT)", url: "https://status.paystack.com/cmy4frrcr007913mkg9cyx030"}]
 image: "/images/posts/bank-transfer-failed-but-debited-in-nigeria.webp"
 imageAlt: "A person in a Lagos home checking a bank transfer status on a phone"
 ---
+
+> **Update — Sunday 27 December 2026: card payments failed three times over Christmas. Please do not pay again yet.** Paystack says Nigerian-issued card payments ran into trouble on **Christmas Day, Friday 25 December, from about 10:48am to 11:19am**, then Verve payments were down that evening from about **6:57pm to 9:16pm**. It happened again on **Boxing Day, Saturday 26 December, from about 2:09pm to 3:10pm**, and Paystack says that last one is now resolved. If your card was declined but money still left your account in any of those windows, keep your **receipt, reference and the exact time**, screenshot the debit, and check your statement before trying again. Paying a second time is how one failed payment becomes two debits. An automatic reversal may still come on its own. If your case needs a person to sort it out, banks are shut on **Monday 28 December**, so that part waits until **Tuesday 29 December**. Start with the shop or website you paid, then your bank, and keep the reference for both. Nobody needs your PIN, password or one-time code to return your money.
+>
+> One honest note: posts online have named some banks as fully down over Christmas. We have not seen those banks confirm that themselves, so please treat those claims with care and go by what your own statement shows.
+
+![Paystack card failures over Christmas 2026: Nigerian-issued card payments failed on 25 December from about 10:48am to 11:19am, Verve payments were down that evening from about 6:57pm to 9:16pm, and card payments failed again on 26 December from about 2:09pm to 3:10pm before recovering. If you were debited, keep your receipt and reference, check your statement, and do not pay again yet. Cases needing manual help wait until banks reopen on Tuesday 29 December.](/images/posts/paystack-card-failures-dec27.svg)
 
 > **Update — Friday 25 December 2026: banks shut today, Monday and New Year's Day — disputes wait to Tuesday 29 December.** Branches are closed **Friday 25 December, Monday 28 December 2026 and Friday 1 January 2027** for the public holidays; apps, USSD, ATMs and POS keep running. If you were debited for a failed transfer, an automatic reversal may still come, but a dispute needing manual reconciliation will not be handled by back-office staff until **Tuesday 29 December** (reported practice, not a CBN circular). Cheques lodged 24 December clear no earlier than 29 December. Today, keep your **receipt and session ID**, screenshot the debit, log the complaint in your app now, and **do not pay again** until you know where the first debit stands. Nobody needs your PIN or OTP to reverse your money.
 
