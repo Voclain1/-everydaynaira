@@ -342,5 +342,13 @@
   "osun-transport-registration-nigeria": {
     "scene": "Nigerian okada and keke operators enrolling with a phone at a motor park office in Osun State, yellow minibuses behind, natural light, no readable text",
     "alt": "Transport operator enrolling with his phone at a Nigerian motor park"
+  },
+  "vpass-registration-nigeria-domestic-flights": {
+    "scene": "Nigerian traveller in a domestic airport terminal registering her face on her phone near check-in counters, suitcase beside her, other travellers soft in background, morning light, screens blurred, no readable text or logos",
+    "alt": "Nigerian traveller registering for vPASS on her phone in a domestic airport terminal"
+  },
+  "tef-grant-2027-how-to-apply-nigeria": {
+    "scene": "Nigerian entrepreneur at her small shop counter preparing a grant application on a laptop beside a notebook of business figures, goods on shelves behind, natural window light, screens and paperwork blurred, no readable text or logos",
+    "alt": "Nigerian entrepreneur preparing her TEF grant application at her shop counter"
   }
 }
