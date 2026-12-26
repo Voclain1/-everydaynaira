@@ -39,6 +39,8 @@ export function Footer() {
             { href: "/guides/", label: "All guides" },
             { href: "/tools/", label: "Calculators" },
             { href: "/community/", label: "Community" },
+            { href: "/states/", label: "Money by state" },
+            { href: "/life/", label: "Money by life stage" },
             { href: "/help/", label: "Money problem? Start here" },
             { href: "/feed.xml", label: "RSS feed" },
           ]}
