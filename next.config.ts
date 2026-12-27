@@ -95,6 +95,16 @@ const nextConfig: NextConfig = {
         (source) => ({ source, headers: noStore }),
       ),
       {
+        // Today Board figures are public and identical for every reader,
+        // so this one API route is CDN-cached for an hour (the official
+        // dollar refreshes itself from CBN behind it). Comes after the
+        // /api/:path* no-store rule so it wins for this route only.
+        source: "/api/today-board/",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400" },
+        ],
+      },
+      {
         source: "/:path*",
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },
