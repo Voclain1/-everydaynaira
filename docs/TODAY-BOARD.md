@@ -25,19 +25,23 @@ figure in `lib/hub.ts` with its date showing, and its stale date then
 flags the card for a person to check. The stale window for a live rate
 is the trading day plus four days, which covers a long weekend.
 
-The parallel dollar is wired to Monierate
-(`api.monierate.com/core/rates/latest.json?market=parallel`) and turns
-on when `MONIERATE_API_KEY` is set in the Vercel server environment —
-the key must never be public or shared in chat. Monierate's figure is
-a P2P/fintech aggregate across tracked platforms, not a cash street
-quote (checked 27 Dec: ₦1,479.25 vs cash buy about ₦1,495), so the
-card labels it "P2P/fintech aggregate" and only publishes it when it
-sits within ₦15 of the last verified street range, is under six hours
-old, and passes sanity checks. Any failure keeps the verified range
-with its date. Cost: first 100 requests free in total, then
-$0.01/request; hourly cache is about 720 requests a month, roughly
-$6.20/month after the free requests. Confirm public-display terms
-with Monierate in writing before relying on it.
+The parallel dollar refreshes itself from coinpay's free open data
+(`coinpay.hk/p2p/ngn.md`, CC BY 4.0, no key and no subscription —
+Voclain ruled out paid feeds on 27 Dec). Coinpay samples public OKX
+P2P USDT/NGN offers every 30 minutes and publishes the median price
+per side; the card shows that buy/sell median range, cached hourly,
+with coinpay credited as the source. It is a P2P/fintech rate, not a
+cash street quote (checked 27 Dec 19:00 UTC: ₦1,478–₦1,480 vs cash
+buy about ₦1,495, sell ₦1,500–₦1,510), so the card labels it
+"P2P/fintech rate" and warns cash sellers may quote higher. It only
+publishes when the sample is under two hours old, the two medians sit
+within ₦60 of each other, and the midpoint is within ₦40 of the last
+verified street range in `lib/hub.ts`. Any failure keeps the verified
+range with its date, and the stale flag then prompts a person.
+Alternatives checked and set aside 27 Dec: Monierate and AbokiFX are
+paid; Mansa's free tier has conflicting public-display terms; Quidax's
+public ticker is free with no key but its terms bar reselling market
+data, so it is not displayed; Binance has no NGN P2P market.
 
 ## What a person checks, and how often
 
@@ -51,7 +55,7 @@ day, board and linked guide together, in `lib/hub.ts` (value, note,
 | Figure | Check | Stale rule |
 | --- | --- | --- |
 | Dollar — official | Automatic from CBN; scan confirms it moved on trading days | Trading day + 4 days |
-| Dollar — parallel | Automatic from Monierate when key set (P2P aggregate, ₦15 agreement guard); scans still verify the cash street range both times daily | 1 day |
+| Dollar — parallel | Automatic from coinpay open data (OKX P2P medians, ₦40 agreement guard vs verified street range); scans still verify the cash street range both times daily and update the fallback in `lib/hub.ts` | 1 day |
 | Treasury bill | Auction days (usually Wednesdays) | Next expected auction day |
 | Cooking gas | Weekly, plus whenever depot prices move; always a range, place named in the guide | 7 days |
 | Train fares | Event-driven; expiry date | Discount end date |

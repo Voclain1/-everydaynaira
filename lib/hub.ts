@@ -18,7 +18,7 @@ export type TodayBoardItem = {
    * instead of presenting an old price as today's price.
    */
   staleAfter: string;
-  /** True when the value refreshes itself (official dollar, from CBN). */
+  /** True when the value refreshes itself (the two dollar rates). */
   auto?: boolean;
 };
 
@@ -27,9 +27,12 @@ export const TODAY_BOARD_CHECKED = "2026-12-27";
 
 /**
  * Board figures. The official dollar refreshes itself from the Central
- * Bank of Nigeria (see lib/today-board-server.ts); the value below is
- * the last verified figure, used whenever that fetch cannot be trusted.
- * Every other figure is checked in the twice-daily news scans — see
+ * Bank of Nigeria and the parallel dollar from coinpay's free open
+ * data (see lib/today-board-server.ts); the values below are the last
+ * verified figures, used whenever a fetch cannot be trusted. The
+ * parallel value below is the cash street range the scans verify, and
+ * the live P2P rate must sit near it before it may show. Every other
+ * figure is checked in the twice-daily news scans — see
  * docs/TODAY-BOARD.md for sources, cadence and the stale rules.
  */
 export const TODAY_BOARD: TodayBoardItem[] = [
@@ -49,15 +52,15 @@ export const TODAY_BOARD: TodayBoardItem[] = [
   {
     id: "dollar-parallel",
     label: "Dollar — parallel",
-    value: "₦1,490–₦1,510",
-    note: "Quotes vary by seller, 26 Dec · check before you pay",
+    value: "₦1,492–₦1,510",
+    note: "Cash quotes vary by seller, 27 Dec · check before you pay",
     href: "/dollar-rate-nigeria-official-vs-parallel/",
-    asOf: "2026-12-26",
+    asOf: "2026-12-27",
     checkedAt: "2026-12-27",
-    sourceName: "Prima News parallel-market quotes, 26 Dec",
+    sourceName: "Gatekeepers News parallel-market quotes, 27 Dec",
     sourceUrl:
-      "https://primanews.org/parallel-market-dollar-to-naira-exchange-rate-today-saturday-december-26-2026/",
-    staleAfter: "2026-12-27",
+      "https://gatekeepersnews.com/2026/12/27/daily-market-update-exchange-rates-and-commodity-prices-for-december-27-2026/",
+    staleAfter: "2026-12-28",
   },
   {
     id: "treasury-bill",

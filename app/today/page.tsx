@@ -28,9 +28,11 @@ export default async function Page() {
           to trust, its card says we are checking for a fresh one instead of
           passing the old price off as today&apos;s. The official dollar rate
           updates itself from the Central Bank of Nigeria on every trading
-          day, and the parallel rate updates itself from Monierate when it
-          agrees with the street range we verified; the other figures are
-          checked by a person twice a day.
+          day. The parallel rate updates itself from public online dollar
+          offers, and it only shows when it sits close to the street range
+          we verified — cash sellers can quote a little higher, so confirm
+          before you pay. The other figures are checked by a person twice
+          a day.
         </p>
 
         <h2 className="display mt-10 text-2xl">Where each figure comes from</h2>

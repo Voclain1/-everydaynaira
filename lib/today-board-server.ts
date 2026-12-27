@@ -17,14 +17,16 @@ import {
  * last verified figure in lib/hub.ts, with its own date showing.
  * Nothing here ever invents a figure.
  *
- * The parallel dollar can refresh itself from Monierate when
- * MONIERATE_API_KEY is set in the server environment (never public).
- * Monierate's parallel figure is a P2P/fintech aggregate, not a cash
- * street quote, so it is labelled that way and only published when it
- * sits within ₦15 of the last verified street range; otherwise the
- * verified range stays and its stale date flags it for a person.
- * The other figures are checked by a person in the twice-daily news
- * scans. See docs/TODAY-BOARD.md.
+ * The parallel dollar refreshes itself from coinpay's free open data
+ * (CC BY 4.0, no key, no subscription): the median of up to 10 public
+ * OKX P2P USDT/NGN offers per side, sampled every 30 minutes. That is
+ * a P2P/fintech rate, not a cash street quote — cash sellers usually
+ * quote a little higher — so the card labels it that way. It is only
+ * published when the sample is fresh and sits within ₦40 of the last
+ * verified street range in lib/hub.ts; otherwise the verified range
+ * stays and its stale date flags it for a person. The other figures
+ * are checked by a person in the twice-daily news scans.
+ * See docs/TODAY-BOARD.md.
  */
 
 const CBN_RATES_URL = "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html";
@@ -107,43 +109,53 @@ async function fetchOfficialDollar(): Promise<OfficialDollar | null> {
   }
 }
 
-const MONIERATE_URL =
-  "https://api.monierate.com/core/rates/latest.json?base=USD&quote=NGN&market=parallel";
+const COINPAY_NGN_URL = "https://coinpay.hk/p2p/ngn.md";
 
-export type ParallelDollar = { rate: number; asOf: string };
+export type ParallelDollar = { low: number; high: number; asOf: string };
 
-/** Parse + validate a Monierate latest-rate response. Null if unusable. */
-export function parseMonierateParallel(json: unknown, today: string): ParallelDollar | null {
-  if (!json || typeof json !== "object") return null;
-  const data = (json as { status?: unknown; data?: unknown }).data;
-  if ((json as { status?: unknown }).status !== "success") return null;
-  if (!data || typeof data !== "object") return null;
-  const d = data as { timestamp?: unknown; base?: unknown; market?: unknown; rates?: unknown };
-  if (d.base !== "USD" || d.market !== "parallel") return null;
-  const rate = typeof d.rates === "number" ? d.rates : (d.rates as { NGN?: unknown })?.NGN;
-  if (typeof rate !== "number" || !Number.isFinite(rate) || rate < 800 || rate > 2500) return null;
-  if (typeof d.timestamp !== "number") return null;
-  const when = new Date(d.timestamp);
+/**
+ * Parse + validate coinpay's USDT/NGN snapshot. The page carries a
+ * "Sampled at YYYY-MM-DD HH:MM UTC" line and a table with the median
+ * OKX P2P price for buying and for selling USDT. Null if unusable.
+ */
+export function parseCoinpayParallel(markdown: string, today: string): ParallelDollar | null {
+  const sampled = /Sampled at (\d{4}-\d{2}-\d{2}) (\d{2}):(\d{2}) UTC/.exec(markdown);
+  if (!sampled) return null;
+  const when = new Date(`${sampled[1]}T${sampled[2]}:${sampled[3]}:00Z`);
   if (Number.isNaN(when.getTime())) return null;
-  // Freshness: not from the future, not older than six hours.
+  // Freshness: samples land every 30 minutes; allow two hours for the
+  // hourly cache, and reject anything future-dated.
   const ageMs = Date.now() - when.getTime();
-  if (ageMs < -5 * 60_000 || ageMs > 6 * 3600_000) return null;
+  if (ageMs < -5 * 60_000 || ageMs > 2 * 3600_000) return null;
   const asOf = lagosToday(when);
   if (asOf > today) return null;
-  return { rate, asOf };
+
+  const median = (side: "Buy" | "Sell"): number | null => {
+    const row = new RegExp(
+      `\\|\\s*OKX P2P\\s*\\|\\s*${side} USDT\\s*\\|\\s*([\\d,]+(?:\\.\\d+)?)\\s*\\|`,
+    ).exec(markdown);
+    if (!row) return null;
+    const value = Number(row[1].replace(/,/g, ""));
+    return Number.isFinite(value) && value >= 800 && value <= 2500 ? value : null;
+  };
+  const buy = median("Buy");
+  const sell = median("Sell");
+  if (buy === null || sell === null) return null;
+  // A sane P2P book has the two medians close together.
+  if (Math.abs(buy - sell) > 60) return null;
+  return { low: Math.min(buy, sell), high: Math.max(buy, sell), asOf };
 }
 
 async function fetchParallelDollar(today: string): Promise<ParallelDollar | null> {
-  const key = process.env.MONIERATE_API_KEY;
-  if (!key) return null; // Not configured yet: verified range stays.
   try {
-    const res = await fetch(MONIERATE_URL, {
+    const res = await fetch(COINPAY_NGN_URL, {
+      // One fetch an hour at most, as coinpay asks readers to cache.
       next: { revalidate: 3600 },
-      headers: { api_key: key },
+      headers: { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" },
       signal: AbortSignal.timeout(5000),
     });
     if (!res.ok) return null;
-    return parseMonierateParallel(await res.json(), today);
+    return parseCoinpayParallel(await res.text(), today);
   } catch {
     return null;
   }
@@ -164,7 +176,7 @@ export type TodayBoardPayload = {
   checkedAt: string;
   /** "live" when the official dollar came from CBN just now. */
   official: "live" | "fallback";
-  /** "live" when Monierate parallel passed every guard; else fallback. */
+  /** "live" when the coinpay parallel sample passed every guard. */
   parallel: "live" | "fallback";
   items: TodayBoardItem[];
 };
@@ -200,17 +212,24 @@ export async function getTodayBoard(): Promise<TodayBoardPayload> {
   let parallel: TodayBoardPayload["parallel"] = "fallback";
   const liveParallel = await fetchParallelDollar(today);
   if (parallelItem && liveParallel) {
-    const distance = rangeDistance(liveParallel.rate, parallelItem.value);
-    // Publish only when the P2P aggregate agrees with the verified
-    // street range. A bigger gap means the two markets have split or
-    // a figure is wrong — keep the verified range, stale flag intact.
-    if (distance !== null && distance <= 15) {
-      parallelItem.value = formatNaira(liveParallel.rate).replace(/\.00$/, "");
+    const mid = (liveParallel.low + liveParallel.high) / 2;
+    const distance = rangeDistance(mid, parallelItem.value);
+    // Publish only when the P2P rate sits near the verified street
+    // range (cash usually quotes a little higher, hence ₦40 of room).
+    // A bigger gap means the markets have split or a figure is wrong —
+    // keep the verified range, stale flag intact.
+    if (distance !== null && distance <= 40) {
+      const whole = (n: number) =>
+        `₦${Math.round(n).toLocaleString("en-NG")}`;
+      parallelItem.value =
+        Math.round(liveParallel.low) === Math.round(liveParallel.high)
+          ? whole(liveParallel.low)
+          : `${whole(liveParallel.low)}–${whole(liveParallel.high)}`;
       parallelItem.asOf = liveParallel.asOf;
       parallelItem.checkedAt = today;
-      parallelItem.note = `P2P/fintech aggregate, ${boardDate(liveParallel.asOf)} · cash sellers may differ`;
-      parallelItem.sourceName = "Monierate parallel market";
-      parallelItem.sourceUrl = "https://monierate.com/converter/usd-to-ngn";
+      parallelItem.note = `P2P/fintech rate, ${boardDate(liveParallel.asOf)} · cash sellers may quote higher`;
+      parallelItem.sourceName = "coinpay OKX P2P medians (CC BY 4.0)";
+      parallelItem.sourceUrl = "https://coinpay.hk/en/p2p/ngn";
       parallelItem.staleAfter = addDays(liveParallel.asOf, 1);
       parallelItem.auto = true;
       parallel = "live";
