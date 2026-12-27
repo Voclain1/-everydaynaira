@@ -25,6 +25,20 @@ figure in `lib/hub.ts` with its date showing, and its stale date then
 flags the card for a person to check. The stale window for a live rate
 is the trading day plus four days, which covers a long weekend.
 
+The parallel dollar is wired to Monierate
+(`api.monierate.com/core/rates/latest.json?market=parallel`) and turns
+on when `MONIERATE_API_KEY` is set in the Vercel server environment —
+the key must never be public or shared in chat. Monierate's figure is
+a P2P/fintech aggregate across tracked platforms, not a cash street
+quote (checked 27 Dec: ₦1,479.25 vs cash buy about ₦1,495), so the
+card labels it "P2P/fintech aggregate" and only publishes it when it
+sits within ₦15 of the last verified street range, is under six hours
+old, and passes sanity checks. Any failure keeps the verified range
+with its date. Cost: first 100 requests free in total, then
+$0.01/request; hourly cache is about 720 requests a month, roughly
+$6.20/month after the free requests. Confirm public-display terms
+with Monierate in writing before relying on it.
+
 ## What a person checks, and how often
 
 The other figures are checked in the twice-daily news scans (morning
@@ -37,7 +51,7 @@ day, board and linked guide together, in `lib/hub.ts` (value, note,
 | Figure | Check | Stale rule |
 | --- | --- | --- |
 | Dollar — official | Automatic from CBN; scan confirms it moved on trading days | Trading day + 4 days |
-| Dollar — parallel | Both scans; dated range from two independent quotes; widen the range when quotes conflict | 1 day |
+| Dollar — parallel | Automatic from Monierate when key set (P2P aggregate, ₦15 agreement guard); scans still verify the cash street range both times daily | 1 day |
 | Treasury bill | Auction days (usually Wednesdays) | Next expected auction day |
 | Cooking gas | Weekly, plus whenever depot prices move; always a range, place named in the guide | 7 days |
 | Train fares | Event-driven; expiry date | Discount end date |

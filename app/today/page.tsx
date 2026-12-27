@@ -28,7 +28,9 @@ export default async function Page() {
           to trust, its card says we are checking for a fresh one instead of
           passing the old price off as today&apos;s. The official dollar rate
           updates itself from the Central Bank of Nigeria on every trading
-          day; the other figures are checked by a person twice a day.
+          day, and the parallel rate updates itself from Monierate when it
+          agrees with the street range we verified; the other figures are
+          checked by a person twice a day.
         </p>
 
         <h2 className="display mt-10 text-2xl">Where each figure comes from</h2>
@@ -78,7 +80,7 @@ export default async function Page() {
                       )}
                       {x.auto ? (
                         <span className="block text-xs text-ink-2">
-                          Updates itself on trading days
+                          Updates itself; checked against our verified figure
                         </span>
                       ) : null}
                     </td>

@@ -17,9 +17,14 @@ import {
  * last verified figure in lib/hub.ts, with its own date showing.
  * Nothing here ever invents a figure.
  *
- * The other five figures are checked by a person in the twice-daily
- * news scans; their stale dates make the card say "checking" rather
- * than pass an old price off as current. See docs/TODAY-BOARD.md.
+ * The parallel dollar can refresh itself from Monierate when
+ * MONIERATE_API_KEY is set in the server environment (never public).
+ * Monierate's parallel figure is a P2P/fintech aggregate, not a cash
+ * street quote, so it is labelled that way and only published when it
+ * sits within ₦15 of the last verified street range; otherwise the
+ * verified range stays and its stale date flags it for a person.
+ * The other figures are checked by a person in the twice-daily news
+ * scans. See docs/TODAY-BOARD.md.
  */
 
 const CBN_RATES_URL = "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html";
@@ -102,11 +107,65 @@ async function fetchOfficialDollar(): Promise<OfficialDollar | null> {
   }
 }
 
+const MONIERATE_URL =
+  "https://api.monierate.com/core/rates/latest.json?base=USD&quote=NGN&market=parallel";
+
+export type ParallelDollar = { rate: number; asOf: string };
+
+/** Parse + validate a Monierate latest-rate response. Null if unusable. */
+export function parseMonierateParallel(json: unknown, today: string): ParallelDollar | null {
+  if (!json || typeof json !== "object") return null;
+  const data = (json as { status?: unknown; data?: unknown }).data;
+  if ((json as { status?: unknown }).status !== "success") return null;
+  if (!data || typeof data !== "object") return null;
+  const d = data as { timestamp?: unknown; base?: unknown; market?: unknown; rates?: unknown };
+  if (d.base !== "USD" || d.market !== "parallel") return null;
+  const rate = typeof d.rates === "number" ? d.rates : (d.rates as { NGN?: unknown })?.NGN;
+  if (typeof rate !== "number" || !Number.isFinite(rate) || rate < 800 || rate > 2500) return null;
+  if (typeof d.timestamp !== "number") return null;
+  const when = new Date(d.timestamp);
+  if (Number.isNaN(when.getTime())) return null;
+  // Freshness: not from the future, not older than six hours.
+  const ageMs = Date.now() - when.getTime();
+  if (ageMs < -5 * 60_000 || ageMs > 6 * 3600_000) return null;
+  const asOf = lagosToday(when);
+  if (asOf > today) return null;
+  return { rate, asOf };
+}
+
+async function fetchParallelDollar(today: string): Promise<ParallelDollar | null> {
+  const key = process.env.MONIERATE_API_KEY;
+  if (!key) return null; // Not configured yet: verified range stays.
+  try {
+    const res = await fetch(MONIERATE_URL, {
+      next: { revalidate: 3600 },
+      headers: { api_key: key },
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!res.ok) return null;
+    return parseMonierateParallel(await res.json(), today);
+  } catch {
+    return null;
+  }
+}
+
+/** Distance from a rate to the verified street range in lib/hub.ts. */
+export function rangeDistance(rate: number, value: string): number | null {
+  const nums = value.match(/[\d,]+(?:\.\d+)?/g)?.map((x) => Number(x.replace(/,/g, "")));
+  if (!nums || nums.length === 0 || nums.some((n) => !Number.isFinite(n))) return null;
+  const lo = Math.min(...nums);
+  const hi = Math.max(...nums);
+  if (rate >= lo && rate <= hi) return 0;
+  return Math.min(Math.abs(rate - lo), Math.abs(rate - hi));
+}
+
 export type TodayBoardPayload = {
   /** Lagos date the board was last checked by a person. */
   checkedAt: string;
   /** "live" when the official dollar came from CBN just now. */
   official: "live" | "fallback";
+  /** "live" when Monierate parallel passed every guard; else fallback. */
+  parallel: "live" | "fallback";
   items: TodayBoardItem[];
 };
 
@@ -137,5 +196,26 @@ export async function getTodayBoard(): Promise<TodayBoardPayload> {
     official = "live";
   }
 
-  return { checkedAt: TODAY_BOARD_CHECKED, official, items };
+  const parallelItem = items.find((x) => x.id === "dollar-parallel");
+  let parallel: TodayBoardPayload["parallel"] = "fallback";
+  const liveParallel = await fetchParallelDollar(today);
+  if (parallelItem && liveParallel) {
+    const distance = rangeDistance(liveParallel.rate, parallelItem.value);
+    // Publish only when the P2P aggregate agrees with the verified
+    // street range. A bigger gap means the two markets have split or
+    // a figure is wrong — keep the verified range, stale flag intact.
+    if (distance !== null && distance <= 15) {
+      parallelItem.value = formatNaira(liveParallel.rate).replace(/\.00$/, "");
+      parallelItem.asOf = liveParallel.asOf;
+      parallelItem.checkedAt = today;
+      parallelItem.note = `P2P/fintech aggregate, ${boardDate(liveParallel.asOf)} · cash sellers may differ`;
+      parallelItem.sourceName = "Monierate parallel market";
+      parallelItem.sourceUrl = "https://monierate.com/converter/usd-to-ngn";
+      parallelItem.staleAfter = addDays(liveParallel.asOf, 1);
+      parallelItem.auto = true;
+      parallel = "live";
+    }
+  }
+
+  return { checkedAt: TODAY_BOARD_CHECKED, official, parallel, items };
 }
