@@ -1,13 +1,170 @@
 import { OPPORTUNITY_DATABASE } from "@/lib/opportunities";
-export const TODAY_BOARD=[
- {label:"Dollar — official",value:"₦1,396.50",note:"NFEM close, 24 Dec",href:"/dollar-rate-nigeria-official-vs-parallel/"},
- {label:"Dollar — parallel",value:"₦1,474–₦1,510",note:"Quotes conflict; check before you pay",href:"/dollar-rate-nigeria-official-vs-parallel/"},
- {label:"Treasury bill",value:"17.72%",note:"364-day stop rate, 23 Dec auction",href:"/treasury-bills-in-nigeria-explained/"},
- {label:"Cooking gas",value:"₦1,800–₦2,000/kg",note:"Retail range reported 25 Dec",href:"/cooking-gas-price-nigeria/"},
- {label:"Train fares",value:"50% off",note:"Five routes, to 18 Jan 2027",href:"/christmas-travel-cost-nigeria-2026/"},
- {label:"Minimum wage",value:"₦70,000",note:"₦250,000 claim unverified",href:"/minimum-wage-nigeria-new-wage-or-demand/"},
+
+export type TodayBoardItem = {
+  id: string;
+  label: string;
+  value: string;
+  note: string;
+  href: string;
+  /** Date the figure itself is from (YYYY-MM-DD, Africa/Lagos). */
+  asOf: string;
+  /** Date we last checked this figure (YYYY-MM-DD, Africa/Lagos). */
+  checkedAt: string;
+  sourceName: string;
+  sourceUrl: string;
+  /**
+   * Last date (YYYY-MM-DD, Africa/Lagos) this figure may be shown as
+   * current. After it, the card says we are checking for a fresh figure
+   * instead of presenting an old price as today's price.
+   */
+  staleAfter: string;
+  /** True when the value refreshes itself (official dollar, from CBN). */
+  auto?: boolean;
+};
+
+/** Last day the whole board was checked by a person. */
+export const TODAY_BOARD_CHECKED = "2026-12-27";
+
+/**
+ * Board figures. The official dollar refreshes itself from the Central
+ * Bank of Nigeria (see lib/today-board-server.ts); the value below is
+ * the last verified figure, used whenever that fetch cannot be trusted.
+ * Every other figure is checked in the twice-daily news scans — see
+ * docs/TODAY-BOARD.md for sources, cadence and the stale rules.
+ */
+export const TODAY_BOARD: TodayBoardItem[] = [
+  {
+    id: "dollar-official",
+    label: "Dollar — official",
+    value: "₦1,396.50",
+    note: "NFEM close, 24 Dec · markets reopen 29 Dec",
+    href: "/dollar-rate-nigeria-official-vs-parallel/",
+    asOf: "2026-12-24",
+    checkedAt: "2026-12-27",
+    sourceName: "Central Bank of Nigeria",
+    sourceUrl: "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html",
+    staleAfter: "2026-12-29",
+    auto: true,
+  },
+  {
+    id: "dollar-parallel",
+    label: "Dollar — parallel",
+    value: "₦1,490–₦1,510",
+    note: "Quotes vary by seller, 26 Dec · check before you pay",
+    href: "/dollar-rate-nigeria-official-vs-parallel/",
+    asOf: "2026-12-26",
+    checkedAt: "2026-12-27",
+    sourceName: "Prima News parallel-market quotes, 26 Dec",
+    sourceUrl:
+      "https://primanews.org/parallel-market-dollar-to-naira-exchange-rate-today-saturday-december-26-2026/",
+    staleAfter: "2026-12-27",
+  },
+  {
+    id: "treasury-bill",
+    label: "Treasury bill",
+    value: "17.72%",
+    note: "364-day stop rate, 23 Dec auction",
+    href: "/treasury-bills-in-nigeria-explained/",
+    asOf: "2026-12-23",
+    checkedAt: "2026-12-27",
+    sourceName: "CBN auction results reported 25 Dec",
+    sourceUrl:
+      "https://www.thistimes.com.ng/2026/12/25/cbn-raises-n6-61-trillion-from-treasury-bills-in-december-more-than-triple-novembers-allotment/",
+    staleAfter: "2026-12-30",
+  },
+  {
+    id: "cooking-gas",
+    label: "Cooking gas",
+    value: "₦1,500–₦2,000/kg",
+    note: "Retail reports vary by place, 26 Dec",
+    href: "/cooking-gas-price-nigeria/",
+    asOf: "2026-12-26",
+    checkedAt: "2026-12-27",
+    sourceName: "TheCapital and EnergyXchange retail reports, 26 Dec",
+    sourceUrl:
+      "https://thecapital.ng/christmas-marketers-release-fresh-cooking-gas-prices-nationwide/",
+    staleAfter: "2027-01-02",
+  },
+  {
+    id: "train-fares",
+    label: "Train fares",
+    value: "50% off",
+    note: "Five routes, to 18 Jan 2027",
+    href: "/christmas-travel-cost-nigeria-2026/",
+    asOf: "2026-12-17",
+    checkedAt: "2026-12-27",
+    sourceName: "Nigerian Railway Corporation",
+    sourceUrl:
+      "https://nrc.gov.ng/2026/12/12/nrc-announces-50-discount-on-yuletide-train-ride-from-december-17-to-january-18/",
+    staleAfter: "2027-01-18",
+  },
+  {
+    id: "minimum-wage",
+    label: "Minimum wage",
+    value: "₦70,000",
+    note: "₦250,000 claim still unverified",
+    href: "/minimum-wage-nigeria-new-wage-or-demand/",
+    asOf: "2026-12-26",
+    checkedAt: "2026-12-27",
+    sourceName: "EverydayNaira wage check, 26 Dec",
+    sourceUrl: "/minimum-wage-nigeria-new-wage-or-demand/",
+    staleAfter: "2027-01-03",
+  },
 ];
-export const OPPORTUNITIES=OPPORTUNITY_DATABASE.slice(0,4).map(x=>({
- title:x.title,type:x.type,status:x.status==="Opens soon"?"Opens 1 Jan 2027":x.status,
- amount:x.amount,deadline:x.deadlineLabel,href:x.href,note:x.scamCheck,
+
+const MONTHS = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
+
+/** "2026-12-27" -> "27 Dec". Returns the input unchanged if unparsable. */
+export function boardDate(iso: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  if (!m) return iso;
+  const month = MONTHS[Number(m[2]) - 1];
+  if (!month) return iso;
+  return `${Number(m[3])} ${month}`;
+}
+
+/** Today's date in Lagos as YYYY-MM-DD. */
+export function lagosToday(now: Date = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Africa/Lagos",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);
+}
+
+export function isStale(item: TodayBoardItem, today: string = lagosToday()): boolean {
+  return today > item.staleAfter;
+}
+
+/**
+ * What a card shows. A figure past its stale date is never presented as
+ * current: the card says we are checking, and keeps the last figure
+ * clearly labelled with its own date.
+ */
+export function boardDisplay(
+  item: TodayBoardItem,
+  today: string = lagosToday(),
+): { value: string; note: string; stale: boolean } {
+  if (!isStale(item, today)) {
+    return { value: item.value, note: item.note, stale: false };
+  }
+  return {
+    value: "Checking…",
+    note: `Last figure ${item.value} on ${boardDate(item.asOf)} — checking for a fresh one`,
+    stale: true,
+  };
+}
+
+export const OPPORTUNITIES = OPPORTUNITY_DATABASE.slice(0, 4).map((x) => ({
+  title: x.title,
+  type: x.type,
+  status: x.status === "Opens soon" ? "Opens 1 Jan 2027" : x.status,
+  amount: x.amount,
+  deadline: x.deadlineLabel,
+  href: x.href,
+  note: x.scamCheck,
 }));

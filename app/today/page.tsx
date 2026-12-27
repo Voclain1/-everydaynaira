@@ -1,3 +1,99 @@
-import type {Metadata} from "next";import {TodayBoard} from "@/components/HubSurfaces";
-export const metadata:Metadata={title:"Today Board — prices and rates in Nigeria",description:"Dollar, petrol, cooking gas, treasury bills and transport figures, dated and explained simply.",alternates:{canonical:"/today/"}};
-export default function Page(){return <><TodayBoard/><section className="wrap py-10"><h1 className="display text-4xl">How to use this board</h1><p className="mt-4 max-w-prose text-ink-2">Every figure carries its date. Ranges mean sellers disagree — confirm the final price before you pay. We never upgrade a reported figure into a confirmed one.</p></section></>}
+import type { Metadata } from "next";
+import Link from "next/link";
+import { TodayBoard } from "@/components/HubSurfaces";
+import { boardDate, boardDisplay } from "@/lib/hub";
+import { getTodayBoard } from "@/lib/today-board-server";
+
+export const metadata: Metadata = {
+  title: "Today Board — prices and rates in Nigeria",
+  description:
+    "Dollar, cooking gas, treasury bills, train fares and minimum wage figures for Nigeria, each with its date and source, checked before you pay.",
+  alternates: { canonical: "/today/" },
+};
+
+// Refresh hourly so the official dollar and stale flags stay current.
+export const revalidate = 3600;
+
+export default async function Page() {
+  const board = await getTodayBoard();
+  return (
+    <>
+      <TodayBoard />
+      <section className="wrap py-10">
+        <h1 className="display text-4xl">How to use this board</h1>
+        <p className="mt-4 max-w-prose text-ink-2">
+          Every figure carries its own date, so you can see at a glance how
+          fresh it is. A range means sellers are quoting different prices —
+          confirm the final price before you pay. When a figure gets too old
+          to trust, its card says we are checking for a fresh one instead of
+          passing the old price off as today&apos;s. The official dollar rate
+          updates itself from the Central Bank of Nigeria on every trading
+          day; the other figures are checked by a person twice a day.
+        </p>
+
+        <h2 className="display mt-10 text-2xl">Where each figure comes from</h2>
+        <p className="mt-2 text-sm text-ink-2">
+          Board last checked {boardDate(board.checkedAt)}. Tap a figure to
+          open the full guide.
+        </p>
+        <div className="mt-5 overflow-x-auto rounded-2xl border border-line">
+          <table className="w-full min-w-[640px] text-left text-sm">
+            <thead>
+              <tr className="border-b border-line bg-paper-2/60">
+                <th className="px-4 py-3 font-bold">Figure</th>
+                <th className="px-4 py-3 font-bold">Latest</th>
+                <th className="px-4 py-3 font-bold">Date</th>
+                <th className="px-4 py-3 font-bold">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              {board.items.map((x) => {
+                const d = boardDisplay(x);
+                return (
+                  <tr key={x.id} className="border-b border-line last:border-0">
+                    <td className="px-4 py-3">
+                      <Link prefetch={false} href={x.href} className="font-semibold underline-offset-4 hover:underline">
+                        {x.label}
+                      </Link>
+                      <span className="block text-xs text-ink-2">{d.note}</span>
+                    </td>
+                    <td className="px-4 py-3 font-semibold">
+                      {d.value}
+                      {d.stale ? (
+                        <span className="ml-2 rounded-full bg-amber-400/90 px-2 py-0.5 text-[11px] font-bold text-black">
+                          checking
+                        </span>
+                      ) : null}
+                    </td>
+                    <td className="px-4 py-3">{boardDate(x.asOf)}</td>
+                    <td className="px-4 py-3">
+                      {x.sourceUrl.startsWith("/") ? (
+                        <Link prefetch={false} href={x.sourceUrl} className="underline-offset-4 hover:underline">
+                          {x.sourceName}
+                        </Link>
+                      ) : (
+                        <a href={x.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:underline">
+                          {x.sourceName}
+                        </a>
+                      )}
+                      {x.auto ? (
+                        <span className="block text-xs text-ink-2">
+                          Updates itself on trading days
+                        </span>
+                      ) : null}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 max-w-prose text-sm text-ink-2">
+          Prices move during the day, and sellers in different places quote
+          different prices. Use the board to know roughly where things stand,
+          then confirm the exact price with the seller before you pay.
+        </p>
+      </section>
+    </>
+  );
+}
