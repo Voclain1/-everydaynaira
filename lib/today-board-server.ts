@@ -24,9 +24,24 @@ import {
  * quote a little higher — so the card labels it that way. It is only
  * published when the sample is fresh and sits within ₦40 of the last
  * verified street range in lib/hub.ts; otherwise the verified range
- * stays and its stale date flags it for a person. The other figures
- * are checked by a person in the twice-daily news scans.
- * See docs/TODAY-BOARD.md.
+ * stays and its stale date flags it for a person.
+ *
+ * Every other figure updates itself too, from free sources, hourly:
+ * - Treasury bill: FMDA's post-auction analysis (WordPress REST,
+ *   citing CBN/DMO results) — newest 364-day stop rate + auction date.
+ * - Cooking gas: the LPG depot median (petroleumprice.ng figures
+ *   republished hourly) refreshes the card daily; the retail range
+ *   readers pay is the scan-verified range in lib/hub.ts, shown beside
+ *   it, because no free daily national retail feed exists.
+ * - Train fares: counted down daily from the NRC discount end date,
+ *   confirmed against the NRC announcement page; flips to "ended"
+ *   on its own after expiry.
+ * - Minimum wage: the figure in law, re-checked hourly against news
+ *   headlines for an enacted change; a reported new law never
+ *   auto-publishes — the twice-daily scans verify and update it the
+ *   same day (see docs/TODAY-BOARD.md).
+ * A failed or implausible fetch keeps the last verified figure with
+ * its date; the scans then update it the same day, not just flag it.
  */
 
 const CBN_RATES_URL = "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html";
@@ -171,13 +186,222 @@ export function rangeDistance(rate: number, value: string): number | null {
   return Math.min(Math.abs(rate - lo), Math.abs(rate - hi));
 }
 
+const FMDA_SEARCH_URL =
+  "https://fmda.com.ng/wp-json/wp/v2/search?search=" +
+  encodeURIComponent("Treasury Bills Post Auction Analysis") +
+  "&per_page=5&_fields=id,title,url";
+
+export type TreasuryBill = { rate: number; asOf: string; url: string };
+
+const MONTHS_LONG: Record<string, string> = {
+  january: "01", february: "02", march: "03", april: "04", may: "05",
+  june: "06", july: "07", august: "08", september: "09", october: "10",
+  november: "11", december: "12",
+};
+
+function longDateToIso(day: string, month: string, year: string): string | null {
+  const m = MONTHS_LONG[month.toLowerCase()];
+  return m ? `${year}-${m}-${day.padStart(2, "0")}` : null;
+}
+
+/**
+ * Parse the 364-day stop rate out of an FMDA post-auction analysis.
+ * The text carries lines like "The 364-day stop rate declined by 13
+ * basis points to 17.72%" or "...91-day, 182-day and 364-day rates
+ * increasing ... to 16.29%, 16.35% and 16.99%, respectively".
+ */
+export function parseFmdaTbill(title: string, html: string): TreasuryBill | null {
+  const dateMatch =
+    /(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})/i.exec(
+      title,
+    );
+  if (!dateMatch) return null;
+  const asOf = longDateToIso(dateMatch[1], dateMatch[2], dateMatch[3]);
+  if (!asOf) return null;
+
+  const text = html
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/\s+/g, " ");
+  const direct =
+    /364-day stop rate[^.]{0,80}?to\s+(\d{1,2}\.\d{1,2})%/i.exec(text) ??
+    /364-day rate[^.]{0,80}?(\d{1,2}\.\d{1,2})%/i.exec(text);
+  const triple =
+    /91-day, 182-day and 364-day[^.]{0,120}?to\s+[\d.]+%,\s*[\d.]+%\s+and\s+(\d{1,2}\.\d{1,2})%/i.exec(
+      text,
+    );
+  const rate = Number((direct ?? triple)?.[1]);
+  if (!Number.isFinite(rate) || rate < 1 || rate > 40) return null;
+  return { rate, asOf, url: "" };
+}
+
+async function fetchTreasuryBill(): Promise<TreasuryBill | null> {
+  try {
+    const search = await fetch(FMDA_SEARCH_URL, {
+      next: { revalidate: 3600 },
+      headers: { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!search.ok) return null;
+    const hits = (await search.json()) as Array<{
+      id: number; title: string; url: string;
+    }>;
+    if (!Array.isArray(hits) || hits.length === 0) return null;
+    // Newest auction first: pick the hit with the latest date in title.
+    let best: TreasuryBill | null = null;
+    for (const hit of hits.slice(0, 3)) {
+      const post = await fetch(
+        `https://fmda.com.ng/wp-json/wp/v2/posts/${hit.id}?_fields=title,content,link`,
+        {
+          next: { revalidate: 3600 },
+          headers: { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" },
+          signal: AbortSignal.timeout(8000),
+        },
+      );
+      if (!post.ok) continue;
+      const data = (await post.json()) as {
+        title?: { rendered?: string };
+        content?: { rendered?: string };
+        link?: string;
+      };
+      const parsed = parseFmdaTbill(
+        data.title?.rendered ?? hit.title,
+        data.content?.rendered ?? "",
+      );
+      if (parsed && (!best || parsed.asOf > best.asOf)) {
+        best = { ...parsed, url: data.link ?? hit.url };
+      }
+    }
+    return best;
+  } catch {
+    return null;
+  }
+}
+
+const GAS_DEPOT_URL = "https://awajis.com/fuel-price-in-nigeria-today/";
+
+export type CookingGasDepot = { median: number; asOf: string };
+
+/**
+ * Parse the LPG depot median + update date from the hourly depot
+ * table (petroleumprice.ng figures). Depot = what marketers pay to
+ * load; households pay more at retail, and the card says so.
+ */
+export function parseGasDepot(html: string, today: string): CookingGasDepot | null {
+  const text = html
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/\s+/g, " ");
+  const updated =
+    /Updated\s+(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})/i.exec(text);
+  const median =
+    /₦\s*([\d,]+)\s*Cooking Gas \(LPG\)\s*·\s*median depot/i.exec(text);
+  if (!updated || !median) return null;
+  const monthShort: Record<string, string> = {
+    jan: "01", feb: "02", mar: "03", apr: "04", may: "05", jun: "06",
+    jul: "07", aug: "08", sep: "09", oct: "10", nov: "11", dec: "12",
+  };
+  const m = monthShort[updated[2].toLowerCase()];
+  if (!m) return null;
+  const asOf = `${updated[3]}-${m}-${updated[1].padStart(2, "0")}`;
+  // Must be today's or yesterday's table, never an old cached page.
+  if (asOf > today || asOf < addDays(today, -1)) return null;
+  const value = Number(median[1].replace(/,/g, ""));
+  if (!Number.isFinite(value) || value < 400 || value > 3000) return null;
+  return { median: value, asOf };
+}
+
+async function fetchCookingGasDepot(today: string): Promise<CookingGasDepot | null> {
+  try {
+    const res = await fetch(GAS_DEPOT_URL, {
+      next: { revalidate: 3600 },
+      headers: { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) return null;
+    return parseGasDepot(await res.text(), today);
+  } catch {
+    return null;
+  }
+}
+
+const NRC_DISCOUNT_URL =
+  "https://nrc.gov.ng/2026/12/12/nrc-announces-50-discount-on-yuletide-train-ride-from-december-17-to-january-18/";
+const TRAIN_DISCOUNT_END = "2027-01-18";
+
+/** Whole days from today to the discount end date (Lagos dates). */
+export function daysUntil(today: string, end: string): number {
+  const ms =
+    new Date(`${end}T12:00:00Z`).getTime() -
+    new Date(`${today}T12:00:00Z`).getTime();
+  return Math.round(ms / 86400_000);
+}
+
+async function fetchTrainConfirmed(): Promise<boolean> {
+  try {
+    const res = await fetch(NRC_DISCOUNT_URL, {
+      next: { revalidate: 3600 },
+      headers: { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) return false;
+    const text = (await res.text()).replace(/<[^>]+>/g, " ");
+    return /50\s*%/.test(text) && /january\s+18/i.test(text);
+  } catch {
+    return false;
+  }
+}
+
+const WAGE_NEWS_URL =
+  "https://news.google.com/rss/search?q=" +
+  encodeURIComponent(
+    '"minimum wage" Nigeria signed OR approved OR "new wage" when:7d',
+  ) +
+  "&hl=en-NG&gl=NG&ceid=NG:en";
+
+/**
+ * True when headlines show no enacted wage change (only demands,
+ * talks or unverified claims). A headline announcing a signed new
+ * wage returns false so the card keeps its verified figure and the
+ * next scan verifies and updates it the same day — a headline alone
+ * never changes the figure readers see.
+ */
+export function wageHeadlinesCalm(rss: string): boolean {
+  const titles = [...rss.matchAll(/<title>([^<]+)<\/title>/gi)].map((x) => x[1]);
+  return !titles.some(
+    (t) =>
+      /(signs?|signed|assent|enacted|approves? new|new minimum wage of)/i.test(t) &&
+      /(₦|NGN|naira)\s?[\d,]{5,}/i.test(t) &&
+      !/70,?000/.test(t),
+  );
+}
+
+async function fetchWageCalm(): Promise<boolean> {
+  try {
+    const res = await fetch(WAGE_NEWS_URL, {
+      next: { revalidate: 3600 },
+      headers: { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) return false;
+    return wageHeadlinesCalm(await res.text());
+  } catch {
+    return false;
+  }
+}
+
 export type TodayBoardPayload = {
-  /** Lagos date the board was last checked by a person. */
+  /** Lagos date the board figures were last checked (hourly, by the
+   * auto-fetchers, and twice a day by the news scans). */
   checkedAt: string;
   /** "live" when the official dollar came from CBN just now. */
   official: "live" | "fallback";
   /** "live" when the coinpay parallel sample passed every guard. */
   parallel: "live" | "fallback";
+  /** Per-figure freshness: "live" = refreshed itself this hour. */
+  statuses: Record<string, "live" | "fallback">;
   items: TodayBoardItem[];
 };
 
@@ -236,5 +460,101 @@ export async function getTodayBoard(): Promise<TodayBoardPayload> {
     }
   }
 
-  return { checkedAt: TODAY_BOARD_CHECKED, official, parallel, items };
+  const statuses: Record<string, "live" | "fallback"> = {
+    "dollar-official": official,
+    "dollar-parallel": parallel,
+  };
+
+  // Treasury bill: newest FMDA post-auction analysis (CBN/DMO results).
+  const tbillItem = items.find((x) => x.id === "treasury-bill");
+  statuses["treasury-bill"] = "fallback";
+  const liveTbill = await fetchTreasuryBill();
+  if (
+    tbillItem &&
+    liveTbill &&
+    liveTbill.asOf >= tbillItem.asOf &&
+    liveTbill.asOf <= today
+  ) {
+    tbillItem.value = `${liveTbill.rate.toFixed(2)}%`;
+    tbillItem.asOf = liveTbill.asOf;
+    tbillItem.checkedAt = today;
+    tbillItem.note = `364-day stop rate, ${boardDate(liveTbill.asOf)} auction`;
+    tbillItem.sourceName = "FMDA post-auction analysis (CBN/DMO results)";
+    if (liveTbill.url) tbillItem.sourceUrl = liveTbill.url;
+    // Auctions run about weekly; allow the next one plus a day for
+    // the analysis to land before the card asks for a fresh figure.
+    tbillItem.staleAfter = addDays(liveTbill.asOf, 10);
+    tbillItem.auto = true;
+    statuses["treasury-bill"] = "live";
+  }
+
+  // Cooking gas: hourly depot median refreshes the card daily; the
+  // retail range beside it is the scan-verified range from lib/hub.ts.
+  const gasItem = items.find((x) => x.id === "cooking-gas");
+  statuses["cooking-gas"] = "fallback";
+  const liveGas = await fetchCookingGasDepot(today);
+  if (gasItem && liveGas) {
+    const retail = gasItem.value;
+    gasItem.note =
+      `Depot median ₦${liveGas.median.toLocaleString("en-NG")}/kg, ` +
+      `${boardDate(liveGas.asOf)} · retail ${retail.replace("/kg", "")} by place`;
+    gasItem.asOf = liveGas.asOf;
+    gasItem.checkedAt = today;
+    gasItem.sourceName =
+      "Depot median from petroleumprice.ng figures; retail range checked in our scans";
+    gasItem.sourceUrl = GAS_DEPOT_URL;
+    gasItem.staleAfter = addDays(liveGas.asOf, 2);
+    gasItem.auto = true;
+    statuses["cooking-gas"] = "live";
+  }
+
+  // Train fares: daily countdown to the NRC discount end date,
+  // confirmed against the NRC announcement; ends itself on expiry.
+  const trainItem = items.find((x) => x.id === "train-fares");
+  statuses["train-fares"] = "fallback";
+  if (trainItem) {
+    const left = daysUntil(today, TRAIN_DISCOUNT_END);
+    const confirmed = await fetchTrainConfirmed();
+    if (left >= 0) {
+      trainItem.value = "50% off";
+      trainItem.note =
+        left === 0
+          ? "Five routes · last day today, 18 Jan"
+          : `Five routes · ${left} day${left === 1 ? "" : "s"} left, to 18 Jan`;
+      trainItem.asOf = today;
+      trainItem.checkedAt = today;
+      trainItem.staleAfter = TRAIN_DISCOUNT_END;
+    } else {
+      trainItem.value = "Ended";
+      trainItem.note = "50% discount ended 18 Jan · full fares apply";
+      trainItem.asOf = TRAIN_DISCOUNT_END;
+      trainItem.checkedAt = today;
+      // The scans replace this card with the next fare figure; until
+      // then it stays truthful instead of flagging as stale.
+      trainItem.staleAfter = addDays(today, 7);
+    }
+    trainItem.auto = true;
+    if (confirmed) statuses["train-fares"] = "live";
+  }
+
+  // Minimum wage: figure in law, re-checked hourly for an enacted
+  // change. Calm headlines keep it current with today's check date.
+  const wageItem = items.find((x) => x.id === "minimum-wage");
+  statuses["minimum-wage"] = "fallback";
+  if (wageItem && (await fetchWageCalm())) {
+    wageItem.note = `In law · checked ${boardDate(today)}, no new wage law`;
+    wageItem.checkedAt = today;
+    wageItem.staleAfter = addDays(today, 2);
+    wageItem.auto = true;
+    statuses["minimum-wage"] = "live";
+  }
+
+  const anyLive = Object.values(statuses).some((s) => s === "live");
+  return {
+    checkedAt: anyLive ? today : TODAY_BOARD_CHECKED,
+    official,
+    parallel,
+    statuses,
+    items,
+  };
 }

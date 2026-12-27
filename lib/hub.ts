@@ -18,7 +18,7 @@ export type TodayBoardItem = {
    * instead of presenting an old price as today's price.
    */
   staleAfter: string;
-  /** True when the value refreshes itself (the two dollar rates). */
+  /** True when the value refreshes itself from a free source. */
   auto?: boolean;
 };
 
@@ -31,9 +31,11 @@ export const TODAY_BOARD_CHECKED = "2026-12-27";
  * data (see lib/today-board-server.ts); the values below are the last
  * verified figures, used whenever a fetch cannot be trusted. The
  * parallel value below is the cash street range the scans verify, and
- * the live P2P rate must sit near it before it may show. Every other
- * figure is checked in the twice-daily news scans — see
- * docs/TODAY-BOARD.md for sources, cadence and the stale rules.
+ * the live P2P rate must sit near it before it may show. Every figure
+ * on the board updates itself hourly from a free source (see
+ * lib/today-board-server.ts); the values below are the last verified
+ * fallbacks. The twice-daily news scans verify them and update any
+ * figure that moved the same day — see docs/TODAY-BOARD.md.
  */
 export const TODAY_BOARD: TodayBoardItem[] = [
   {
@@ -61,6 +63,7 @@ export const TODAY_BOARD: TodayBoardItem[] = [
     sourceUrl:
       "https://gatekeepersnews.com/2026/12/27/daily-market-update-exchange-rates-and-commodity-prices-for-december-27-2026/",
     staleAfter: "2026-12-28",
+    auto: true,
   },
   {
     id: "treasury-bill",
@@ -73,7 +76,8 @@ export const TODAY_BOARD: TodayBoardItem[] = [
     sourceName: "CBN auction results reported 25 Dec",
     sourceUrl:
       "https://www.thistimes.com.ng/2026/12/25/cbn-raises-n6-61-trillion-from-treasury-bills-in-december-more-than-triple-novembers-allotment/",
-    staleAfter: "2026-12-30",
+    staleAfter: "2027-01-02",
+    auto: true,
   },
   {
     id: "cooking-gas",
@@ -86,7 +90,8 @@ export const TODAY_BOARD: TodayBoardItem[] = [
     sourceName: "TheCapital and EnergyXchange retail reports, 26 Dec",
     sourceUrl:
       "https://thecapital.ng/christmas-marketers-release-fresh-cooking-gas-prices-nationwide/",
-    staleAfter: "2027-01-02",
+    staleAfter: "2026-12-29",
+    auto: true,
   },
   {
     id: "train-fares",
@@ -100,6 +105,7 @@ export const TODAY_BOARD: TodayBoardItem[] = [
     sourceUrl:
       "https://nrc.gov.ng/2026/12/12/nrc-announces-50-discount-on-yuletide-train-ride-from-december-17-to-january-18/",
     staleAfter: "2027-01-18",
+    auto: true,
   },
   {
     id: "minimum-wage",
@@ -111,7 +117,8 @@ export const TODAY_BOARD: TodayBoardItem[] = [
     checkedAt: "2026-12-27",
     sourceName: "EverydayNaira wage check, 26 Dec",
     sourceUrl: "/minimum-wage-nigeria-new-wage-or-demand/",
-    staleAfter: "2027-01-03",
+    staleAfter: "2026-12-29",
+    auto: true,
   },
 ];
 

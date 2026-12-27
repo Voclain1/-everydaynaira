@@ -1,69 +1,93 @@
 # Today Board — keeping the figures accurate
 
 The board (homepage, /today/, and the ticker on inner pages) exists so a
-reader can find the latest figures easily and trust them. Accuracy rules:
+reader can find the latest figures easily and trust them. Voclain's rule
+(27–28 Dec 2026): every figure updates itself from a free source — no
+subscription, no key — and anything that moved gets updated the same
+day. A stale flag on its own is not an update.
 
-- Every figure carries its own date (`asOf`), the day we last checked it
-  (`checkedAt`), a named source with a link, and a stale date
+Accuracy rules:
+
+- Every figure carries its own date (`asOf`), the day it was last
+  checked (`checkedAt`), a named source with a link, and a stale date
   (`staleAfter`) — the last day it may be shown as current.
-- Past its stale date, a card shows "Checking…" and keeps the last figure
-  clearly labelled with its date. An old price is never presented as
-  today's price.
+- Past its stale date, a card shows "Checking…" and keeps the last
+  figure clearly labelled with its date. An old price is never
+  presented as today's price. That state means a fetcher or a scan
+  failed — fix it the same day, do not just extend the date.
 - Ranges mean sellers disagree. Never print one parallel-market or
-  retail quote as "the" price, and never upgrade a reported figure into
-  a confirmed one.
+  retail quote as "the" price, and never upgrade a reported figure
+  into a confirmed one.
+- A fetched value is validated before it shows (fresh date, plausible
+  range, close to the last verified figure where that applies). Any
+  failure keeps the last verified figure in `lib/hub.ts` with its
+  date. Nothing ever invents a figure.
 
-## What updates itself
+## What updates itself (all six, hourly, free)
 
-The official dollar refreshes itself from the Central Bank of Nigeria's
-published NFEM table (`lib/today-board-server.ts`, served to the board
-and ticker through `/api/today-board/`). The fetch is cached for an
-hour. The value is validated before use — date not older than the last
-verified figure, not future-dated, closing rate inside the day's
-highest/lowest range. Any failure falls back to the last verified
-figure in `lib/hub.ts` with its date showing, and its stale date then
-flags the card for a person to check. The stale window for a live rate
-is the trading day plus four days, which covers a long weekend.
+All fetchers live in `lib/today-board-server.ts`, served through
+`/api/today-board/`, cached for an hour.
 
-The parallel dollar refreshes itself from coinpay's free open data
-(`coinpay.hk/p2p/ngn.md`, CC BY 4.0, no key and no subscription —
-Voclain ruled out paid feeds on 27 Dec). Coinpay samples public OKX
-P2P USDT/NGN offers every 30 minutes and publishes the median price
-per side; the card shows that buy/sell median range, cached hourly,
-with coinpay credited as the source. It is a P2P/fintech rate, not a
-cash street quote (checked 27 Dec 19:00 UTC: ₦1,478–₦1,480 vs cash
-buy about ₦1,495, sell ₦1,500–₦1,510), so the card labels it
-"P2P/fintech rate" and warns cash sellers may quote higher. It only
-publishes when the sample is under two hours old, the two medians sit
-within ₦60 of each other, and the midpoint is within ₦40 of the last
-verified street range in `lib/hub.ts`. Any failure keeps the verified
-range with its date, and the stale flag then prompts a person.
-Alternatives checked and set aside 27 Dec: Monierate and AbokiFX are
-paid; Mansa's free tier has conflicting public-display terms; Quidax's
-public ticker is free with no key but its terms bar reselling market
-data, so it is not displayed; Binance has no NGN P2P market.
-
-## What a person checks, and how often
-
-The other figures are checked in the twice-daily news scans (morning
-and evening, Africa/Lagos). Every scan ends with a board check:
-changed, unchanged, or stale. A material change is updated the same
-day, board and linked guide together, in `lib/hub.ts` (value, note,
-`asOf`, `checkedAt`, source, `staleAfter`) plus
-`TODAY_BOARD_CHECKED`.
-
-| Figure | Check | Stale rule |
+| Figure | Free source | How it stays fresh |
 | --- | --- | --- |
-| Dollar — official | Automatic from CBN; scan confirms it moved on trading days | Trading day + 4 days |
-| Dollar — parallel | Automatic from coinpay open data (OKX P2P medians, ₦40 agreement guard vs verified street range); scans still verify the cash street range both times daily and update the fallback in `lib/hub.ts` | 1 day |
-| Treasury bill | Auction days (usually Wednesdays) | Next expected auction day |
-| Cooking gas | Weekly, plus whenever depot prices move; always a range, place named in the guide | 7 days |
-| Train fares | Event-driven; expiry date | Discount end date |
-| Minimum wage | Event-driven; weekly claim check | 7 days |
+| Dollar — official | Central Bank of Nigeria NFEM table | New close each trading day; validated inside the day's high/low |
+| Dollar — parallel | coinpay open data (CC BY 4.0), OKX P2P USDT/NGN medians every 30 min | Hourly; labelled P2P/fintech rate, only shows within ₦40 of the verified cash street range |
+| Treasury bill | FMDA post-auction analysis via its WordPress REST API, citing CBN/DMO results | Newest 364-day stop rate + auction date after each auction (about weekly) |
+| Cooking gas | LPG depot median, petroleumprice.ng figures republished hourly | Depot median refreshes daily beside the scan-verified retail range; depot is wholesale, the card says retail is higher by place |
+| Train fares | NRC discount announcement + its end date | Counted down daily ("N days left"), confirmed against the NRC page, flips to "Ended" on its own after 18 Jan 2027 |
+| Minimum wage | Figure in law, re-checked hourly against news headlines | Calm headlines keep it current with today's check date; a reported new wage law never auto-publishes — the scans verify and update it the same day |
+
+Honest limits, checked deeply 27–28 Dec 2026:
+
+- No free daily national *retail* cooking-gas feed exists. Depot
+  (wholesale) tables update hourly/daily; retail figures are monthly
+  (NMDPRA factsheet, NBS — NBS price-watch releases have stalled) or
+  news market-checks. So the card pairs the daily depot median with
+  the retail range the scans verify, and never derives retail from
+  depot with a made-up spread.
+- The CBN government-securities table loads by script with no plain
+  feed found; FMDA's analysis of the same CBN/DMO results is the
+  machine-readable route, with FMDA cited. Cross-check big moves
+  against a second report in the scans.
+- Paid feeds stay out (Voclain, 27 Dec): Monierate, AbokiFX and
+  petroleumprice.ng premium are not used. Quidax's ticker terms bar
+  reselling market data; Mansa's display terms conflict.
+
+## What the twice-daily scans must do (same day, not flag-only)
+
+Every morning and evening scan ends with a board check against the
+live board: each figure changed, unchanged, or wrong/stale. When a
+figure moved, its fallback is wrong, or a card says "checking", the
+scan updates it **that same day** — board and linked guide together —
+in `lib/hub.ts` (value, note, `asOf`, `checkedAt`, source,
+`staleAfter`) plus `TODAY_BOARD_CHECKED`, through a small pull
+request. Voclain gave standing approval on 28 Dec 2026 for factual
+board-only updates inside these source rules so prices never wait;
+anything beyond a factual figure (new card, new claim, guide rewrite)
+still waits for his word. Report what changed in the scan delivery.
+
+Per-figure scan duties:
+
+- Parallel dollar: verify the cash street range both scans (two dated
+  quotes; widen and say so when they conflict) and update the
+  fallback the P2P rate is guarded against.
+- Cooking gas: verify the retail range whenever the depot median
+  moves ₦50/kg or more, and at least weekly; place named in the guide.
+- Treasury bill: on auction days, confirm the FMDA figure against a
+  second report (Nairametrics/Cordros) before the day ends.
+- Train fares: watch NRC announcements for extension, cancellation or
+  suspension; after 18 Jan 2027 replace the card with the next fare
+  figure instead of leaving "Ended" up.
+- Minimum wage: any signed-law headline gets verified against the
+  Act/gazette and updated the same day; demands and state-level pay
+  above ₦70,000 are not the national figure.
+- Official dollar: confirm it moved on trading days; weekends keep
+  the last close labelled as the latest published.
 
 ## When a card says "checking"
 
-That is the system working: the figure aged out before a fresh one was
-verified. The next scan either updates it from a dated source or, if no
-trustworthy figure exists yet, leaves the card checking. Do not extend
-a stale date just to clear the flag.
+That is a failure to fix, not a resting state: a fetcher broke, a
+source went quiet, or a scan missed a move. The next scan either
+updates the figure from a dated source the same day or reports plainly
+why no trustworthy figure exists yet and what is being done. Do not
+extend a stale date just to clear the flag.

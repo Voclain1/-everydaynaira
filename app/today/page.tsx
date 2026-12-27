@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/today/" },
 };
 
-// Refresh hourly so the official dollar and stale flags stay current.
+// Refresh hourly so every auto-updated figure stays current.
 export const revalidate = 3600;
 
 export default async function Page() {
@@ -26,13 +26,17 @@ export default async function Page() {
           fresh it is. A range means sellers are quoting different prices —
           confirm the final price before you pay. When a figure gets too old
           to trust, its card says we are checking for a fresh one instead of
-          passing the old price off as today&apos;s. The official dollar rate
-          updates itself from the Central Bank of Nigeria on every trading
-          day. The parallel rate updates itself from public online dollar
-          offers, and it only shows when it sits close to the street range
-          we verified — cash sellers can quote a little higher, so confirm
-          before you pay. The other figures are checked by a person twice
-          a day.
+          passing the old price off as today&apos;s. Every figure here
+          updates itself every hour: the official dollar from the Central
+          Bank of Nigeria, the parallel rate from public online dollar
+          offers (it only shows when it sits close to the street range we
+          verified — cash sellers can quote a little higher), the treasury
+          bill rate from the latest auction results, cooking gas from the
+          daily depot price beside the retail range we checked, train
+          fares counted down to the discount end date, and the minimum
+          wage re-checked against the news for any new law. We also check
+          the whole board by hand twice a day and fix anything that moved
+          the same day.
         </p>
 
         <h2 className="display mt-10 text-2xl">Where each figure comes from</h2>
