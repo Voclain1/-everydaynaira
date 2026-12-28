@@ -81,6 +81,7 @@ html[data-theme="dark"] {
 }
 
 @layer base {
+  html, body { overflow-x: clip; }
   html {
     color-scheme: light;
     background: var(--color-paper);
