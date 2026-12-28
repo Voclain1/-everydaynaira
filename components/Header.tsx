@@ -62,7 +62,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line/80 bg-paper/90 backdrop-blur-md">
-      <div className="wrap flex h-[4.5rem] items-center justify-between gap-4 lg:gap-6">
+      <div className="wrap flex h-[4.5rem] min-w-0 items-center justify-between gap-3 xl:max-w-[88rem] xl:gap-4 2xl:gap-6">
         <Link prefetch={false} href="/" aria-label="EverydayNaira home" className="shrink-0">
           <span className="sm:hidden">
             <LogoMark size={36} />
@@ -72,7 +72,7 @@ export function Header() {
           </span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-5 lg:flex xl:gap-7">
+        <nav aria-label="Main" className="hidden min-w-0 items-center gap-4 whitespace-nowrap text-[0.92rem] xl:flex 2xl:gap-6 2xl:text-[0.98rem]">
           <div className="relative" onMouseLeave={() => setTopics(false)}>
             <button
               type="button"
@@ -111,17 +111,17 @@ export function Header() {
           <button
             type="button"
             onClick={() => setSearch(true)}
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-card text-sm text-ink-2 hover:border-ink sm:gap-3 sm:px-3 xl:w-auto"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-line bg-card text-sm text-ink-2 hover:border-ink sm:px-3 2xl:w-auto 2xl:gap-3"
             aria-label="Search guides"
           >
             <IconSearch size={17} />
-            <span className="hidden xl:inline">Search</span>
-            <kbd className="hidden border border-line px-1.5 py-0.5 font-mono text-[0.7rem] text-ink-3 xl:inline">/</kbd>
+            <span className="hidden 2xl:inline">Search</span>
+            <kbd className="hidden border border-line px-1.5 py-0.5 font-mono text-[0.7rem] text-ink-3 2xl:inline">/</kbd>
           </button>
           <AuthNav />
           <button
             type="button"
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-ink lg:hidden"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-ink xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -133,7 +133,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div id="mobile-nav" className="border-t border-line bg-paper lg:hidden">
+        <div id="mobile-nav" className="border-t border-line bg-paper xl:hidden">
           <nav aria-label="Mobile" className="wrap max-h-[calc(100dvh-4.5rem)] overflow-y-auto pb-28 pt-6">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-ink-3">Topics</p>
             <ul className="mt-3 grid grid-cols-2 gap-2.5">
