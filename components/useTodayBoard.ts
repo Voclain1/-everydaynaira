@@ -19,11 +19,10 @@ export type TodayBoardState = {
  * itself from CBN and stale flags are applied. If the request fails,
  * the verified figures stay, with their dates showing.
  */
-export function useTodayBoard(): TodayBoardState {
-  const [state, setState] = useState<TodayBoardState>({
-    checkedAt: TODAY_BOARD_CHECKED,
-    items: TODAY_BOARD,
-  });
+export function useTodayBoard(initial?: TodayBoardState): TodayBoardState {
+  const [state, setState] = useState<TodayBoardState>(
+    initial ?? { checkedAt: TODAY_BOARD_CHECKED, items: TODAY_BOARD },
+  );
 
   useEffect(() => {
     let cancelled = false;

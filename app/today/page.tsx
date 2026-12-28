@@ -18,7 +18,7 @@ export default async function Page() {
   const board = await getTodayBoard();
   return (
     <>
-      <TodayBoard />
+      <TodayBoard initial={board} />
       <section className="wrap py-10">
         <h1 className="display text-4xl">How to use this board</h1>
         <p className="mt-4 max-w-prose text-ink-2">
