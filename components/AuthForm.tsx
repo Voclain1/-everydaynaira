@@ -20,6 +20,8 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(false);
+  const [needsConfirm, setNeedsConfirm] = useState(false);
+  const [resent, setResent] = useState(false);
 
   if (!isSupabaseConfigured()) {
     return (
@@ -40,13 +42,22 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
       const { error } = await client.auth.signInWithPassword({ email, password });
       setBusy(false);
       if (error) {
-        setError(error.message);
+        // Accounts made before soft verification (28 Dec 2026) can
+        // still be waiting on the old confirmation link until the
+        // rollout unlock runs. Offer a fresh link instead of a raw
+        // error.
+        if (error.code === "email_not_confirmed" || /not confirmed/i.test(error.message)) {
+          setNeedsConfirm(true);
+          setError("");
+        } else {
+          setError(error.message);
+        }
         return;
       }
       router.push(next);
       router.refresh();
     } else {
-      const { error } = await client.auth.signUp({
+      const { data, error } = await client.auth.signUp({
         email,
         password,
         options: {
@@ -54,11 +65,26 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
           emailRedirectTo: `${window.location.origin}/auth/callback`,
         },
       });
-      setBusy(false);
       if (error) {
+        setBusy(false);
         setError(error.message);
         return;
       }
+      if (data.session) {
+        // Soft verification: the reader is in straight away. Ask the
+        // server to mail the confirmation link; the dashboard note
+        // carries the reminder (and a resend button) until they
+        // click it. A failed send never blocks the account.
+        await fetch("/api/auth/verification/", { method: "POST" }).catch(() => null);
+        setBusy(false);
+        router.push(next);
+        router.refresh();
+        return;
+      }
+      // No session means Supabase "Confirm email" is still on (the
+      // rollout flip has not happened yet): fall back to the old
+      // check-your-inbox screen.
+      setBusy(false);
       setSent(true);
     }
   };
@@ -68,8 +94,8 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
       <div className="mt-6">
         <p className="font-semibold">Check your email</p>
         <p className="mt-2 leading-relaxed text-ink-2">
-          We sent a confirmation link to <strong>{email}</strong>. Click it to finish creating your
-          account.
+          We sent a confirmation link to <strong>{email}</strong>. Click it, then sign in. Please
+          check your spam folder if you cannot find it.
         </p>
       </div>
     );
@@ -134,6 +160,35 @@ export function AuthForm({ mode, next }: { mode: "sign-in" | "sign-up"; next: st
           <p className="text-sm text-danger" role="alert">
             {error}
           </p>
+        )}
+        {needsConfirm && (
+          <div className="border border-line bg-paper-2 p-4 text-sm leading-relaxed text-ink-2" role="status">
+            <p>
+              Your account is waiting for its email to be confirmed. Please click the link we sent
+              to <strong className="text-ink">{email}</strong> — check your spam folder too — then
+              sign in again.
+            </p>
+            {resent ? (
+              <p className="mt-2 font-medium text-ink">Sent. Please check your inbox.</p>
+            ) : (
+              <button
+                type="button"
+                className="btn btn-ghost mt-3 !py-2 text-sm"
+                onClick={async () => {
+                  const client = getSupabaseBrowser();
+                  if (!client) return;
+                  await client.auth.resend({
+                    type: "signup",
+                    email,
+                    options: { emailRedirectTo: `${window.location.origin}/auth/callback` },
+                  });
+                  setResent(true);
+                }}
+              >
+                Resend confirmation email
+              </button>
+            )}
+          </div>
         )}
         <button type="submit" disabled={busy} className="btn btn-primary w-full justify-center">
           {busy ? "Please wait…" : mode === "sign-in" ? "Sign in" : "Create account"}
