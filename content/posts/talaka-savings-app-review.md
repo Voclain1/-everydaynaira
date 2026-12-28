@@ -6,6 +6,8 @@ date: "2026-12-28T21:00:00+01:00"
 updated: "2026-12-28T21:00:00+01:00"
 category: "money-safety"
 tags: ["Scam Safety", "Saving"]
+image: "/images/posts/talaka-savings-app-review.webp"
+imageAlt: "Nigerian market woman checking her phone beside her stall"
 author: "editorial-desk"
 reviewedBy: "benedict"
 description: "No verified Talaka savings app, interest rate or licence was found in Nigeria. TALAKA credit alerts look like fake alerts. What to check before you click."
