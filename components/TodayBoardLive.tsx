@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { boardDate, boardDisplay } from "@/lib/hub";
-import { useTodayBoard } from "@/components/useTodayBoard";
+import { useTodayBoard, type TodayBoardState } from "@/components/useTodayBoard";
 
 /**
  * The compact Today Board (homepage and /today/). Small on purpose so
@@ -10,8 +10,8 @@ import { useTodayBoard } from "@/components/useTodayBoard";
  * card carries its figure's own date; a figure past its stale date
  * says we are checking instead of posing as current.
  */
-export function TodayBoardLive() {
-  const { checkedAt, items } = useTodayBoard();
+export function TodayBoardLive({ initial }: { initial?: TodayBoardState }) {
+  const { checkedAt, items } = useTodayBoard(initial);
   return (
     <section
       aria-label="Today Board"

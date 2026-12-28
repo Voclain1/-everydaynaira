@@ -98,7 +98,7 @@ export const TODAY_BOARD: TodayBoardItem[] = [
     label: "Train fares",
     value: "50% off",
     note: "Five routes, to 18 Jan 2027",
-    href: "/christmas-travel-cost-nigeria-2026/",
+    href: "/christmas-travel-fares-nigeria-2026/",
     asOf: "2026-12-17",
     checkedAt: "2026-12-27",
     sourceName: "Nigerian Railway Corporation",

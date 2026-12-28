@@ -10,6 +10,10 @@ import { NewsletterBand } from "@/components/Newsletter";
 import { RecommendedForYou } from "@/components/RecommendedForYou";
 import { DailyCheckIn } from "@/components/DailyCheckIn";
 import { TodayBoard, OpportunitiesStrip } from "@/components/HubSurfaces";
+import { getTodayBoard } from "@/lib/today-board-server";
+
+// Refresh hourly so the Today Board strip matches the live board.
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: { absolute: "EverydayNaira | Money Guides for Nigerians" },
@@ -79,7 +83,8 @@ function SectionHeading({ kicker, title, href, linkLabel }: { kicker: string; ti
   );
 }
 
-export default function Home() {
+export default async function Home() {
+  const board = await getTodayBoard();
   const posts = getAllPosts();
   const byUpdated = [...posts].sort((a, b) => +new Date(b.updated) - +new Date(a.updated));
   const lead = getPost(LEAD_SLUG) ?? byUpdated[0];
@@ -115,7 +120,7 @@ export default function Home() {
         </div>
       </section>
 
-      <TodayBoard />
+      <TodayBoard initial={board} />
       {/* ---------- Topic rail: one-thumb section navigation ---------- */}
       <nav aria-label="Sections" className="border-b border-line bg-paper-2/50">
         <div className="wrap">
@@ -318,7 +323,7 @@ export default function Home() {
           <h2 className="display text-[clamp(2rem,3.6vw,2.8rem)]">Written to be simple, honest, and useful.</h2>
           <div className="grid gap-8 sm:grid-cols-3">
             {[
-              { t: "Official sources first", b: "Fees, rules and figures come from the CBN, NDIC, NIBSS, FIRS and the banks themselves.", href: "/fact-checking-policy/", l: "Fact-checking policy" },
+              { t: "Official sources first", b: "Fees, rules and figures come from the CBN, NDIC, NIBSS, NRS and the banks themselves.", href: "/fact-checking-policy/", l: "Fact-checking policy" },
               { t: "Education, not advice", b: "We explain your options clearly. The decision always stays with you.", href: "/disclaimer/", l: "Read the disclaimer" },
               { t: "Reviewed and updated", b: "Every guide is reviewed before publishing and corrected when rules change.", href: "/editorial-policy/", l: "Editorial policy" },
             ].map((x) => (

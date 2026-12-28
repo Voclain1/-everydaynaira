@@ -16,6 +16,7 @@ const NAV = [
   { href: "/guides/", label: "All guides" },
   { href: "/start-here/", label: "Start here" },
   { href: "/compare/", label: "Compare" },
+  { href: "/opportunities/", label: "Opportunities" },
   { href: "/community/", label: "Community" },
   { href: "/tools/", label: "Calculators" },
   { href: "/about-everydaynaira/", label: "About" },

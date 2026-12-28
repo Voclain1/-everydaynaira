@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const CHECKS = [
   ["Bank charges", "Look past the monthly charge. Count transfers, card charges and cash charges too.", "/bank-charges-in-nigeria-explained/", "Read the bank charges guide"],
-  ["Savings", "Ask who holds the money, how fast you can take it out, and what happens if you leave early.", "/savings/", "Read saving guides"],
+  ["Savings", "Ask who holds the money, how fast you can take it out, and what happens if you leave early.", "/saving/", "Read saving guides"],
   ["Data plans", "A cheap plan that ends before you use it is not cheap. Check cost, size and days together.", "/tools/#data-cost-calculator", "Check a data plan"],
 ] as const;
 
