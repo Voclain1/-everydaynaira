@@ -1001,5 +1001,41 @@
     "publisher": "BusinessDay",
     "title": "Christmas menu costs jump 46% as households scale back",
     "url": "https://businessday.ng/news-2/article/christmas-menu-costs-jump-46-as-households-scale-back/"
+  },
+  "opay-official-2026": {
+    "publisher": "OPay",
+    "title": "OPay personal banking: free transfers with limits, OWealth daily interest, debit card",
+    "url": "https://static.opayweb.com/",
+    "date": "Checked 28 December 2026"
+  },
+  "palmpay-app-listing-2026": {
+    "publisher": "PalmPay (Google Play listing)",
+    "title": "PalmPay: free transfers, CashBox up to 20%, SmartEarn 22%",
+    "url": "https://play.google.com/store/apps/details?id=com.transsnet.palmpay&hl=en_ZA",
+    "date": "Updated 10 December 2026"
+  },
+  "gtbank-gtsave-2026": {
+    "publisher": "GTBank",
+    "title": "GTSave savings account, 8.25% interest",
+    "url": "https://www.gtbank.com/personal-banking/accounts/savings-investment-accounts/gt-save",
+    "date": "Checked 28 December 2026"
+  },
+  "gtbank-gtcrea8-2026": {
+    "publisher": "GTBank",
+    "title": "GTCrea8 student account: free transfers and alerts, 5.25% eSavers",
+    "url": "https://www.gtbank.com/personal-banking/accounts/savings-investment-accounts/gtcrea8",
+    "date": "Checked 28 December 2026"
+  },
+  "moniepoint-personal-2026": {
+    "publisher": "Moniepoint",
+    "title": "Moniepoint Personal Banking and savings plans",
+    "url": "https://moniepoint.com/ng/personal",
+    "date": "Checked 28 December 2026"
+  },
+  "moniepoint-savings-support-2026": {
+    "publisher": "Moniepoint Knowledge Base",
+    "title": "Savings plans: Flexible, Locked, Fixed and Save As You Transact",
+    "url": "https://support.moniepoint.com/topics/savings-198",
+    "date": "Checked 28 December 2026"
   }
 }
