@@ -10,6 +10,8 @@ import { SignOutButton } from "@/components/SignOutButton";
 import { ModerationQueue } from "@/components/ModerationQueue";
 import { PushToggle } from "@/components/PushToggle";
 import { DailyCheckIn } from "@/components/DailyCheckIn";
+import { EmailVerificationBanner } from "@/components/EmailVerificationBanner";
+import { isGoogleUser } from "@/lib/email-verification";
 import * as DashboardClient from "./DashboardClient";
 
 export const dynamic = "force-dynamic";
@@ -43,7 +45,11 @@ type PreferencesRow = {
   weekly_digest?: boolean;
   interests: string[];
 };
-type ProfileRow = { display_name: string | null; is_admin: boolean | null };
+type ProfileRow = {
+  display_name: string | null;
+  is_admin: boolean | null;
+  email_verified_at?: string | null;
+};
 
 export default async function DashboardPage() {
   if (!isSupabaseConfigured()) {
@@ -83,7 +89,11 @@ export default async function DashboardPage() {
       .select("newsletter, notify_new_posts, daily_reminder, weekly_digest, interests")
       .eq("user_id", user.id)
       .maybeSingle(),
-    supabase.from("profiles").select("display_name, is_admin").eq("id", user.id).maybeSingle(),
+    supabase
+      .from("profiles")
+      .select("display_name, is_admin, email_verified_at")
+      .eq("id", user.id)
+      .maybeSingle(),
   ]);
 
   const savedRows = (savedRes.data ?? []) as SavedRow[];
@@ -100,7 +110,24 @@ export default async function DashboardPage() {
           .maybeSingle()).data ?? null)
       : (prefsRes.data ?? null)
   ) as PreferencesRow | null;
-  const profile = (profileRes.data ?? null) as ProfileRow | null;
+  // Before the soft-verification migration runs, email_verified_at
+  // does not exist; fall back to the original columns and treat the
+  // reader as verified so no note shows early.
+  const profile = (
+    profileRes.error
+      ? {
+          ...((await supabase
+            .from("profiles")
+            .select("display_name, is_admin")
+            .eq("id", user.id)
+            .maybeSingle()).data ?? null),
+          email_verified_at: new Date().toISOString(),
+        }
+      : (profileRes.data ?? null)
+  ) as ProfileRow | null;
+  const showEmailNote = Boolean(
+    user.email && !profile?.email_verified_at && !isGoogleUser(user),
+  );
 
   const savedPosts = savedRows
     .map((row) => ({ post: getPost(row.slug), savedAt: row.saved_at }))
@@ -142,6 +169,8 @@ export default async function DashboardPage() {
         </div>
         <SignOutButton className="btn btn-ghost !py-2.5 text-sm" />
       </header>
+
+      {showEmailNote && user.email && <EmailVerificationBanner email={user.email} />}
 
       <DailyCheckIn />
 
