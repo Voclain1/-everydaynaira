@@ -9,6 +9,29 @@ export const SITE = {
   locale: "en_NG",
 };
 
+/**
+ * Social profiles shown in the header and footer. This is the one place to
+ * edit them — components/SocialLinks.tsx renders whatever is listed here.
+ * Facebook Page verified live 21 Dec 2026; WhatsApp Channel created
+ * 29 Dec 2026.
+ */
+export const SOCIAL_LINKS = [
+  {
+    id: "facebook",
+    label: "Facebook",
+    href: "https://www.facebook.com/everydaynaira",
+    ariaLabel: "EverydayNaira on Facebook (opens in a new tab)",
+  },
+  {
+    id: "whatsapp",
+    label: "WhatsApp",
+    href: "https://whatsapp.com/channel/0029VbECRBiHrDZf3mMo2312",
+    ariaLabel: "EverydayNaira WhatsApp Channel (opens in a new tab)",
+  },
+] as const;
+
+export type SocialLinkId = (typeof SOCIAL_LINKS)[number]["id"];
+
 export type Author = {
   slug: string;
   name: string;
