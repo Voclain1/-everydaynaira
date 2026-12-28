@@ -12,17 +12,14 @@ import { useSearchParams } from "next/navigation";
 function VerifyEmail() {
   const params = useSearchParams();
   const token = params.get("token") ?? "";
-  const [state, setState] = useState<"working" | "done" | "failed">("working");
+  const [state, setState] = useState<"working" | "done" | "failed">(token ? "working" : "failed");
   const started = useRef(false);
 
   useEffect(() => {
     if (started.current) return;
     started.current = true;
     window.history.replaceState(null, "", "/verify-email/");
-    if (!token) {
-      setState("failed");
-      return;
-    }
+    if (!token) return;
     fetch("/api/auth/verify-email/", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
