@@ -6,6 +6,8 @@ date: "2026-12-28T20:05:00+01:00"
 updated: "2026-12-28T20:05:00+01:00"
 category: "banking"
 tags: ["Comparison"]
+image: "/images/posts/palmpay-vs-opay-which-is-better.webp"
+imageAlt: "Piggy bank, coins and a phone on Nigerian fabric"
 author: "editorial-desk"
 reviewedBy: "benedict"
 description: "PalmPay advertises free transfers and up to 22% savings. OPay counters with agents and card value. A fees-first comparison, checked 28 December 2026."

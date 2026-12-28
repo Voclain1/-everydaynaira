@@ -6,6 +6,8 @@ date: "2026-12-28T20:00:00+01:00"
 updated: "2026-12-28T20:00:00+01:00"
 category: "banking"
 tags: ["Comparison"]
+image: "/images/posts/opay-vs-palmpay-which-is-better.webp"
+imageAlt: "Nigerian woman paying by phone at a Lagos market stall"
 author: "editorial-desk"
 reviewedBy: "benedict"
 description: "OPay wins for daily transfers, agents and card use. PalmPay wins on advertised savings rates. Fees, limits and who should pick which, checked Dec 2026."
