@@ -7,7 +7,7 @@ focusKeyword: "fake credit alert Nigeria how to confirm"
 keyTakeaways: ["An SMS alert or transfer screenshot can be faked; neither is proof of payment.", "Only money showing in your own bank app, USSD balance, or statement counts.", "Check the amount, sender name, account, and new balance before you release anything.", "Ask for the session ID or reference if a real transfer seems delayed.", "If you are caught, keep evidence and report to your bank and the police fast."]
 sources: [{publisher: "Pulse Nigeria", title: "How to Detect Fake Bank Alerts in Nigeria (Don't Get Scammed)", url: "https://www.pulse.ng/story/fake-bank-alerts-2025070711330123130"}, {publisher: "The Gazette", title: "Fake Bank Alerts in Nigeria: How to Spot and Protect", url: "https://thegazette.ng/fake-bank-alerts-nigeria/"}, {publisher: "Central Bank of Nigeria", title: "Complaint Lodgment", url: "https://www.cbn.gov.ng/FinInc/FinLit/LodgeComplaint.html"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-20T12:00:00+01:00"
+updated: "2026-12-28T21:00:00+01:00"
 category: "money-safety"
 author: "benedict"
 reviewedBy: "benedict"
@@ -19,6 +19,10 @@ imageAlt: "A Nigerian shop seller checking her banking app balance before handin
 A customer buys goods worth ₦85,000. He taps his phone, shows you a transfer receipt, and your phone beeps with a credit alert. You hand over the goods. Later, you open your banking app and see nothing. The balance did not move. The alert was fake.
 
 This trick hits shop owners, online sellers, POS operators, and anyone who accepts transfers. The good news is that one habit stops most of it: never trust the alert alone. Confirm the money inside your own account before you release goods, cash, or service. For the wider picture, read our guide to [online scams in Nigeria](/online-scams-in-nigeria/).
+
+> **Scam alert, 28 December 2026.** Watch for a fake **OPay ₦15,000 Christmas bonus** WhatsApp link and fake **NERSI ₦50,000 grant** links or fees. Do not enter your account number, PIN or one-time code, and do not pay any “activation” fee. There is no NERSI application portal.
+>
+> ![Two fake-money lures checked 28 December 2026: fake OPay ₦15,000 Christmas bonus link and fake NERSI ₦50,000 grant links and fees. Any fee is fraud.](/images/posts/fake-money-lures-dec28.webp)
 
 > **Warning, 19 December 2026: people are searching for fake-alert apps by name this Christmas**
 >

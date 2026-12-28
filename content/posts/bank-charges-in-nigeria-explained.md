@@ -3,7 +3,7 @@ title: "Understanding All the Bank Charges on Your Bank Account in Nigeria"
 seoTitle: "Bank Charges in Nigeria: Full Fee List"
 slug: "bank-charges-in-nigeria-explained"
 date: "2026-04-18T23:17:59+01:00"
-updated: "2026-12-18T12:00:00+01:00"
+updated: "2026-12-28T21:00:00+01:00"
 category: "banking"
 tags: ["Explainer"]
 author: "benedict"
@@ -31,6 +31,10 @@ This guide breaks down the common charges that reduce your bank balance in Niger
 If the debit relates to a transfer that never arrived, start with [failed transfers and reversal steps](/bank-transfer-failed-but-debited-in-nigeria/). For small recurring message deductions, use the dedicated [SMS alert charges guide](/sms-alert-charges-in-nigeria/), and for unresolved bank complaints follow [the CBN escalation checklist](/how-to-report-a-bank-to-cbn-in-nigeria/).
 
 Nigerian banks are permitted to charge you for several services — including transfers, ATM withdrawals at other banks, card issuance, SMS alerts, and current account maintenance. These charges are partly regulated by the Central Bank of Nigeria (CBN) and partly determined by individual bank policies. VAT is added on top of most service charges. Some deductions are normal. Others need a closer look. You have the right to ask questions and dispute unexplained charges.
+
+> **“Free transfers from 1 January” — not confirmed, checked 28 December 2026.** Posts claiming free interbank transfers up to ₦5,000 start on 1 January 2027 rest on the CBN’s **April 2026 exposure draft**. No final CBN circular confirming a 1 January start was found. Until a final Guide to Charges appears on cbn.gov.ng, budget as if today’s charges still apply.
+>
+> ![Free transfers from 1 January? Not confirmed. The claim rests on an April 2026 CBN exposure draft, no final circular was found, and readers should not budget on it yet. Checked 28 December 2026.](/images/posts/free-transfers-not-confirmed-dec28.webp)
 
 ## Bank charges at a glance (checked December 2026)
 

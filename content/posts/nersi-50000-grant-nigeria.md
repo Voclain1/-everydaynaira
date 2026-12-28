@@ -4,7 +4,7 @@ seoTitle: "NERSI ₦50,000 Grant: No Application, Real Codes"
 slug: "nersi-50000-grant-nigeria"
 description: "The FG ₦50,000 NERSI grant is real, but there is no application form and no agent can add your name. See the five real providers, codes and scam warnings."
 date: "2026-12-19T09:00:00+01:00"
-updated: "2026-12-19T09:00:00+01:00"
+updated: "2026-12-28T21:00:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "The ₦50,000 is real. The application link is not. Here is how NERSI selection, the five real providers and their codes actually work."
@@ -18,6 +18,10 @@ sources: ["fmhapr-nersi-faq", "tribune-nersi-beneficiaries-2026-12-17", "legit-n
 ---
 
 Somebody has probably forwarded it to you already: "FG is giving ₦50,000, click here to apply before it closes." Please slow down. The ₦50,000 is real — but the application link is not. This is one grant you **cannot apply for**, and anybody collecting money to "register" you is running a scam.
+
+> **Scam alert, checked 28 December 2026.** Two fake-money lures are moving now: a fake **OPay ₦15,000 Christmas bonus** WhatsApp link asking for your name and account number, then telling you to share it to groups; and fake **NERSI ₦50,000 grant** links asking for activation or registration fees. There is **no NERSI application portal**, selection is automatic, and **any fee is fraud**. Genuine NERSI contact comes only through ALAT by Wema, MoMo PSB, NairaGram, OPay or Moniepoint. Helpline: **0700-022-2222**.
+>
+> ![Two fake-money lures checked 28 December 2026: fake OPay ₦15,000 Christmas bonus link and fake NERSI ₦50,000 grant links and fees. There is no NERSI application portal and any fee is fraud.](/images/posts/fake-money-lures-dec28.webp)
 
 ## The short answer
 
