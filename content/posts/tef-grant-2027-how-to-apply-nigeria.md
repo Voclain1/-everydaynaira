@@ -1,29 +1,29 @@
 ---
 title: "TEF Grant 2027: How to Apply for the $5,000 Tony Elumelu Foundation Seed Capital"
-seoTitle: "TEF Grant 2027: How to Apply on TEFConnect"
+seoTitle: "TEF Grant 2027: Apply by 1 March"
 slug: "tef-grant-2027-how-to-apply-nigeria"
-description: "TEF 2027 opens 1 January on TEFConnect: $5,000 non-refundable seed capital, training and a mentor. See who can apply, what to prepare, and the agents to avoid."
+description: "TEF 2027 opens 1 January and closes 1 March 2027 at 11:59pm WAT on TEFConnect. See the $5,000 seed capital, who can apply, ID rules and agents to avoid."
 date: "2026-12-26T16:30:00+01:00"
-updated: "2026-12-26T16:30:00+01:00"
+updated: "2026-12-28T21:00:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "Applications open on New Year's Day. The people who do well are usually the ones who prepared in December, not the ones who rushed in January."
 focusKeyword: "TEF grant 2027 how to apply"
-keyTakeaways: ["The Tony Elumelu Foundation Entrepreneurship Programme opens for 2027 applications on 1 January 2027 on TEFConnect, and applying is free.", "Selected entrepreneurs get US$5,000 in non-refundable seed capital, business training and a mentor. It is not a loan and the foundation does not take a share of your business.", "You can apply if you are African, 18 or older, living in Africa, with a business idea or a business no more than five years old.", "The 2027 closing date has not been separately confirmed. In past years the window closed around 1 March, so prepare early and do not rely on a forwarded deadline."]
+keyTakeaways: ["The Tony Elumelu Foundation Entrepreneurship Programme opens for 2027 applications on 1 January 2027 on TEFConnect, and applying is free.", "Selected entrepreneurs get US$5,000 in non-refundable seed capital, business training and a mentor. It is not a loan and the foundation does not take a share of your business.", "You can apply if you are African, 18 or older, living in Africa, with a business idea or a business no more than five years old.", "Applications close 1 March 2027 at 11:59pm WAT, confirmed 28 December 2026. Existing businesses must be no more than five years old as of 1 March, a NIN slip is not accepted as ID, and old TEFConnect.net users need a new account."]
 category: "income"
 tags: ["Income", "Explainer"]
 image: "/images/posts/tef-grant-2027-how-to-apply-nigeria.webp"
 imageAlt: "Nigerian entrepreneur preparing her TEF grant application at her shop counter"
-sources: [{publisher: "Tony Elumelu Foundation", title: "TEF Entrepreneurship Programme (checked 26 Dec 2026)", url: "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme"}, {publisher: "TheRadar", title: "TEF 2027 opens 1 January: $5,000 grant, how to apply (22 Dec 2026)", url: "https://theradar.ng/business/tef-2027-opens-1-january-dollar5000-seed-grant-free-to-apply-and-your-id-name-must-match"}]
+sources: [{publisher: "Tony Elumelu Foundation", title: "TEF Entrepreneurship Programme (checked 26 Dec 2026)", url: "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme"}, {publisher: "TheRadar", title: "TEF 2027 opens 1 January: $5,000 grant, how to apply (22 Dec 2026)", url: "https://theradar.ng/business/tef-2027-opens-1-january-dollar5000-seed-grant-free-to-apply-and-your-id-name-must-match"}, {publisher: "Megastar Magazine", title: "TEF 2027 closing date and eligibility (28 Dec 2026)", url: "https://www.megastarmagazine.com/business/how-to-apply-for-tony-elumelus-5000-grant-in-2027/"}, {publisher: "GNA TV", title: "TEF opens 2027 applications 1 January (28 Dec 2026)", url: "https://gnatv.org/article/tony-elumelu-foundation-opens-2027-entrepreneurship-programme-applications-january-1"}]
 ---
 
 Every January, the same message starts moving on WhatsApp: "Tony Elumelu grant is open, $5,000, apply now." This time, the message has a real programme behind it — but that does not mean every link carrying the message is real.
 
 So let us take it slowly. What is TEF, who can apply, what should you prepare before 1 January, and how do you avoid the people who appear every year offering to "help" for a fee?
 
-> **The short answer.** The **Tony Elumelu Foundation Entrepreneurship Programme** opens for 2027 applications on **1 January 2027** on **TEFConnect**, the foundation's own platform. Applying is **free**. If you are selected and complete the programme, you get **US$5,000 in non-refundable seed capital**, business training and a mentor. Checked on 26 December 2026, the 2027 closing date had **not** been separately confirmed — in past years the window closed around **1 March**, so treat that as a pattern to prepare by, not a promise.
+> **The short answer.** The **Tony Elumelu Foundation Entrepreneurship Programme** opens for 2027 applications on **1 January 2027** on **TEFConnect**, the foundation's own platform. Applying is **free**. If you are selected and complete the programme, you get **US$5,000 in non-refundable seed capital**, business training and a mentor. The closing date was confirmed on 28 December 2026: **1 March 2027 at 11:59pm WAT**. Do not wait for the last week.
 
-![TEF 2027 at a glance: applications open 1 January 2027 on TEFConnect and applying is free. Selected entrepreneurs get US$5,000 non-refundable seed capital, training and a mentor. You must be African, 18 or older, living in Africa, with an idea or a business no more than five years old. The 2027 closing date is not confirmed yet; past years closed around 1 March. Checked 26 December 2026.](/images/posts/tef-grant-2027-dec26.svg)
+![TEF 2027 closes 1 March: opens 1 January 2027, closes 1 March 2027 at 11:59pm WAT, US$5,000 seed capital, apply free on TEFConnect, and a NIN slip is not ID. Checked 28 December 2026.](/images/posts/tef-2027-closing-date-dec28.webp)
 
 ## What TEF actually gives you
 
@@ -44,7 +44,11 @@ The foundation's conditions are clear:
 
 - You are **African** and **18 years or older**.
 - You **live in Africa** and plan to run the business there.
-- You have a **business idea**, or a business that is **no more than five years old**.
+- You have a **business idea**, or a registered business that is **no more than five years old as of 1 March 2027**.
+- Idea-stage applicants do not need registration or tax documents to apply, but must register before seed capital is paid.
+- For Nigerians, a **NIN slip is not accepted as ID** — prepare a valid ID whose name matches.
+- Previous TEF or partner-funded recipients cannot apply again.
+- If you used the old **TEFConnect.net**, create a fresh account on TEFConnect.com; multiple applications can get you disqualified.
 - You have **not benefited from a previous TEF programme**, and you submit **one application** in the window.
 
 Notice what is not on that list: you do not need to already be a big company, and an idea-stage business can apply. What you do need is a clear story about what you want to build, who it serves, and how the money would help.
@@ -88,7 +92,7 @@ Also, do not mix TEF up with other programmes going round. The [FG women's busin
 
 ### When does TEF 2027 open and close?
 
-Applications open on **1 January 2027** on TEFConnect. The closing date for 2027 had not been separately confirmed as of 26 December 2026; in past years the window closed around **1 March**. Prepare early and check TEFConnect for the confirmed date.
+Applications open on **1 January 2027** on TEFConnect and close on **1 March 2027 at 11:59pm WAT**, confirmed on 28 December 2026.
 
 ### Is the $5,000 a loan?
 
@@ -110,8 +114,8 @@ The bar is on people who have already benefited from a TEF programme. If you app
 
 TEF 2027 is a real opportunity for a serious founder: $5,000 you do not pay back, training, and a mentor. It opens on 1 January, it is free, and it rewards preparation. Use December to get your story, your numbers and your documents ready, apply on TEFConnect yourself, and let every "agent" keep their fee.
 
-We will update this guide when the window opens and when the closing date is confirmed.
+Apply early in January, not in the final rush before 1 March.
 
 ---
 
-*Checked 26 December 2026 against the Tony Elumelu Foundation programme page. The 1 January opening, US$5,000 seed capital, training, mentor and eligibility rules are as the foundation states them. The closing date is described as a past-years pattern because a separate 2027 closing date had not been confirmed at the time of checking.*
+*Updated 28 December 2026 with the confirmed 1 March 2027, 11:59pm WAT closing date and eligibility specifics announced that day.*

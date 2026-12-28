@@ -1,13 +1,13 @@
 ---
 slug: "what-is-e10-petrol-in-nigeria"
 title: "What Is E10 Petrol in Nigeria? The Cheaper Fuel, Explained Simply"
-description: "Nigeria has started selling E10 petrol at a few NNPC stations for about ₦1,080 to ₦1,083 per litre. Here is what E10 is, where you can buy it, how much you save, and which cars should be careful."
+description: "Checked 28 December 2026: E10 petrol is ₦1,080 per litre at only four NNPC stations, and NNPC made no new cut that day. See where E10 sells and which cars should be careful."
 tagline: "A new, cheaper petrol is on sale at four stations in Lagos and Abuja. Before you join the queue, know what is inside it and whether your car can take it."
 focusKeyword: "what is E10 petrol Nigeria"
 keyTakeaways: ["E10 is petrol mixed with 10% ethanol. It is 90% normal petrol.", "The test started on 7 December 2026 at four NNPC stations: Yaba and Trade Fair in Lagos, Lugbe and Mabushi in Abuja.", "At the launch station it sold for about ₦1,080 to ₦1,083 per litre, about ₦110 less than regular NNPC petrol at ₦1,190.", "On a 40-litre fill, that saving is about ₦4,400.", "Nobody is forced to buy it. Regular petrol is still on sale, and older cars should check first."]
 sources: [{publisher: "Financial Watch NG", title: "E10 Petrol Sells for N1,080 Per Litre at NNPC Abuja Station", url: "https://financialwatchngr.com/2026/12/08/e10-petrol-n1080-per-litre-nnpc-abuja-pilot-station/"}, {publisher: "Punch", title: "FG pilots cheaper petrol variant at N1,083 per litre", url: "https://punchng.com/fg-pilots-cheaper-petrol-variant-at-n1083-per-litre/"}, {publisher: "Further Africa", title: "Nigeria E10 petrol pilot launches at NNPC stations", url: "https://furtherafrica.com/2026/12/08/nigeria-e10-petrol-pilot-launches-at-nnpc-stations/"}]
 date: "2026-12-09T12:00:00+01:00"
-updated: "2026-12-09T12:00:00+01:00"
+updated: "2026-12-28T21:00:00+01:00"
 category: "budgeting"
 author: "editorial-desk"
 reviewedBy: "benedict"
@@ -15,6 +15,10 @@ tags: ["Budgeting", "Explainer"]
 image: "/images/posts/what-is-e10-petrol-in-nigeria.webp"
 imageAlt: "Attendant fuelling a saloon car at a Nigerian filling station pump"
 ---
+
+> **Checked 28 December 2026:** E10 is still a small trial, not a nationwide price. It sells at about **₦1,080 per litre at four NNPC stations** in Lagos and Abuja, and NNPC made **no new petrol cut on 28 December** — its last cut was 21 December to ₦1,159 per litre for regular petrol in Abuja/FCT.
+>
+> ![Petrol: no new cut on 28 December. Last NNPC cut 21 December at ₦1,159 per litre, E10 trial ₦1,080 per litre at only four stations. Checked 28 December 2026.](/images/posts/petrol-no-new-cut-dec28.webp)
 
 You may have heard the news: there is a new petrol in town, and it is cheaper. It is called **E10**.
 
