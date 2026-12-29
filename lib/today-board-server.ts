@@ -480,7 +480,11 @@ export async function getTodayBoard(): Promise<TodayBoardPayload> {
         : `NFEM close, ${boardDate(live.asOf)} · latest published`;
     // Covers a long weekend; after that the card says "checking"
     // instead of passing an old close off as current.
-    officialItem.staleAfter = addDays(live.asOf, 4);
+    // Holiday gaps can push the latest close past asOf+4 while it is
+    // still the newest CBN has published; never stale-date it into
+    // the past on the day we verified it.
+    officialItem.staleAfter =
+      addDays(live.asOf, 4) > today ? addDays(live.asOf, 4) : addDays(today, 1);
     official = "live";
   }
 
