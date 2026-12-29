@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 import { moderateComment } from "@/app/admin/actions";
+import { AdminCommentReply } from "@/components/AdminCommentReply";
 
 type PendingComment = {
   id: string;
@@ -47,16 +48,32 @@ export function ModerationQueue() {
         clearTimeout(t);
       };
     }
-    client
-      .from("comments")
-      .select("id, post_slug, display_name, body, created_at")
-      .eq("status", "pending")
-      .order("created_at", { ascending: true })
-      .then(({ data, error: fetchError }) => {
-        if (!mounted) return;
-        if (fetchError) setLoadError(fetchError.message);
-        else setPending((data ?? []) as PendingComment[]);
-      });
+    // Editorial replies are approved on posting, so they never sit in
+    // this queue; parent_id is selected only to keep reply rows out
+    // if one is ever set back to pending by hand. Falls back to the
+    // old columns until the comment-replies migration has run.
+    const load = (withThread: boolean) =>
+      client
+        .from("comments")
+        .select(
+          withThread
+            ? "id, post_slug, display_name, body, created_at, parent_id, is_editorial"
+            : "id, post_slug, display_name, body, created_at",
+        )
+        .eq("status", "pending")
+        .order("created_at", { ascending: true });
+    load(true).then(async (first) => {
+      const { data, error: fetchError } = first.error ? await load(false) : first;
+      if (!mounted) return;
+      if (fetchError) setLoadError(fetchError.message);
+      else {
+        const rows = (data ?? []) as unknown as (PendingComment & {
+          parent_id?: string | null;
+          is_editorial?: boolean;
+        })[];
+        setPending(rows.filter((row) => !row.is_editorial && !row.parent_id));
+      }
+    });
     return () => {
       mounted = false;
     };
@@ -149,6 +166,13 @@ export function ModerationQueue() {
                   Reject
                 </button>
               </div>
+              <AdminCommentReply
+                id={comment.id}
+                status="pending"
+                onPosted={() =>
+                  setPending((rows) => (rows ?? []).filter((row) => row.id !== comment.id))
+                }
+              />
             </li>
           ))}
         </ul>

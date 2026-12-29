@@ -53,11 +53,20 @@ export function CommunityHub() {
     const client = getSupabaseBrowser();
     if (!client) return;
     let live = true;
-    const load = (slug: string, set: (r: Row[]) => void) =>
-      client.from("comments").select("id, display_name, body, created_at")
-        .eq("post_slug", slug).eq("status", "approved")
-        .order("created_at", { ascending: false }).limit(50)
-        .then(({ data }) => { if (live) set((data ?? []) as Row[]); });
+    // Editorial Desk replies (parent_id set) belong under their
+    // question on the guide, not as separate community questions.
+    // Falls back until the comment-replies migration has run.
+    const load = async (slug: string, set: (r: Row[]) => void) => {
+      const query = (withThread: boolean) => {
+        const q = client.from("comments").select("id, display_name, body, created_at")
+          .eq("post_slug", slug).eq("status", "approved");
+        return (withThread ? q.is("parent_id", null) : q)
+          .order("created_at", { ascending: false }).limit(50);
+      };
+      const first = await query(true);
+      const { data } = first.error ? await query(false) : first;
+      if (live) set((data ?? []) as unknown as Row[]);
+    };
     load("community-questions", setQuestions);
     load("price-reports", setPrices);
     return () => { live = false; };
