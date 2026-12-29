@@ -2,13 +2,13 @@
 slug: "yeidep-grant-nigeria"
 title: "YEIDEP Grant ₦50,000–₦500,000: What Is Real, What Is Not Confirmed, and How to Register Free"
 seoTitle: "YEIDEP Grant: Real Facts, Deadline & Scam Warnings"
-description: "YEIDEP is a real Federal Government youth programme, but the closing date has two versions and no grant has been paid yet. Here is how to register free at a bank — and the fees and links to run from."
+description: "YEIDEP bank messages now point to a future online platform, but no verified registration link exists yet. Checked 29 Dec: register free at a bank, work with 15 January, any fee is fraud."
 tagline: "A real programme, a confusing deadline, and plenty of fake portals. Let us separate the three before you hand anybody your BVN."
 focusKeyword: "YEIDEP grant"
-keyTakeaways: ["YEIDEP is a real Federal Ministry of Youth Development programme for Nigerians aged 18–50, with reported grants of ₦50,000 to ₦500,000 for business and agriculture.", "Registration for the current batch is in person at 13 partner banks and it is free. There is no official online registration link — any WhatsApp or website form asking for your BVN is a red flag.", "Two closing dates are in circulation: 15 January 2027 (announced 14 December) and 15 February 2027 (announced 25 November). No written notice settling it has been published, so work with the earlier date.", "Payments are planned to start 5 January 2027 in batches, but no grant has been paid yet and registering does not guarantee you will be selected or get ₦500,000. Do not borrow money expecting this grant."]
-sources: [{publisher: "Federal Ministry of Youth Development", title: "Schedule of Activities for YEIDEP (25 Apr 2025)", url: "https://fmyd.gov.ng/2025/04/25/schedule-of-activities-for-yeidep/"}, {publisher: "Vanguard", title: "YEIDEP plans repatriation of $3bn donor funds, coordinator says (Dec 2026)", url: "https://www.vanguardngr.com/2026/12/yeidep-plans-repatriation-of-3bn-donor-funds-coordinator-says/"}, {publisher: "Nigeria Startup News", title: "FG ₦500,000 Grant – Nigerians to Register Before Two-Year Suspension Begins (Dec 2026)", url: "https://www.nigeriastartupact.ng/fg-%E2%82%A6500000-grant-nigerians-to-register-before-two-year-suspension-begins/"}, {publisher: "Africa Check", title: "Nigeria's Fidelity Bank not offering training or grants with youth agricultural scheme (30 Apr 2026)", url: "https://africacheck.org/fact-checks/meta-programme-fact-checks/nigerias-fidelity-bank-not-offering-training-or-grants"}, {publisher: "Tribune", title: "FG disowns fake N500,000 YEIDEP grant flyer (17 Apr 2026)", url: "https://tribuneonlineng.com/fg-disowns-fake-n500000-yeidep-grant-flyer/amp/"}]
+keyTakeaways: ["YEIDEP is a real Federal Ministry of Youth Development programme for Nigerians aged 18–50, with reported grants of ₦50,000 to ₦500,000 for business and agriculture.", "Checked 29 December 2026: messages shared by applicants and attributed to Access Bank and LOTUS Bank point to an online platform when it becomes available, but the screenshots are not independently verified and no verified registration link exists yet. The DG told people on 3 December to register at partner banks and warned against links. Registration is free — any fee is fraud.", "Two closing dates are in circulation: 15 January 2027 (announced 14 December) and 15 February 2027 (announced 25 November). No written notice settling it has been published, so work with the earlier date.", "Payments are planned to start 5 January 2027 in batches, but no grant has been paid yet and registering does not guarantee you will be selected or get ₦500,000. Do not borrow money expecting this grant."]
+sources: [{publisher: "Federal Ministry of Youth Development", title: "Schedule of Activities for YEIDEP (25 Apr 2025)", url: "https://fmyd.gov.ng/2025/04/25/schedule-of-activities-for-yeidep/"}, {publisher: "Vanguard", title: "YEIDEP plans repatriation of $3bn donor funds, coordinator says (Dec 2026)", url: "https://www.vanguardngr.com/2026/12/yeidep-plans-repatriation-of-3bn-donor-funds-coordinator-says/"}, {publisher: "Nigeria Startup News", title: "FG ₦500,000 Grant – Nigerians to Register Before Two-Year Suspension Begins (Dec 2026)", url: "https://www.nigeriastartupact.ng/fg-%E2%82%A6500000-grant-nigerians-to-register-before-two-year-suspension-begins/"}, {publisher: "Africa Check", title: "Nigeria's Fidelity Bank not offering training or grants with youth agricultural scheme (30 Apr 2026)", url: "https://africacheck.org/fact-checks/meta-programme-fact-checks/nigerias-fidelity-bank-not-offering-training-or-grants"}, {publisher: "Tribune", title: "FG disowns fake N500,000 YEIDEP grant flyer (17 Apr 2026)", url: "https://tribuneonlineng.com/fg-disowns-fake-n500000-yeidep-grant-flyer/amp/"}, {publisher: "Nigeria Startup News", title: "YEIDEP: Access and LOTUS Bank customers told to register online despite DG saying no registration link (29 Dec 2026)", url: "https://www.nigeriastartupact.ng/yeidep-%E2%82%A6500000-grant-access-and-lotus-bank-customers-told-to-register-online-despite-dg-saying-there-is-no-registration-link/"}, {publisher: "Nigeria Startup News", title: "YEIDEP: Nigerians aged 18 to 50 can still apply before registration closes 15 January (29 Dec 2026)", url: "https://www.nigeriastartupact.ng/yeidep-%E2%82%A6500000-grant-nigerians-aged-18-to-50-can-still-apply-before-registration-closes-on-january-15-for-two-years/"}]
 date: "2026-12-18T09:00:00+01:00"
-updated: "2026-12-19T09:00:00+01:00"
+updated: "2026-12-29T10:00:00+01:00"
 category: "money-safety"
 author: "research-desk"
 reviewedBy: "benedict"
@@ -16,6 +16,19 @@ tags: ["Money Safety", "Explainer"]
 image: "/images/posts/yeidep-grant-nigeria.webp"
 imageAlt: "Young Nigerian woman at a bank customer service desk asking about a youth grant account"
 ---
+
+> **Update, checked 29 December 2026 — bank or link?**
+>
+> Two applicants have shared messages they say came from Access Bank and LOTUS Bank. Those messages point them to register on the YEIDEP online platform **when it becomes available**. One message says Access Bank does not process YEIDEP applications through branches or email. The other says an account can be registered on the platform once it is available, and payment still depends on YEIDEP approval.
+>
+> Please read that carefully: **the screenshots have not been independently verified, no date was given for any platform, and no verified registration link exists yet.** That matters because YEIDEP head Kennedy Iyere warned on 3 December against circulating registration links and told people to open designated accounts at partner banks.
+>
+> So for now, do not click a YEIDEP link from WhatsApp, Facebook or Telegram, and do not pay anybody. If your bank tells you something different, ask that bank to confirm it in the branch or through its official channels. Having an account number still does not guarantee approval or payment in the first batch.
+>
+> On dates: fresh reports on 29 December again put registration closing on **15 January 2027**, then no new registration for two years. An earlier announcement said 15 February, and no settled written notice has cleared that up, so work with **15 January** to be safe. Payments are still announced to start **5 January 2027, in batches** — that is a start date, not a promise that everybody gets paid that day.
+
+<img src="/images/posts/yeidep-bank-or-link-dec29.webp" alt="YEIDEP bank or link update checked 29 December 2026: no verified registration link yet, DG said register at banks, bank messages say online later, any fee is fraud" />
+
 
 If you have seen the forwarded message — **"FG YEIDEP grant ₦50,000 to ₦500,000, register now"** — you are not alone. It is trending, and like every grant that trends in Nigeria, fake versions are already following it.
 
@@ -100,7 +113,7 @@ Nobody can tell you yet. The reported range is ₦50,000 to ₦500,000, but no o
 Two dates have been announced: 15 February 2027 (25 November) and 15 January 2027 (14 December video). No written notice has settled it. Work with 15 January 2027 to be safe.
 
 ### Is there a YEIDEP registration portal online?
-For this batch, no. Registration is in person at the 13 partner banks. Treat any registration link asking for your BVN or NIN as suspicious and verify at a bank branch instead.
+Not one we can verify yet. On 29 December 2026, applicants shared messages attributed to Access Bank and LOTUS Bank pointing to an online platform when it becomes available, but those screenshots were not independently verified and no verified link was published. The DG had told people on 3 December to register at partner banks and warned against links. Until YEIDEP publishes a link through a channel you can verify, treat any registration link asking for your BVN, NIN or a fee as suspicious and confirm at a bank branch instead.
 
 ### When will YEIDEP payment start?
 The programme says 5 January 2027, in batches. No payment had been made as of mid-December 2026, and registering does not guarantee selection or payment in the first batch.
