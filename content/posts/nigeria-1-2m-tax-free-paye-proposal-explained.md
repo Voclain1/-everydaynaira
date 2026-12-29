@@ -14,7 +14,7 @@ category: "income"
 tags: ["Income", "Explainer"]
 sources: [{publisher: "ThisDay", title: "Tinubu Presents ₦69.38trn 2027 Budget to National Assembly (29 Dec 2026)", url: "https://thisday.com.ng/tinubu-presents-₦69-38trn-2027-budget-to-national-assembly/"}, {publisher: "Nairametrics", title: "Tinubu unveils five tax cuts for workers, businesses and investors in 2027 (29 Dec 2026)", url: "https://nairametrics.com/2026/12/29/tinubu-unveils-five-tax-cuts-for-workers-businesses-and-investors-in-2027/"}, {publisher: "Federal Republic of Nigeria", title: "Nigeria Tax Act, 2025 (Official Gazette No. 117, 26 June 2025)", url: "https://irs.gm.gov.ng/docs/national/NIGERIA_TAX_ACT_2025.pdf"}]
 image: "/images/posts/nigeria-1-2m-tax-free-paye-proposal-explained.svg"
-imageAlt: "EverydayNaira graphic showing the proposed ₦1.2 million tax-free level and what it could mean for monthly salary tax"
+imageAlt: "EverydayNaira graphic checked 29 December 2026: on a ₦100,000 salary PAYE could fall to ₦0 under the proposal; ₦70,000 already pays ₦0 and ₦150,000 could drop from ₦10,700 to ₦5,700 a month. Proposal only, lawmakers must pass it first"
 ---
 
 Okay, let us talk about this ₦1.2 million tax-free headline properly, because it is already moving fast on WhatsApp.
