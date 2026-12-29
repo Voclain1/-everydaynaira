@@ -11,6 +11,8 @@ type CommentRow = {
   display_name: string;
   body: string;
   created_at: string;
+  parent_id?: string | null;
+  is_editorial?: boolean;
 };
 
 const URL_PATTERN = /(https?:\/\/[^\s]+|www\.[^\s]+)/g;
@@ -57,6 +59,57 @@ function CommentBody({ body, signedIn }: { body: string; signedIn: boolean }) {
       ))}
     </>
   );
+}
+
+function CommentCard({ comment }: { comment: CommentRow }) {
+  const editorial = Boolean(comment.is_editorial);
+  return (
+    <div
+      className={`border border-line bg-card p-5 ${editorial ? "border-l-4 border-l-lime" : ""}`}
+    >
+      <p className="font-semibold">
+        {comment.display_name}
+        {editorial && (
+          <span className="ml-2 bg-lime px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-on-lime">
+            EverydayNaira team
+          </span>
+        )}
+      </p>
+      <p className="mt-0.5 text-sm text-ink-3">{formatWhen(comment.created_at)}</p>
+      <div className="mt-3 leading-relaxed text-ink-2">
+        <CommentBody
+          body={comment.body}
+          signedIn={editorial || Boolean(comment.user_id)}
+        />
+      </div>
+    </div>
+  );
+}
+
+/**
+ * One level of threading: Editorial Desk replies sit indented under
+ * the reader comment they answer. A reply whose parent is not
+ * approved/visible still shows on its own rather than disappearing.
+ */
+function threadComments(comments: CommentRow[]) {
+  const topLevel = comments.filter((c) => !c.parent_id);
+  const topIds = new Set(topLevel.map((c) => c.id));
+  const repliesByParent = new Map<string, CommentRow[]>();
+  const orphans: CommentRow[] = [];
+  for (const comment of comments) {
+    if (!comment.parent_id) continue;
+    if (topIds.has(comment.parent_id)) {
+      const list = repliesByParent.get(comment.parent_id) ?? [];
+      list.push(comment);
+      repliesByParent.set(comment.parent_id, list);
+    } else {
+      orphans.push(comment);
+    }
+  }
+  return [...topLevel, ...orphans].map((comment) => ({
+    comment,
+    replies: repliesByParent.get(comment.id) ?? [],
+  }));
 }
 
 /**
@@ -111,15 +164,23 @@ export function Comments({ slug }: { slug: string }) {
     const client = getSupabaseBrowser();
     if (!client) return;
     let mounted = true;
-    client
-      .from("comments")
-      .select("id, user_id, display_name, body, created_at")
-      .eq("post_slug", slug)
-      .eq("status", "approved")
-      .order("created_at", { ascending: true })
-      .then(({ data }) => {
-        if (mounted) setComments((data ?? []) as CommentRow[]);
-      });
+    // Thread columns arrive with the comment-replies migration; until
+    // it runs, fall back to the old columns so comments keep showing.
+    const load = (withThread: boolean) =>
+      client
+        .from("comments")
+        .select(
+          withThread
+            ? "id, user_id, display_name, body, created_at, parent_id, is_editorial"
+            : "id, user_id, display_name, body, created_at",
+        )
+        .eq("post_slug", slug)
+        .eq("status", "approved")
+        .order("created_at", { ascending: true });
+    load(true).then(async (first) => {
+      const { data } = first.error ? await load(false) : first;
+      if (mounted) setComments((data ?? []) as CommentRow[]);
+    });
     return () => {
       mounted = false;
     };
@@ -217,13 +278,18 @@ export function Comments({ slug }: { slug: string }) {
             </p>
           ) : (
             <ul className="mt-6 space-y-6">
-              {comments.map((comment) => (
-                <li key={comment.id} className="border border-line bg-card p-5">
-                  <p className="font-semibold">{comment.display_name}</p>
-                  <p className="mt-0.5 text-sm text-ink-3">{formatWhen(comment.created_at)}</p>
-                  <div className="mt-3 leading-relaxed text-ink-2">
-                    <CommentBody body={comment.body} signedIn={Boolean(comment.user_id)} />
-                  </div>
+              {threadComments(comments).map(({ comment, replies }) => (
+                <li key={comment.id}>
+                  <CommentCard comment={comment} />
+                  {replies.length > 0 && (
+                    <ul className="ml-6 mt-3 space-y-3 sm:ml-10">
+                      {replies.map((reply) => (
+                        <li key={reply.id}>
+                          <CommentCard comment={reply} />
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </li>
               ))}
             </ul>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { moderateComment } from "@/app/admin/actions";
+import { AdminCommentReply } from "@/components/AdminCommentReply";
 
 /**
  * Approve / reject / delete controls for one comment in the admin
@@ -12,14 +13,29 @@ import { moderateComment } from "@/app/admin/actions";
  * screen with no way to act on it. Failures show in a banner here
  * instead of silently doing nothing.
  */
-export function CommentActions({ id, status }: { id: string; status: string }) {
+export function CommentActions({
+  id,
+  status,
+  isEditorial = false,
+}: {
+  id: string;
+  status: string;
+  isEditorial?: boolean;
+}) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
 
   const act = async (action: "approved" | "rejected" | "delete") => {
-    if (action === "delete" && !window.confirm("Delete this comment permanently?")) {
+    if (
+      action === "delete" &&
+      !window.confirm(
+        isEditorial
+          ? "Delete this Editorial Desk reply permanently? The reader's comment stays."
+          : "Delete this comment permanently? Any Editorial Desk reply under it goes too.",
+      )
+    ) {
       return;
     }
     setBusy(true);
@@ -70,9 +86,10 @@ export function CommentActions({ id, status }: { id: string; status: string }) {
           onClick={() => void act("delete")}
           className="btn btn-ghost !py-2 !px-3 text-sm"
         >
-          Delete
+          {isEditorial ? "Delete reply" : "Delete"}
         </button>
       </div>
+      {!isEditorial && <AdminCommentReply id={id} status={status} />}
       {error && (
         <p role="alert" className="mt-3 border border-line bg-card p-3 text-sm font-medium">
           {error}

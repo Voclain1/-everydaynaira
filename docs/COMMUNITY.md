@@ -36,3 +36,22 @@ database setup is needed and moderation already exists in `/admin`:
 
 Per-question answers, helpful votes, state filters for prices, and alerts
 when a watched price changes. Only after the queue proves readers use it.
+
+## Answering comments as the Editorial Desk
+
+In `/admin` → Comments, every reader comment (waiting queue and recent
+list) has **Reply as Editorial Desk**. The reply posts approved, under
+the reader's comment on the guide, badged "EverydayNaira team".
+Replying to a comment still waiting also approves it, so question and
+answer show together. Delete your own reply from Recent comments
+("Delete reply"); deleting the reader's comment removes its replies too.
+
+One-time setup: run
+`supabase/migrations/20261229180000_comment_replies.sql` in the Supabase
+SQL editor. Until it runs, comments keep working as before and the
+Reply button names that file instead of posting. Readers cannot post
+as the Editorial Desk — the insert policy forces reader rows to
+pending, top-level and non-editorial.
+
+Answer like a person talking: short, clear, name the safe next step,
+never ask for account details, PINs or codes.

@@ -34,6 +34,8 @@ type CommentRow = {
   body: string;
   status: string;
   created_at: string;
+  parent_id?: string | null;
+  is_editorial?: boolean;
 };
 
 function Stat({ label, value, hint }: { label: string; value: number | string; hint?: string }) {
@@ -108,7 +110,21 @@ export default async function AdminPage() {
     num("preferences", head("preferences").eq("newsletter", true)),
     num("saved_guides", head("saved_guides")),
     db.from("profiles").select("id, display_name, is_admin, created_at").order("created_at", { ascending: false }).limit(50),
-    db.from("comments").select("id, post_slug, display_name, body, status, created_at").order("created_at", { ascending: false }).limit(30),
+    // Thread columns arrive with the comment-replies migration; until
+    // it runs, fall back to the old columns so /admin keeps working.
+    (async () => {
+      const threaded = await db
+        .from("comments")
+        .select("id, post_slug, display_name, body, status, created_at, parent_id, is_editorial")
+        .order("created_at", { ascending: false })
+        .limit(30);
+      if (!threaded.error) return threaded;
+      return db
+        .from("comments")
+        .select("id, post_slug, display_name, body, status, created_at")
+        .order("created_at", { ascending: false })
+        .limit(30);
+    })(),
     db.from("daily_checkins").select("user_id, checkin_date, answer, created_at").order("created_at", { ascending: false }).limit(15),
   ]);
 
@@ -292,9 +308,17 @@ export default async function AdminPage() {
         <h3 className="mt-10 font-semibold">Recent comments</h3>
         <ul className="mt-4 space-y-4">
           {comments.map((c) => (
-            <li key={c.id} className="border border-line bg-card p-5">
+            <li
+              key={c.id}
+              className={`border border-line bg-card p-5 ${c.parent_id ? "ml-6 border-l-4 border-l-lime sm:ml-10" : ""}`}
+            >
               <p className="font-semibold">
                 {c.display_name}{" "}
+                {c.is_editorial && (
+                  <span className="ml-2 bg-lime px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-on-lime">
+                    Editorial reply
+                  </span>
+                )}
                 <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-ink-3">
                   {c.status === "approved"
                     ? "Approved — live on the guide"
@@ -309,7 +333,7 @@ export default async function AdminPage() {
                 · {formatDate(c.created_at)}
               </p>
               <p className="mt-2 whitespace-pre-line leading-relaxed text-ink-2">{c.body}</p>
-              <CommentActions id={c.id} status={c.status} />
+              <CommentActions id={c.id} status={c.status} isEditorial={Boolean(c.is_editorial)} />
             </li>
           ))}
           {comments.length === 0 && <li className="text-ink-2">{commentsRes.error ? "Comments could not be loaded — see the notice above." : "No comments yet."}</li>}
