@@ -1,103 +1,115 @@
 ---
-title: "Nigeria 2027 Budget: What to Watch on 29 December and What It Could Mean for Your Money"
-seoTitle: "Nigeria 2027 Budget: What to Watch"
+title: "Nigeria 2027 Budget: ₦69.3 Trillion Plan and What It Means for Your Money"
+seoTitle: "Nigeria 2027 Budget: ₦69.3 Trillion Explained"
 slug: "nigeria-2027-budget-what-it-means-for-you"
-description: "President Tinubu presents the 2027 budget on Tuesday 29 December at 1pm. No figures are out yet, so we explain what to listen for and what it could mean for prices, jobs and your pocket."
+description: "President Tinubu has presented a ₦69.3 trillion budget for 2027. Let's talk about what it really means for your salary, prices and everyday costs."
 date: "2026-12-27T08:00:00+01:00"
-updated: "2026-12-27T08:00:00+01:00"
+updated: "2026-12-29T15:45:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
-tagline: "Budget day can sound like big grammar and bigger numbers. The useful part is simpler: what government plans to spend, where the money comes from, and what may touch your daily costs."
+tagline: "₦69.3 trillion is the big number everybody will shout about. But for your house, the real questions are smaller: will prices calm down, will your tax drop, and will anything actually change where you live?"
 focusKeyword: "Nigeria 2027 budget"
-keyTakeaways: ["President Bola Tinubu is expected to present the 2027 Appropriation Bill to a joint session of the National Assembly on Tuesday 29 December 2026 at 1pm.", "As at 27 December, the size of the budget and its main figures had not been published, so any number moving around before the speech should be treated with care.", "Presentation day is the start, not the finish. Lawmakers still have to debate and pass the budget before it becomes law.", "Listen for fuel, food, transport, jobs, school fees, health and taxes. Those are the parts most likely to reach your pocket."]
+keyTakeaways: ["President Tinubu presented a ₦69.3 trillion budget for 2027 on Tuesday 29 December 2026. He called it the Budget of Continuity, Fiscal Transformation and Accelerated Development.", "Government hopes to collect ₦41.03 trillion. That still leaves about ₦28.27 trillion to find, mostly by borrowing. Paying old loans alone will take ₦19.50 trillion.", "The plan is built on ₦1,320 to the dollar, growth of 4.81% and average inflation of 12.64%. Please don't take those as promises. They are just the numbers government used to do its sums.", "There is some good news on tax, but it is not law yet. The tax-free level may rise from ₦800,000 to ₦1.2 million a year, and company tax may drop from 30% to 25%. Lawmakers still have to agree."]
 category: "budgeting"
 tags: ["Budgeting", "Explainer"]
-sources: [{publisher: "Punch", title: "Reps confirm Tinubu's Dec 29 2027 budget presentation (22 Dec 2026)", url: "https://punchng.com/reps-confirm-tinubus-dec-29-budget-presentation/"}, {publisher: "Premium Times", title: "Tinubu to present 2027 budget before National Assembly (22 Dec 2026)", url: "https://www.premiumtimesng.com/news/top-news/934291-tinubu-to-present-2027-budget-before-national-assembly.html"}]
+sources: [{publisher: "Premium Times", title: "Tinubu presents 2027 budget to National Assembly (LIVE UPDATES) (29 Dec 2026)", url: "https://www.premiumtimesng.com/news/top-news/934291-tinubu-to-present-2027-budget-before-national-assembly.html"}, {publisher: "Nigerian Waves", title: "Tinubu Presents N69.3trn 2027 Budget To National Assembly (29 Dec 2026)", url: "https://nigerianwaves.com/tinubu-presents-n69-3trn-budget-national-assembly/"}, {publisher: "Punch", title: "Reps confirm Tinubu's Dec 29 2027 budget presentation (22 Dec 2026)", url: "https://punchng.com/reps-confirm-tinubus-dec-29-budget-presentation/"}]
 image: "/images/posts/nigeria-2027-budget-what-it-means-for-you.webp"
 imageAlt: "Nigerian family at home working through household costs with a notebook and calculator"
 ---
 
-On **Tuesday 29 December 2026 at 1pm**, President Bola Tinubu is expected to stand before senators and House of Representatives members together and present the **2027 budget**. You will hear a lot of big numbers that day. Some will matter to you. Many will not, at least not straight away.
+Okay, budget day has come and gone. On **Tuesday 29 December 2026**, President Bola Tinubu stood before senators and House members and presented the **2027 budget**. The name he gave it is long — **Budget of Continuity, Fiscal Transformation and Accelerated Development** — but the number everybody will remember is **₦69.3 trillion**.
 
-We are writing this before the speech, and we want to be straight with you: **the figures are not out yet**. As at Sunday 27 December, nobody outside government had published the size of the budget or how the money is shared. So if a message on WhatsApp already tells you the exact total, please hold on. Wait for the speech itself.
+You may have seen ₦68 trillion flying around before the speech. That one was not correct. This is why we always tell you to wait small before you believe any figure moving around on WhatsApp.
 
-> **The short answer.** Tuesday is presentation day, not payday and not price-change day. The President lays out the plan, lawmakers debate it, and only after they pass it and it is signed does it become law. What you should listen for is anything touching fuel, food, transport, jobs, school fees, health care and taxes, because those reach ordinary homes first.
+> **Let me put it simply.** Government wants to spend ₦69.3 trillion in 2027. It hopes to collect ₦41.03 trillion. So about ₦28.27 trillion is still missing, and government will mostly borrow to cover it. The part that may sweeten things for workers is the tax relief, but please don't celebrate yet. Lawmakers still have to pass it first.
 
-![Nigeria 2027 budget at a glance: President Tinubu presents the budget on Tuesday 29 December 2026 at 1pm to a joint session of the National Assembly. The figures were not published as at 27 December, so treat early numbers with care. Presentation is only the start; lawmakers must still debate and pass it. Listen for fuel, food, transport, jobs, school fees, health and taxes.](/images/posts/nigeria-2027-budget-dec27.svg)
+![Nigeria 2027 budget at a glance, updated 29 December 2026: total spending ₦69.3 trillion, expected revenue ₦41.03 trillion, gap about ₦28.27 trillion, debt service ₦19.50 trillion, capital spending ₦26.83 trillion. Tax-free income level proposed to rise to ₦1.2 million. Lawmakers must still debate and pass the budget.](/images/posts/nigeria-2027-budget-dec29.svg)
 
-## What actually happens on budget day?
+## So where is all this money going?
 
-Think of it like a family meeting where the head of the house brings a spending plan for the year. He says how much the house expects to earn, how much it wants to spend, and what the big items are. The rest of the family can argue, adjust and ask questions before everybody agrees.
+Think of it like planning money for a big house. You write down what you expect to earn, what you want to spend, and then you face the part that is not enough. That is basically what happened here, just with much bigger numbers.
 
-For the country, it works in stages:
+- **Total spending: ₦69.3 trillion.** To compare, the revised 2026 budget signed on 16 December is ₦66.45 trillion. So this new plan is about ₦2.85 trillion bigger.
+- **Money government hopes to collect: ₦41.03 trillion.** This should come from oil, taxes and other places. If the money does not come in as planned, government will borrow more, or some projects will slow down. Sometimes both.
+- **The missing part: about ₦28.27 trillion.** That is spending minus expected income. Government must find it somewhere, mainly through borrowing. And borrowing is not free. The interest will still be waiting tomorrow.
+- **Paying old loans: ₦19.50 trillion.** This one is heavy. Almost half of the money government hopes to collect will go to repaying old loans and interest. After that, you can see why money for other things becomes tight.
+- **Projects: ₦26.83 trillion.** Roads, power, schools, hospitals and other projects fall here. This is the part you should be able to see in your area — if the money is released and used well.
+- **Statutory transfers: ₦4.15 trillion.** This is money the law says must go to certain bodies, like the judiciary and the National Assembly.
+- **Running costs: about ₦18.82 trillion.** Salaries, overheads and the everyday cost of running government, based on the figures from the speech.
 
-1. **The President presents the plan** to the National Assembly. That is the 29 December speech.
-2. **Lawmakers study and debate it.** Committees call ministries to explain their parts.
-3. **The Assembly passes a version.** It may not be exactly the version the President brought.
-4. **The President signs it.** Only then is it law, and only then can government spend under it.
+## The numbers government is hoping will behave
 
-So when you hear a promise on Tuesday, hear it as a plan, not a done deal. A road, a subsidy or a new allowance mentioned in the speech still has to survive debate and then actual release of money. That gap is where many budget promises quietly die, and it is why we will keep checking after the applause.
+Every budget has some hope inside it. Government picks numbers for the dollar, growth and inflation, then plans around them. If those numbers behave, fine. If they don't, the whole plan starts to shake.
 
-## The numbers that matter, in plain words
+- **Dollar: ₦1,320.** Please, read this one well. This is not government promising that you will buy dollars at ₦1,320. It is just the rate they used for their calculations. The rate you meet at the bank or bureau de change can be different. Our [dollar rate guide](/dollar-rate-nigeria-official-vs-parallel/) explains that side better.
+- **Growth: 4.81%.** Government believes the economy will grow at that pace in 2027.
+- **Inflation: 12.64% on average.** That still means prices going up, just not as fast as before. It does not mean rice, transport or rent will suddenly become cheap again.
+- **Oil:** We checked the speech reports on 29 December and did not see the oil price or barrels-per-day target for 2027. We will add them when the full details come out. No need to guess, because oil money still matters a lot to Nigeria.
 
-You do not need an economics degree to follow budget day. Five things carry most of the story:
+## The tax part — this is where many people will smile
 
-- **Total spending.** How much government wants to spend in 2027, in trillions of naira. Bigger is not automatically better. What matters is what the money buys.
-- **Expected income.** How much government hopes to collect from oil, taxes and other sources. If this hope is too rosy, borrowing fills the gap.
-- **The deficit.** The shortfall between spending and income. A deficit is normal; a very large one means more borrowing and more interest to pay later.
-- **Oil price and production guesses.** Nigeria still leans on oil money, so the budget assumes a price per barrel and a number of barrels per day. If reality falls short, plans get squeezed.
-- **Exchange rate guess.** The naira rate government uses for its sums. It is a planning figure, not a promise of what you will pay for dollars. Our [dollar rate guide](/dollar-rate-nigeria-official-vs-parallel/) explains why the official and parallel rates can tell different stories.
+Two tax changes stood out. But remember, lawmakers still have to agree before any of this becomes law.
 
-If a report gives you only the total spending and nothing else, you are getting the headline without the story. The income side and the deficit tell you how much of the plan is paid for and how much is borrowed.
+**If you earn a salary,** the tax-free level may rise from **₦800,000 to ₦1.2 million a year**. In plain words, more of your income would be left alone before tax starts. If you earn around ₦100,000 a month, this could leave a little more in your take-home pay — once it is passed and your office updates payroll.
 
-## What to listen for, for your own pocket
+**If you run a company,** company income tax may drop from **30% to 25%**. Small businesses that qualify would keep paying zero. The idea is simple: let businesses keep more money so they can grow and hire people. Whether that job will reach your street is another matter. Don't count any job until you see a real vacancy.
 
-Most of us do not eat budget totals. We feel budgets through prices and pay. So while the speech runs, listen with your own life in mind:
+Some other tax changes already start on 1 January 2027, separate from this budget. We talked about those in our [January tax changes guide](/nigeria-tax-changes-january-2027-explained/).
 
-**Fuel and transport.** Any mention of petrol pricing, gas for cooking, buses, trains or road repairs can reach your transport fare and your kitchen. If nothing is said, that silence is also information.
+## Okay, but what does this mean for your pocket?
 
-**Food.** Money for farming, fertiliser, storage and rural roads is meant to help food supply. It does not cut the price of rice next week, but over a year it can matter. Our [Christmas food prices guide](/christmas-food-prices-nigeria-2026/) shows how hard food costs have already pressed families.
+**Transport and fuel:** This speech alone will not reduce your bus fare tomorrow morning. Watch petrol and cooking gas prices in January. Also watch whether road projects near you actually move, not just appear in speeches.
 
-**Jobs and wages.** Public works, youth programmes and any word on salaries touch income directly. Remember that a budget line is not a job offer. Programmes still need rules, forms and honest screening, the same way grants do.
+**Food:** Money for farming, storage and rural roads can help over time. But it will not make rice cheap next week. Anybody who has been to the market recently knows how hard food prices have pressed families. Our [Christmas food prices guide](/christmas-food-prices-nigeria-2026/) shows that clearly.
 
-**School and health.** Education and health allocations decide whether classrooms and hospitals get staff and supplies. If you pay school fees, this is your section. Our guide on [saving for school fees every term](/how-to-save-for-school-fees-every-term-in-nigeria/) can help you plan while government does its part, or fails to.
+**Jobs:** Lower company tax may help some employers hire. Projects can also create work. Still, a budget line is not a job offer. Real jobs need real openings, fair screening and people actually getting paid.
 
-**Taxes.** New tax measures often hide inside budget speeches. Some tax changes already start on 1 January 2027, and we have explained those separately in our [January tax changes guide](/nigeria-tax-changes-january-2027-explained/). On Tuesday, listen for anything extra, and for who exactly would pay it.
+**School and health:** We did not see the full amounts for education, health and other areas in the speech reports checked on 29 December. Those details usually come later with the full budget documents. We will update this guide when they are out. For now, if school fees are worrying you, our guide on [saving for school fees every term](/how-to-save-for-school-fees-every-term-in-nigeria/) may help you plan small-small.
 
-**Support for poor households.** Cash transfers and similar programmes may get fresh money or new rules. If you hear a figure, ask the next question: who qualifies, how do they register, and when does money actually move? A big total shared among very many people can still be small per person.
+**Borrowing:** About ₦28.27 trillion is a lot to borrow. When government borrows heavily, interest rates can stay high and small businesses may find loans harder or more expensive. So even if inflation slows down, loan offers may not become friendly quickly.
 
-## Please be careful with early figures
+## What happens now?
 
-Budget season brings confident nonsense. Screenshots with totals, tables with no source, and voice notes explaining what the President "has decided" before he has spoken. Some of it is guesswork dressed as news. Some of it is old budget figures recycled with a new year pasted on top.
+Presentation is just the beginning. The budget has not become law yet.
 
-A simple habit protects you: if the figure did not come from the speech, the budget document, or a newsroom naming where it got it, treat it as talk. We will update this guide after the presentation with the real figures from the speech, and we will say clearly what changed.
+1. **Lawmakers will debate it.** The President also sent the 2027–2029 Medium-Term Expenditure Framework and Fiscal Strategy Paper to the National Assembly on 29 December. Don't let the long name scare you. It is basically the longer plan behind the budget.
+2. **Committees will question ministries and agencies.** They will ask how each part of the money will be spent.
+3. **Senate and House will pass their version.** It may not be exactly what the President presented. Even the tax relief can change.
+4. **The President signs it.** Only then does it become law, and only then can government spend under it properly.
 
-## How to plan your own money around it
+One more thing to watch: the revised 2026 budget runs until 31 March 2027. So for a while, two budgets will be running side by side. The President promised to end that kind of overlap. We will keep an eye on whether it really ends.
 
-You cannot control the national budget, but you can refuse to be surprised by it.
+## How should you plan your own money?
 
-- **Keep January gentle.** December spending plus January school fees is already a hard combination. A budget speech does not change that maths.
-- **Watch prices, not just promises.** If transport or food prices move in January, your plan should move too, whatever the speech said.
-- **Do not borrow on a promise.** If a programme sounds like money coming your way, wait until registration is real and free before you spend in hope.
-- **Use the quiet days well.** Our [budget calculator](/tools/budget-calculator/) can help you set January straight, and the [50/30/20 budget guide](/5030-20-budget-rule-for-nigerians/) gives a simple frame if your income is steady.
+- **Take January gently.** December spending plus January school fees is already a heavy load for many families. A budget speech does not change that.
+- **Don't spend the tax relief before it arrives.** Wait until it becomes law and you see it in your pay.
+- **Watch real prices, not just promises.** If transport or food prices move in January, adjust your plan quickly.
+- **Use the quiet days to arrange yourself.** Our [budget calculator](/tools/budget-calculator/) can help you set January straight. If your income is steady, the [50/30/20 budget guide](/5030-20-budget-rule-for-nigerians/) is also a simple way to share your money.
 
-## Questions people ask
-
-**When is the 2027 budget presentation?**
-Tuesday 29 December 2026, at 1pm, before a joint session of the National Assembly in the House of Representatives chamber.
+## Questions people are asking
 
 **How big is the 2027 budget?**
-We do not know yet, and neither does anybody publishing a total before the speech. The figure becomes real when the President presents it.
+₦69.3 trillion. President Tinubu presented it on Tuesday 29 December 2026, and government hopes to collect ₦41.03 trillion.
 
-**Does the budget start working on 29 December?**
-No. Presentation starts the process. Lawmakers debate and pass it, the President signs it, and spending follows the signed law.
+**What is this deficit people keep mentioning?**
+It is the missing part. Government wants to spend ₦69.3 trillion but expects ₦41.03 trillion, so about ₦28.27 trillion is left to find, mostly through borrowing.
 
-**Will the budget cut prices in January?**
-Not by itself. Prices respond to fuel, exchange rate, supply and many other things. A budget can help over time, but please do not plan January spending around an instant price drop.
+**Will dollars now sell for ₦1,320?**
+No, please don't plan your money on that. ₦1,320 is just the rate government used for its sums. It is not the rate you will pay at a bank or bureau de change.
 
-**Where will EverydayNaira put the real figures?**
-Right in this guide, after the speech, with the date of the update shown. If you read this before Tuesday, come back after 1pm on the day.
+**Will my tax drop in January?**
+Not because of this speech alone. The tax-free level rising to ₦1.2 million and company tax dropping to 25% are still proposals. Lawmakers must pass them first.
 
-## The bottom line
+**Has the budget started working already?**
+No. Presentation only starts the process. Lawmakers must debate and pass it, then the President signs it.
 
-Tuesday will bring big numbers and fine speeches. Your job is smaller and more useful: listen for fuel, food, transport, jobs, school, health and taxes, ignore figures with no source, and remember that a presented budget is a plan still facing debate. We will do the heavy reading after the speech and bring the figures back to you in plain words.
+**Will prices come down in January?**
+Not by itself. Prices depend on fuel, dollars, supply and many other things. Government expects average inflation of 12.64% in 2027, which still means prices rising, only more slowly.
+
+## My honest take
+
+This budget is big, and a lot of it depends on borrowing. Government wants to spend ₦69.3 trillion, hopes to collect ₦41.03 trillion, and will use ₦19.50 trillion just to service old loans. That is the hard truth inside the big grammar.
+
+The tax relief is good news if lawmakers pass it. The project money can also help if it reaches real roads, schools, hospitals and power projects, not just paper.
+
+For your own house, keep it simple: don't spend money you have not received, watch January prices closely, and hold your budget tight until these promises start showing results you can see.
