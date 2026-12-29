@@ -1,41 +1,41 @@
 ---
-title: "Nigeria 2027 Budget: ₦69.3 Trillion Plan and What It Means for Your Money"
-seoTitle: "Nigeria 2027 Budget: ₦69.3 Trillion Explained"
+title: "Nigeria 2027 Budget: ₦69.38 Trillion Plan and What It Means for Your Money"
+seoTitle: "Nigeria 2027 Budget: ₦69.38 Trillion Explained"
 slug: "nigeria-2027-budget-what-it-means-for-you"
-description: "President Tinubu has presented a ₦69.3 trillion budget for 2027. Let's talk about what it really means for your salary, prices and everyday costs."
+description: "President Tinubu has presented a ₦69.38 trillion budget for 2027. Let's talk about what it really means for your salary, prices and everyday costs."
 date: "2026-12-27T08:00:00+01:00"
-updated: "2026-12-29T15:45:00+01:00"
+updated: "2026-12-29T21:55:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
-tagline: "₦69.3 trillion is the big number everybody will shout about. But for your house, the real questions are smaller: will prices calm down, will your tax drop, and will anything actually change where you live?"
+tagline: "₦69.38 trillion is the big number everybody will shout about. But for your house, the real questions are smaller: will prices calm down, will your tax drop, and will anything actually change where you live?"
 focusKeyword: "Nigeria 2027 budget"
-keyTakeaways: ["President Tinubu presented a ₦69.3 trillion budget for 2027 on Tuesday 29 December 2026. He called it the Budget of Continuity, Fiscal Transformation and Accelerated Development.", "Government hopes to collect ₦41.03 trillion. That still leaves about ₦28.27 trillion to find, mostly by borrowing. Paying old loans alone will take ₦19.50 trillion.", "The plan is built on ₦1,320 to the dollar, growth of 4.81% and average inflation of 12.64%. Please don't take those as promises. They are just the numbers government used to do its sums.", "There is some good news on tax, but it is not law yet. The tax-free level may rise from ₦800,000 to ₦1.2 million a year, and company tax may drop from 30% to 25%. Lawmakers still have to agree."]
+keyTakeaways: ["President Tinubu presented a ₦69.38 trillion budget for 2027 on Tuesday 29 December 2026. He called it the Budget of Continuity, Fiscal Transformation and Accelerated Growth.", "Government hopes to collect ₦41.03 trillion. That still leaves ₦28.35 trillion to find, mostly by borrowing. Paying old loans alone will take ₦19.50 trillion.", "The plan is built on ₦1,320 to the dollar, growth of 4.81% and average inflation of 12.64%. Please don't take those as promises. They are just the numbers government used to do its sums.", "There is some good news on tax, but it is not law yet. The tax-free level may rise from ₦800,000 to ₦1.2 million a year, and five tax reliefs are proposed, including company tax dropping to 25% for qualifying listed companies. Lawmakers still have to agree."]
 category: "budgeting"
 tags: ["Budgeting", "Explainer"]
-sources: [{publisher: "Premium Times", title: "Tinubu presents 2027 budget to National Assembly (LIVE UPDATES) (29 Dec 2026)", url: "https://www.premiumtimesng.com/news/top-news/934291-tinubu-to-present-2027-budget-before-national-assembly.html"}, {publisher: "Nigerian Waves", title: "Tinubu Presents N69.3trn 2027 Budget To National Assembly (29 Dec 2026)", url: "https://nigerianwaves.com/tinubu-presents-n69-3trn-budget-national-assembly/"}, {publisher: "Punch", title: "Reps confirm Tinubu's Dec 29 2027 budget presentation (22 Dec 2026)", url: "https://punchng.com/reps-confirm-tinubus-dec-29-budget-presentation/"}]
+sources: [{publisher: "Voice of Nigeria", title: "President Tinubu Sets $74 Oil Benchmark (29 Dec 2026)", url: "https://von.gov.ng/president-tinubu-sets-74-oil-benchmark/"}, {publisher: "ThisDay", title: "Tinubu Presents ₦69.38trn 2027 Budget to National Assembly (29 Dec 2026)", url: "https://thisday.com.ng/tinubu-presents-₦69-38trn-2027-budget-to-national-assembly/"}, {publisher: "Nairametrics", title: "Tinubu unveils five tax cuts for workers, businesses and investors in 2027 (29 Dec 2026)", url: "https://nairametrics.com/2026/12/29/tinubu-unveils-five-tax-cuts-for-workers-businesses-and-investors-in-2027/"}]
 image: "/images/posts/nigeria-2027-budget-what-it-means-for-you.webp"
 imageAlt: "Nigerian family at home working through household costs with a notebook and calculator"
 ---
 
-Okay, budget day has come and gone. On **Tuesday 29 December 2026**, President Bola Tinubu stood before senators and House members and presented the **2027 budget**. The name he gave it is long — **Budget of Continuity, Fiscal Transformation and Accelerated Development** — but the number everybody will remember is **₦69.3 trillion**.
+Okay, budget day has come and gone. On **Tuesday 29 December 2026**, President Bola Tinubu stood before senators and House members and presented the **2027 budget**. The name he gave it is long — **Budget of Continuity, Fiscal Transformation and Accelerated Growth** — but the number everybody will remember is **₦69.38 trillion**.
 
 You may have seen ₦68 trillion flying around before the speech. That one was not correct. This is why we always tell you to wait small before you believe any figure moving around on WhatsApp.
 
-> **Let me put it simply.** Government wants to spend ₦69.3 trillion in 2027. It hopes to collect ₦41.03 trillion. So about ₦28.27 trillion is still missing, and government will mostly borrow to cover it. The part that may sweeten things for workers is the tax relief, but please don't celebrate yet. Lawmakers still have to pass it first.
+> **Let me put it simply.** Government wants to spend ₦69.38 trillion in 2027. It hopes to collect ₦41.03 trillion. So ₦28.35 trillion is still missing, and government will mostly borrow to cover it. The part that may sweeten things for workers is the tax relief, but please don't celebrate yet. Lawmakers still have to pass it first.
 
-![Nigeria 2027 budget at a glance, updated 29 December 2026: total spending ₦69.3 trillion, expected revenue ₦41.03 trillion, gap about ₦28.27 trillion, debt service ₦19.50 trillion, capital spending ₦26.83 trillion. Tax-free income level proposed to rise to ₦1.2 million. Lawmakers must still debate and pass the budget.](/images/posts/nigeria-2027-budget-dec29.svg)
+![Nigeria 2027 budget at a glance, updated 29 December 2026: total spending ₦69.38 trillion, expected revenue ₦41.03 trillion, gap ₦28.35 trillion, debt service ₦19.50 trillion, capital spending ₦26.83 trillion. Tax-free income level proposed to rise to ₦1.2 million. Lawmakers must still debate and pass the budget.](/images/posts/nigeria-2027-budget-dec29.svg)
 
 ## So where is all this money going?
 
 Think of it like planning money for a big house. You write down what you expect to earn, what you want to spend, and then you face the part that is not enough. That is basically what happened here, just with much bigger numbers.
 
-- **Total spending: ₦69.3 trillion.** To compare, the revised 2026 budget signed on 16 December is ₦66.45 trillion. So this new plan is about ₦2.85 trillion bigger.
+- **Total spending: ₦69.38 trillion.** To compare, the revised 2026 budget signed on 16 December is ₦66.45 trillion. So this new plan is about ₦2.85 trillion bigger.
 - **Money government hopes to collect: ₦41.03 trillion.** This should come from oil, taxes and other places. If the money does not come in as planned, government will borrow more, or some projects will slow down. Sometimes both.
-- **The missing part: about ₦28.27 trillion.** That is spending minus expected income. Government must find it somewhere, mainly through borrowing. And borrowing is not free. The interest will still be waiting tomorrow.
+- **The missing part: ₦28.35 trillion.** That is spending minus expected income. Government must find it somewhere, mainly through borrowing. And borrowing is not free. The interest will still be waiting tomorrow.
 - **Paying old loans: ₦19.50 trillion.** This one is heavy. Almost half of the money government hopes to collect will go to repaying old loans and interest. After that, you can see why money for other things becomes tight.
 - **Projects: ₦26.83 trillion.** Roads, power, schools, hospitals and other projects fall here. This is the part you should be able to see in your area — if the money is released and used well.
 - **Statutory transfers: ₦4.15 trillion.** This is money the law says must go to certain bodies, like the judiciary and the National Assembly.
-- **Running costs: about ₦18.82 trillion.** Salaries, overheads and the everyday cost of running government, based on the figures from the speech.
+- **Day-to-day running costs: ₦21.33 trillion.** Salaries, overheads and the everyday cost of running government, not counting loan payments. Please don't just add every figure in this list together and expect ₦69.38 trillion — some parts overlap. For example, the project money already includes the project part of those statutory transfers.
 
 ## The numbers government is hoping will behave
 
@@ -44,17 +44,23 @@ Every budget has some hope inside it. Government picks numbers for the dollar, g
 - **Dollar: ₦1,320.** Please, read this one well. This is not government promising that you will buy dollars at ₦1,320. It is just the rate they used for their calculations. The rate you meet at the bank or bureau de change can be different. Our [dollar rate guide](/dollar-rate-nigeria-official-vs-parallel/) explains that side better.
 - **Growth: 4.81%.** Government believes the economy will grow at that pace in 2027.
 - **Inflation: 12.64% on average.** That still means prices going up, just not as fast as before. It does not mean rice, transport or rent will suddenly become cheap again.
-- **Oil:** We checked the speech reports on 29 December and did not see the oil price or barrels-per-day target for 2027. We will add them when the full details come out. No need to guess, because oil money still matters a lot to Nigeria.
+- **Oil: $74 a barrel, and 1.9 million barrels a day.** Those are the price and production government used for its sums. If oil sells for less, or Nigeria pumps less, the money coming in can fall short and borrowing can rise. That is why this part matters to your pocket too, even if you never go near an oil well.
 
-## The tax part — this is where many people will smile
+## The tax part — five sweeteners, but none is law yet
 
-Two tax changes stood out. But remember, lawmakers still have to agree before any of this becomes law.
+President Tinubu also sent lawmakers a Finance Bill with five tax reliefs. Good news, yes. But please hold your celebration small — lawmakers still have to pass it, and the final version can change.
 
-**If you earn a salary,** the tax-free level may rise from **₦800,000 to ₦1.2 million a year**. In plain words, more of your income would be left alone before tax starts. If you earn around ₦100,000 a month, this could leave a little more in your take-home pay — once it is passed and your office updates payroll.
+**1. More of your salary left alone.** The tax-free level may rise from **₦800,000 to ₦1.2 million a year**, and rent relief for low-income earners stays. If you earn ₦100,000 or ₦150,000 a month, our [₦1.2 million tax-free explainer](/nigeria-1-2m-tax-free-paye-proposal-explained/) shows what that could do to your payslip.
 
-**If you run a company,** company income tax may drop from **30% to 25%**. Small businesses that qualify would keep paying zero. The idea is simple: let businesses keep more money so they can grow and hire people. Whether that job will reach your street is another matter. Don't count any job until you see a real vacancy.
+**2. Lower tax for some big listed companies.** Company tax may drop from **30% to 25%**, but only for companies listed on the Nigerian Exchange where at least 20% of the shares are in public hands. Small companies that qualify keep paying zero.
 
-Some other tax changes already start on 1 January 2027, separate from this budget. We talked about those in our [January tax changes guide](/nigeria-tax-changes-january-2027-explained/).
+**3. Help for people selling Nigerian goods abroad.** If you export non-oil goods and bring the money back through official channels, the profit may become tax-free again.
+
+**4. Help for long-term share investors.** If you buy listed shares, hold them for at least one year and later sell in phases, you may not pay capital gains tax on that sale. Capital gains tax is simply tax on the profit when you sell something for more than you paid.
+
+**5. Cheaper imports for essentials and factories.** Food, medicines, school materials, raw materials and machinery may be freed from the 4% customs charge on imports. If importers pass that saving on, it can help prices. If they pocket it, you will not feel it at the market. We will watch.
+
+Some other tax changes already start on 1 January 2027, separate from this budget. We talked about those in our [January tax changes guide](/nigeria-tax-changes-january-2027-explained/). Please don't mix the two together — that is where plenty of confusion is coming from.
 
 ## Okay, but what does this mean for your pocket?
 
@@ -66,7 +72,7 @@ Some other tax changes already start on 1 January 2027, separate from this budge
 
 **School and health:** We did not see the full amounts for education, health and other areas in the speech reports checked on 29 December. Those details usually come later with the full budget documents. We will update this guide when they are out. For now, if school fees are worrying you, our guide on [saving for school fees every term](/how-to-save-for-school-fees-every-term-in-nigeria/) may help you plan small-small.
 
-**Borrowing:** About ₦28.27 trillion is a lot to borrow. When government borrows heavily, interest rates can stay high and small businesses may find loans harder or more expensive. So even if inflation slows down, loan offers may not become friendly quickly.
+**Borrowing:** ₦28.35 trillion is a lot to borrow. When government borrows heavily, interest rates can stay high and small businesses may find loans harder or more expensive. So even if inflation slows down, loan offers may not become friendly quickly.
 
 ## What happens now?
 
@@ -89,10 +95,10 @@ One more thing to watch: the revised 2026 budget runs until 31 March 2027. So fo
 ## Questions people are asking
 
 **How big is the 2027 budget?**
-₦69.3 trillion. President Tinubu presented it on Tuesday 29 December 2026, and government hopes to collect ₦41.03 trillion.
+₦69.38 trillion. President Tinubu presented it on Tuesday 29 December 2026, and government hopes to collect ₦41.03 trillion.
 
 **What is this deficit people keep mentioning?**
-It is the missing part. Government wants to spend ₦69.3 trillion but expects ₦41.03 trillion, so about ₦28.27 trillion is left to find, mostly through borrowing.
+It is the missing part. Government wants to spend ₦69.38 trillion but expects ₦41.03 trillion, so ₦28.35 trillion is left to find, mostly through borrowing.
 
 **Will dollars now sell for ₦1,320?**
 No, please don't plan your money on that. ₦1,320 is just the rate government used for its sums. It is not the rate you will pay at a bank or bureau de change.
@@ -108,7 +114,7 @@ Not by itself. Prices depend on fuel, dollars, supply and many other things. Gov
 
 ## My honest take
 
-This budget is big, and a lot of it depends on borrowing. Government wants to spend ₦69.3 trillion, hopes to collect ₦41.03 trillion, and will use ₦19.50 trillion just to service old loans. That is the hard truth inside the big grammar.
+This budget is big, and a lot of it depends on borrowing. Government wants to spend ₦69.38 trillion, hopes to collect ₦41.03 trillion, leaving a ₦28.35 trillion deficit, and will use ₦19.50 trillion just to service old loans. That is the hard truth inside the big grammar.
 
 The tax relief is good news if lawmakers pass it. The project money can also help if it reaches real roads, schools, hospitals and power projects, not just paper.
 
