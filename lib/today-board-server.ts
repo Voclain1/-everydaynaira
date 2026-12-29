@@ -45,6 +45,9 @@ import {
  */
 
 const CBN_RATES_URL = "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html";
+// The rates page loads its table by script, so the HTML carries no
+// rows; this is the CBN's own JSON feed behind that table.
+const CBN_NFEM_API_URL = "https://www.cbn.gov.ng/api/GetAllNFEM_RatesGRAPH";
 
 const MONTH_INDEX: Record<string, string> = {
   january: "01", february: "02", march: "03", april: "04",
@@ -96,6 +99,41 @@ export function parseCbnNfemClose(html: string): OfficialDollar | null {
   return { rate: closing, asOf };
 }
 
+/**
+ * Parse the newest row of the CBN NFEM JSON feed. Rows carry
+ * ratedate "December-24-2026", closingrate, highestrate, lowestrate
+ * and weightedAvgRate — the closing rate is the board figure, never
+ * the weighted average some headlines mislabel as the close.
+ */
+export function parseCbnNfemApi(json: string): OfficialDollar | null {
+  let rows: unknown;
+  try {
+    rows = JSON.parse(json);
+  } catch {
+    return null;
+  }
+  if (!Array.isArray(rows) || rows.length === 0) return null;
+
+  let best: OfficialDollar | null = null;
+  for (const row of rows) {
+    if (!row || typeof row !== "object") continue;
+    const r = row as Record<string, unknown>;
+    const date = /^([A-Za-z]+)-(\d{1,2})-(\d{4})$/.exec(String(r.ratedate ?? ""));
+    if (!date) continue;
+    const month = MONTH_INDEX[date[1].toLowerCase()];
+    if (!month) continue;
+    const asOf = `${date[3]}-${month}-${date[2].padStart(2, "0")}`;
+    const closing = Number(r.closingrate);
+    const highest = Number(r.highestrate);
+    const lowest = Number(r.lowestrate);
+    if (![closing, highest, lowest].every((n) => Number.isFinite(n))) continue;
+    if (closing < 500 || closing > 5000) continue;
+    if (lowest > highest || closing < lowest || closing > highest) continue;
+    if (!best || asOf > best.asOf) best = { rate: closing, asOf };
+  }
+  return best;
+}
+
 function addDays(iso: string, days: number): string {
   const d = new Date(`${iso}T12:00:00Z`);
   d.setUTCDate(d.getUTCDate() + days);
@@ -110,11 +148,25 @@ function formatNaira(rate: number): string {
 }
 
 async function fetchOfficialDollar(): Promise<OfficialDollar | null> {
+  const headers = { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" };
+  try {
+    // One CBN fetch an hour at most; readers never wait on CBN.
+    const res = await fetch(CBN_NFEM_API_URL, {
+      next: { revalidate: 3600 },
+      headers,
+      signal: AbortSignal.timeout(8000),
+    });
+    if (res.ok) {
+      const parsed = parseCbnNfemApi(await res.text());
+      if (parsed) return parsed;
+    }
+  } catch {
+    // fall through to the page parse
+  }
   try {
     const res = await fetch(CBN_RATES_URL, {
-      // One CBN fetch an hour at most; readers never wait on CBN.
       next: { revalidate: 3600 },
-      headers: { "user-agent": "EverydayNaira Today Board (everydaynaira.com)" },
+      headers,
       signal: AbortSignal.timeout(8000),
     });
     if (!res.ok) return null;

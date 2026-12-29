@@ -23,7 +23,7 @@ export type TodayBoardItem = {
 };
 
 /** Last day the whole board was checked by a person. */
-export const TODAY_BOARD_CHECKED = "2026-12-27";
+export const TODAY_BOARD_CHECKED = "2026-12-29";
 
 /**
  * Board figures. The official dollar refreshes itself from the Central
@@ -42,13 +42,13 @@ export const TODAY_BOARD: TodayBoardItem[] = [
     id: "dollar-official",
     label: "Dollar — official",
     value: "₦1,396.50",
-    note: "NFEM close, 24 Dec · markets reopen 29 Dec",
+    note: "NFEM close, 24 Dec · 29 Dec close not yet published by CBN",
     href: "/dollar-rate-nigeria-official-vs-parallel/",
     asOf: "2026-12-24",
-    checkedAt: "2026-12-27",
+    checkedAt: "2026-12-29",
     sourceName: "Central Bank of Nigeria",
     sourceUrl: "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html",
-    staleAfter: "2026-12-29",
+    staleAfter: "2026-12-30",
     auto: true,
   },
   {
