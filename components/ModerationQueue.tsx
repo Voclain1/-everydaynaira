@@ -67,7 +67,7 @@ export function ModerationQueue() {
       if (!mounted) return;
       if (fetchError) setLoadError(fetchError.message);
       else {
-        const rows = (data ?? []) as (PendingComment & {
+        const rows = (data ?? []) as unknown as (PendingComment & {
           parent_id?: string | null;
           is_editorial?: boolean;
         })[];

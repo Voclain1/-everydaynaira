@@ -133,7 +133,7 @@ export default async function AdminPage() {
   if (checkinsRes.error) loadErrors.push(`check-ins list: ${checkinsRes.error.message}`);
 
   const profileRows = (profilesRes.data ?? []) as ProfileRow[];
-  const comments = (commentsRes.data ?? []) as CommentRow[];
+  const comments = (commentsRes.data ?? []) as unknown as CommentRow[];
   const recentCheckins = (checkinsRes.data ?? []) as { user_id: string; answer: string; created_at: string }[];
 
   // auth.users is the source of truth for accounts (a profile row is

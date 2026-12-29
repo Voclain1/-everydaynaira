@@ -179,7 +179,7 @@ export function Comments({ slug }: { slug: string }) {
         .order("created_at", { ascending: true });
     load(true).then(async (first) => {
       const { data } = first.error ? await load(false) : first;
-      if (mounted) setComments((data ?? []) as CommentRow[]);
+      if (mounted) setComments((data ?? []) as unknown as CommentRow[]);
     });
     return () => {
       mounted = false;

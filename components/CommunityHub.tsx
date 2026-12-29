@@ -65,7 +65,7 @@ export function CommunityHub() {
       };
       const first = await query(true);
       const { data } = first.error ? await query(false) : first;
-      if (live) set((data ?? []) as Row[]);
+      if (live) set((data ?? []) as unknown as Row[]);
     };
     load("community-questions", setQuestions);
     load("price-reports", setPrices);
