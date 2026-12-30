@@ -1,6 +1,7 @@
 ---
 slug: "sms-alert-charges-in-nigeria"
 title: "SMS Alert Charges in Nigeria: What Banks Can Charge and How to Reduce Them"
+seoTitle: "SMS Alert Charges in Nigeria: What Banks Can Charge"
 description: "Understand CBN SMS alert charge rules in Nigeria, when notifications should be free, how to audit deductions and whether you can switch to email alerts."
 tagline: "A few naira per SMS may look harmless until you count the messages. The key question is whether each charge matches the service delivered."
 focusKeyword: "SMS alert charges in Nigeria"

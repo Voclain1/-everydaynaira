@@ -1,5 +1,6 @@
 ---
 title: "Bank Transfer Failed but Money Was Deducted in Nigeria: What to Do"
+seoTitle: "Failed Transfer but Debited? What to Do in Nigeria"
 slug: "bank-transfer-failed-but-debited-in-nigeria"
 date: "2026-11-19T16:47:00+01:00"
 updated: "2026-12-27T08:00:00+01:00"

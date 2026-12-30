@@ -1,6 +1,7 @@
 ---
 slug: "how-to-budget-150000-to-250000-naira-salary-in-nigeria"
 title: "How to Budget a ₦150,000–₦250,000 Salary in Nigeria (Real Examples)"
+seoTitle: "Budget a ₦150,000–₦250,000 Salary in Nigeria"
 description: "A practical Nigerian salary budget with separate ₦150,000 and ₦250,000 take-home examples for food, transport, rent, bills and savings."
 tagline: "A budget has to survive your actual transport, food and housing costs, not an attractive percentage chart."
 focusKeyword: "how to budget 150000 salary in Nigeria"

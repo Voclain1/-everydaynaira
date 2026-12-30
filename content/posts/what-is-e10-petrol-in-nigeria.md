@@ -1,7 +1,7 @@
 ---
 slug: "what-is-e10-petrol-in-nigeria"
 title: "What Is E10 Petrol in Nigeria? The Cheaper Fuel, Explained Simply"
-description: "Checked 28 December 2026: E10 petrol is ₦1,080 per litre at only four NNPC stations, and NNPC made no new cut that day. See where E10 sells and which cars should be careful."
+description: "Checked 28 December 2026: E10 petrol is ₦1,080 per litre at only four NNPC stations. See where E10 sells and which cars should be careful."
 tagline: "A new, cheaper petrol is on sale at four stations in Lagos and Abuja. Before you join the queue, know what is inside it and whether your car can take it."
 focusKeyword: "what is E10 petrol Nigeria"
 keyTakeaways: ["E10 is petrol mixed with 10% ethanol. It is 90% normal petrol.", "The test started on 7 December 2026 at four NNPC stations: Yaba and Trade Fair in Lagos, Lugbe and Mabushi in Abuja.", "At the launch station it sold for about ₦1,080 to ₦1,083 per litre, about ₦110 less than regular NNPC petrol at ₦1,190.", "On a 40-litre fill, that saving is about ₦4,400.", "Nobody is forced to buy it. Regular petrol is still on sale, and older cars should check first."]

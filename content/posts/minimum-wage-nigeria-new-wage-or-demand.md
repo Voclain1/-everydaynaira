@@ -2,7 +2,7 @@
 title: "New Minimum Wage in Nigeria: Labour Wants Talks Now — But ₦70,000 Is Still the Wage Today"
 seoTitle: "New Minimum Wage Nigeria: What Labour Asked For"
 slug: "minimum-wage-nigeria-new-wage-or-demand"
-description: "Labour demanded minimum-wage talks on 21 December 2026 and the TUC wants yearly inflation-linked rises. Nothing has changed yet: the wage is still ₦70,000, with review due 1 June 2027."
+description: "Labour demanded minimum-wage talks on 21 December 2026. Nothing has changed yet: the wage is still ₦70,000, with review due 1 June 2027."
 date: "2026-12-22T11:00:00+01:00"
 updated: "2026-12-22T11:00:00+01:00"
 author: "editorial-desk"

@@ -248,7 +248,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: page.title,
     description: page.description,
     alternates: { canonical: `/tools/${slug}/` },
-    ...ogFor(slug, page.name),
+    ...ogFor(slug, page.name, { path: `/tools/${slug}/`, title: page.title, description: page.description }),
   };
 }
 

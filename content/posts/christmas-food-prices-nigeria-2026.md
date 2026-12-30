@@ -2,7 +2,7 @@
 slug: "christmas-food-prices-nigeria-2026"
 title: "Christmas Food Prices in Nigeria 2026: Rice, Garri and Chicken Cost More — Here Is the Market Maths"
 seoTitle: "Christmas Food Prices Nigeria 2026: Rice & Garri"
-description: "A 50kg bag of Royal Stallion rice jumped from ₦58,200 to ₦75,000 in one month in Lagos markets, and white garri rose 34.6%. Here is what Christmas cooking costs now and how to buy smart."
+description: "A 50kg bag of Royal Stallion rice jumped from ₦58,200 to ₦75,000 in one month in Lagos, and white garri rose 34.6%. See what Christmas cooking costs now."
 tagline: "Inflation eased. Christmas food did not get the memo. Here is what the market is really charging."
 focusKeyword: "Christmas food prices Nigeria 2026"
 keyTakeaways: ["In four Lagos markets surveyed by Nairametrics on 15 December 2026, a 50kg bag of Royal Stallion short-grain rice rose from ₦58,200 in November to ₦75,000 in December — up 28.9% in one month.", "Mama's Pride long-grain rice rose from ₦90,200 to ₦105,000 per 50kg bag (+16.4%), and white garri recorded the biggest jump: ₦26,000 to ₦35,000 per 50kg bag (+34.6%).", "Not everything rose: tomatoes, onions, pepper and palm oil got cheaper than in November. Of 61 items surveyed, 36 rose, 18 fell and 7 stayed the same.", "This sits beside the national picture: food inflation was 17.94% in November 2026 (NBS), even as headline inflation eased to 13.92%. Festive demand is pushing December staples higher still.", "Buy dry staples early if you can store them, compare at least two or three sellers, lean on the items that got cheaper, and protect your January money before you enter the market."]

@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   applicationName: SITE.name,
   icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }], apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }] },
   appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "default" },
-  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: SITE.name }] } },
-  openGraph: { type: "website", siteName: SITE.name, locale: SITE.locale, images: [{ url: "/og/home/", width: 1200, height: 630, alt: SITE.tagline }] },
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", url: absUrl("/"), siteName: SITE.name, locale: SITE.locale, title: `${SITE.name} - ${SITE.tagline}`, description: SITE.description, images: [{ url: "/og/home/", width: 1200, height: 630, alt: SITE.tagline }] },
   twitter: { card: "summary_large_image", images: ["/og/home/"] },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
 };
@@ -64,6 +64,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-NG" suppressHydrationWarning className={`${GeistSans.variable} ${GeistMono.variable} ${barlowCondensed.variable} ${barlow.variable}`}>
       <body className="min-h-screen">
+        {/* RSS autodiscovery lives here, not in metadata.alternates: every
+            page sets its own canonical, which replaces the layout
+            alternates object and would drop the feed link. */}
+        <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/feed.xml" />
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-lime focus:text-on-lime focus:px-4 focus:py-2">
           Skip to content

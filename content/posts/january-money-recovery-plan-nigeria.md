@@ -1,6 +1,7 @@
 ---
 slug: "january-money-recovery-plan-nigeria"
 title: "January Money Recovery Plan: School Fees, Rent and Transport After December"
+seoTitle: "January Money Recovery: Fees, Rent and Transport"
 description: "December spending is done, but school fees, rent and transport are waiting. Use this January recovery plan to list bills, cut waste and pay in order today."
 tagline: "January does not need panic or a loan app. It needs one honest list, bills paid in the right order, and a few weeks of careful spending."
 focusKeyword: "January budget recovery Nigeria school fees rent"

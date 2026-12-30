@@ -1,6 +1,7 @@
 ---
 slug: "treasury-bills-in-nigeria-explained"
 title: "Treasury Bills in Nigeria Explained Simply: How to Buy and What You Earn"
+seoTitle: "Treasury Bills in Nigeria: How to Buy, What You Earn"
 description: "Treasury bills in Nigeria explained simply: 91, 182 and 364-day tenors, minimums, discount vs true yield, tax, risks and how to buy through a bank."
 tagline: "A treasury bill is a short loan you give the Federal Government. You buy it at a discount, and the government pays you the full face value when it matures."
 focusKeyword: "treasury bills Nigeria how to buy"

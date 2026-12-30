@@ -1,7 +1,7 @@
 ---
 slug: "eurobond-and-dollar-mutual-funds-in-nigeria"
 title: "Eurobond and Dollar Mutual Funds in Nigeria Explained"
-description: "Eurobond and dollar mutual funds in Nigeria explained: what they hold, dollar denomination vs naira payment, SEC regulation, minimums, fees and currency risk both ways."
+description: "Eurobond and dollar funds in plain words: what they hold, dollar or naira payment, SEC regulation, minimums, fees and currency risk both ways."
 tagline: "A dollar fund pools your money with other people's money and buys dollar bonds and dollar deposits. Your units are priced in dollars, so the exchange rate can help you or hurt you."
 focusKeyword: "eurobond dollar mutual funds Nigeria"
 keyTakeaways: ["A Eurobond is a bond priced in a foreign currency, usually US dollars for Nigeria; the name does not mean it is in euros.", "Eurobond and dollar mutual funds mainly hold Federal Government and company Eurobonds, plus short-term dollar deposits or instruments.", "These funds are priced in dollars, but some managers accept naira and convert it at that day's exchange rate; always confirm before you pay.", "Minimums and fees differ by fund: dated examples range from $100 to $1,000 to start, so check the current fact sheet.", "Currency risk works both ways: if the naira strengthens, your dollars buy fewer naira when you convert back."]

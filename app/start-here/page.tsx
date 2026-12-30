@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "New to managing money in Nigeria? Follow six practical steps covering budgets, emergency savings, bank charges, borrowing and scam prevention.",
   alternates: { canonical: "/start-here/" },
-  ...ogFor("start-here", "Start here"),
+  ...ogFor("start-here", "Start here", { path: "/start-here/", title: "Start here: a clear path through the basics", description: "New to managing money in Nigeria? Follow six practical steps covering budgets, emergency savings, bank charges, borrowing and scam prevention." }),
 };
 
 const STEPS = [

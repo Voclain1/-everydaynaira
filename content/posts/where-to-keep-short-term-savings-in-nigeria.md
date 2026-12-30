@@ -2,7 +2,7 @@
 slug: "where-to-keep-short-term-savings-in-nigeria"
 title: "Where to Keep Short-Term Savings in Nigeria, Updated for the CBN Hold"
 seoTitle: "Where to Keep Short-Term Savings in Nigeria"
-description: "You have money you will need in a few weeks or months — rent, school fees, a shop restock. Here is where to keep it in Nigeria now that the CBN has held rates at 23%: savings accounts, money-market funds and Treasury bills, explained in plain words."
+description: "Money you will need soon — rent, school fees, a shop restock. With the CBN holding rates at 23%, see where it should sit: savings, funds or T-bills."
 tagline: "Short-term money needs a safe home, not a gamble. Here is how the three main options work, who each one fits, and how fast you can get your money back."
 focusKeyword: "where to keep short-term savings in Nigeria"
 keyTakeaways: ["Short-term savings is money you will need in weeks or months, so safety and quick access matter more than high returns.", "The CBN held the rate at 23% on 24 November 2026, so the minimum on ordinary savings accounts stays at 6.9% a year.", "A savings account is the easiest place to keep money you may need tomorrow, but it pays the least.", "Money-market funds and Treasury bills paid more than savings accounts in November 2026, but their rates change often and your money is locked for a while.", "Split the money by when you need it: money for this month stays in the bank, money for three months away can work a little harder."]

@@ -2,7 +2,7 @@
 slug: "dangote-diesel-price-cut-nigeria"
 title: "Dangote Cut Diesel to ₦1,380 — Will Your Generator, Fares and Food Follow?"
 seoTitle: "Dangote Diesel Cut to ₦1,380: Pump Price Truth"
-description: "Dangote cut diesel at the refinery gate to ₦1,380 per litre from 17 December 2026. Here is why that is not the pump price yet, and what to watch before fares or food get cheaper."
+description: "Dangote cut diesel at the refinery gate to ₦1,380 per litre from 17 December 2026. That is not the pump price yet — see what to watch first."
 tagline: "Good news at the refinery gate is not yet good news at the filling station. Here is the honest chain from gantry to your pocket."
 focusKeyword: "Dangote diesel price"
 keyTakeaways: ["Dangote Petroleum Refinery cut its diesel (AGO) gantry price by ₦120, from ₦1,500 to ₦1,380 per litre, effective Thursday 17 December 2026 — an 8% cut and the lowest since July 2026.", "₦1,380 is the refinery-gate price marketers pay. It is not the price you pay at a filling station, and no pump-price fall has been confirmed yet.", "Private depots in Lagos were already asking about ₦1,400 per litre before the cut, so Dangote moved to undercut them by ₦20 — that competition is the real story.", "Generator, transport and food savings only come if depots and stations pass the cut on. Watch depot prices first, then your local station board, over the next one to two weeks."]

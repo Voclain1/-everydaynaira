@@ -1,5 +1,6 @@
 ---
 title: "How to Pay Yourself From a Side Hustle (Without Killing the Business)"
+seoTitle: "Pay Yourself From a Side Hustle, Keep It Alive"
 slug: "how-to-pay-yourself-from-a-side-hustle"
 date: "2026-05-16T12:05:45+01:00"
 updated: "2026-11-01T12:00:00+01:00"

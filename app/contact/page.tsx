@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Contact us",
   description: "Get in touch with the EverydayNaira editorial team. For factual corrections, content questions, editorial enquiries, and partnership requests.",
   alternates: { canonical: "/contact/" },
-  ...ogFor("contact", "Contact EverydayNaira"),
+  ...ogFor("contact", "Contact EverydayNaira", { path: "/contact/", title: "Contact us", description: "Get in touch with the EverydayNaira editorial team. For factual corrections, content questions, editorial enquiries, and partnership requests." }),
 };
 
 export default function Contact() {

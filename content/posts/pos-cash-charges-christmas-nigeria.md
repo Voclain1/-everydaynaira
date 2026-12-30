@@ -2,7 +2,7 @@
 title: "POS Cash Charges This Christmas: Why Withdrawing ₦10,000 Now Costs More"
 seoTitle: "POS Charges Nigeria Christmas: Cash Squeeze Explained"
 slug: "pos-cash-charges-christmas-nigeria"
-description: "POS agents charged ₦200–₦400 per ₦10,000 in parts of Lagos on 21 December 2026, while some banks rationed counter cash. Here is why cash is scarce and how to pay less."
+description: "POS agents charged ₦200–₦400 per ₦10,000 in parts of Lagos on 21 December 2026, while some banks rationed counter cash. See how to pay less."
 date: "2026-12-23T13:00:00+01:00"
 updated: "2026-12-25T08:00:00+01:00"
 author: "editorial-desk"

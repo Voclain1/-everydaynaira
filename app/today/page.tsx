@@ -1,14 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { JsonLd } from "@/components/JsonLd";
 import { TodayBoard } from "@/components/HubSurfaces";
 import { boardDate, boardDisplay } from "@/lib/hub";
+import { absUrl, ogFor } from "@/lib/site";
 import { getTodayBoard } from "@/lib/today-board-server";
 
+const TITLE = "Today Board — prices and rates in Nigeria";
+const DESCRIPTION =
+  "Dollar, cooking gas, treasury bills, train fares and minimum wage figures for Nigeria, each with its date and source, checked before you pay.";
+
 export const metadata: Metadata = {
-  title: "Today Board — prices and rates in Nigeria",
-  description:
-    "Dollar, cooking gas, treasury bills, train fares and minimum wage figures for Nigeria, each with its date and source, checked before you pay.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/today/" },
+  ...ogFor("today", "Today Board: prices and rates in Nigeria", {
+    path: "/today/",
+    title: TITLE,
+    description: DESCRIPTION,
+  }),
 };
 
 // Refresh hourly so every auto-updated figure stays current.
@@ -18,6 +29,32 @@ export default async function Page() {
   const board = await getTodayBoard();
   return (
     <>
+      <div className="wrap pt-6">
+        <Breadcrumbs items={[{ name: "Today Board", href: "/today/" }]} />
+      </div>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": absUrl("/today/#webpage"),
+          url: absUrl("/today/"),
+          name: TITLE,
+          description: DESCRIPTION,
+          inLanguage: "en-NG",
+          isPartOf: { "@id": absUrl("/#website") },
+          dateModified: board.checkedAt,
+          mainEntity: {
+            "@type": "ItemList",
+            name: "Prices and rates checked for the Today Board",
+            itemListElement: board.items.map((x, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name: x.label,
+              url: absUrl(x.href),
+            })),
+          },
+        }}
+      />
       <TodayBoard initial={board} />
       <section className="wrap py-10">
         <h1 className="display text-4xl">How to use this board</h1>

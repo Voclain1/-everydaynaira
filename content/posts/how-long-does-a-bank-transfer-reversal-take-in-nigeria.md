@@ -1,7 +1,7 @@
 ---
 slug: "how-long-does-a-bank-transfer-reversal-take-in-nigeria"
 title: "How Long Does a Bank Transfer Reversal Actually Take in Nigeria?"
-description: "Your money was debited but the transfer did not go through. How long should you wait for a reversal in Nigeria — and what do you do at each stage if the money does not come back?"
+description: "Debited but the transfer did not go through? See how long a reversal should take in Nigeria, and what to do at each stage if money does not return."
 tagline: "A failed transfer should not keep your money hostage. Here is how long a reversal takes, and what to do on day one, day two, and after that."
 focusKeyword: "how long does bank transfer reversal take Nigeria"
 keyTakeaways: ["A failed ATM withdrawal at your own bank's machine should reverse instantly, or by hand within 24 hours.", "A failed ATM withdrawal at another bank's machine must be refunded within 48 hours.", "For a failed transfer on your phone or app, there is no single CBN timeline — report it the same day and get a reference number.", "A transfer sent to the wrong account is a different problem from a failed transfer, and it takes longer.", "If your bank does not act, complain in writing, then take it to the CBN."]

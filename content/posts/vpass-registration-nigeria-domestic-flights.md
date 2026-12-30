@@ -2,7 +2,7 @@
 title: "vPASS Registration in Nigeria: What to Do Before Your Next Domestic Flight"
 seoTitle: "vPASS Registration Nigeria: NIN Rule From 1 January"
 slug: "vpass-registration-nigeria-domestic-flights"
-description: "Final 48 hours, checked 30 December 2026: vPASS starts Friday 1 January 2027 for domestic flights, Lagos and Abuja first. Registration is free and done once. Flying out before Friday and back after? You still need it."
+description: "Checked 30 December 2026: vPASS starts 1 January 2027 for domestic flights, Lagos and Abuja first. Registration is free and done once."
 date: "2026-12-26T16:00:00+01:00"
 updated: "2026-12-30T11:00:00+01:00"
 author: "research-desk"

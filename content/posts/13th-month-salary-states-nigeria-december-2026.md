@@ -2,7 +2,7 @@
 title: "13th-Month Salary in December 2026: Which States Are Paying, and Which Have Only Approved It?"
 seoTitle: "13th-Month Salary: Which States Are Paying?"
 slug: "13th-month-salary-states-nigeria-december-2026"
-description: "Delta has started paying. Enugu and Oyo have approved or promised. Here is the honest state-by-state picture for December 2026, with pensioners and flat bonuses separated."
+description: "Delta has started paying. Enugu and Oyo have approved or promised. See the honest state-by-state picture for December 2026, pensioners included."
 date: "2026-12-19T12:00:00+01:00"
 updated: "2026-12-25T10:00:00+01:00"
 author: "research-desk"

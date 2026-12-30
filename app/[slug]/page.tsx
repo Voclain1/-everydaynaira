@@ -46,25 +46,23 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       title: post.seoTitle || post.title,
       description: post.description,
       alternates: { canonical: `/${slug}/` },
-      openGraph: {
-        type: "article",
+      ...ogFor(slug, post.title, {
+        path: `/${slug}/`,
         title: post.title,
         description: post.description,
-        url: `/${slug}/`,
+        type: "article",
         publishedTime: post.date,
         modifiedTime: post.updated,
         authors: [absUrl(AUTHORS[post.author].url)],
         section: topicByCategory(post.category).name,
         tags: post.tags,
-        images: [{ url: `/og/${slug}/`, width: 1200, height: 630, alt: post.title }],
-      },
-      twitter: { card: "summary_large_image", title: post.title, description: post.description, images: [`/og/${slug}/`] },
+      }),
     };
   const topic = topicByHub(slug);
   if (topic)
-    return { title: `${topic.name} guides for Nigerians`, description: topic.metaDescription, alternates: { canonical: topic.hub }, ...ogFor(slug, `${topic.name} guides`) };
+    return { title: `${topic.name} guides for Nigerians`, description: topic.metaDescription, alternates: { canonical: topic.hub }, ...ogFor(slug, `${topic.name} guides`, { path: topic.hub, title: `${topic.name} guides for Nigerians`, description: topic.metaDescription }) };
   const page = getDocPage(slug);
-  if (page) return { title: page.title, description: page.description, alternates: { canonical: `/${slug}/` }, ...ogFor(slug, page.title) };
+  if (page) return { title: page.title, description: page.description, alternates: { canonical: `/${slug}/` }, ...ogFor(slug, page.title, { path: `/${slug}/`, title: page.title, description: page.description }) };
   return {};
 }
 

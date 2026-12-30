@@ -1,7 +1,7 @@
 ---
 slug: "how-to-save-for-rent-on-irregular-income-in-nigeria"
 title: "How to Save for Rent on Irregular Income in Nigeria"
-description: "Your income changes every week, but your rent is due once a year. Here is a simple plan: find your slow-month baseline, save a fixed amount from it first, and top up from good weeks until the rent is ready."
+description: "Your income changes every week, but rent is due once a year. Find your slow-month baseline, save from it first, and top up from good weeks."
 tagline: "Rent does not wait for a good month. Save from your slowest month first, then add from the good ones."
 focusKeyword: "how to save for rent on irregular income Nigeria"
 keyTakeaways: ["Find your slow-month baseline — the lowest income you can count on in a bad month — and build your plan on that, not on your best month.", "Save a fixed amount from the baseline first, before you spend anything else.", "Top up with a set share of good-week extra money, so good months move the target faster.", "Keep rent money in a separate place, away from daily spending.", "Use the months-remaining formula to know exactly where you stand: (rent target − saved so far) ÷ monthly saving = months left."]

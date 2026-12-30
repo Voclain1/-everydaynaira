@@ -2,7 +2,7 @@
 title: "Green Africa ₦50,000 Fare: Real Offer, But It Is Not a Christmas Ticket"
 seoTitle: "Green Africa ₦50,000 Fare: The 60-Day Catch"
 slug: "green-africa-50000-fare-nigeria"
-description: "Green Africa launched ₦50,000 entry fares on all domestic routes on 22 December 2026 — but seats are limited and you must book at least 60 days ahead. Here are the real terms."
+description: "Green Africa launched ₦50,000 entry fares on all domestic routes on 22 December 2026 — but you must book at least 60 days ahead. See the real terms."
 date: "2026-12-23T13:00:00+01:00"
 updated: "2026-12-23T13:00:00+01:00"
 author: "editorial-desk"

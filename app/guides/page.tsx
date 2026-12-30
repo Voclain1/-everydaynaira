@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "All guides: practical Nigerian money articles",
   description: "Browse every EverydayNaira money guide in one place. Find practical answers on budgeting, savings, bank transfers, loans, income and avoiding scams.",
   alternates: { canonical: "/guides/" },
-  ...ogFor("guides", "All money guides"),
+  ...ogFor("guides", "All money guides", { path: "/guides/", title: "All guides: practical Nigerian money articles", description: "Browse every EverydayNaira money guide in one place. Find practical answers on budgeting, savings, bank transfers, loans, income and avoiding scams." }),
 };
 
 export default function GuidesIndex() {

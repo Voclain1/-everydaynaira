@@ -1,6 +1,7 @@
 ---
 slug: "fccpc-approved-loan-apps-how-to-check-the-register"
 title: "FCCPC-Approved Loan Apps: How to Check the Register Before You Borrow"
+seoTitle: "FCCPC-Approved Loan Apps: Check the Register First"
 description: "How to check FCCPC-approved loan apps on the official register: match the legal company name to the app name, spot red flags and understand DEON rules."
 tagline: "Do not trust a screenshot or a top-10 list. The only list that matters is the FCCPC's own register, checked by you before you borrow."
 focusKeyword: "FCCPC approved loan apps list"

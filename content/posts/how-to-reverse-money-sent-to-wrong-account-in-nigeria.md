@@ -1,5 +1,6 @@
 ---
 title: "Sent Money to the Wrong Bank Account in Nigeria? How to Request a Recall"
+seoTitle: "Sent Money to the Wrong Account? Request a Recall"
 slug: "how-to-reverse-money-sent-to-wrong-account-in-nigeria"
 date: "2026-11-19T16:47:00+01:00"
 updated: "2026-11-19T16:47:00+01:00"

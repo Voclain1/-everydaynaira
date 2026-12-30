@@ -1,7 +1,8 @@
 ---
 slug: "nigeria-inflation-november-2026"
 title: "Nigeria Inflation in November 2026: Prices Are Rising More Slowly — So Why Is Food Still Costly?"
-description: "Nigeria's inflation fell to 13.92% in November 2026, the sixth straight fall, but food inflation is still 17.94% and prices rose faster in the month. Here is what the NBS numbers mean for your market list, savings and loans."
+seoTitle: "Nigeria Inflation November 2026: Why Food Is Still Costly"
+description: "Inflation fell to 13.92% in November 2026, the sixth straight fall, but food inflation is still 17.94%. See what that means for your market list."
 tagline: "The inflation number fell again. But your market list did not get cheaper. Here is why both things can be true at the same time."
 focusKeyword: "Nigeria inflation November 2026"
 keyTakeaways: ["Nigeria's headline inflation fell to 13.92% in November 2026, down from 14.06% in October. It is the sixth straight monthly fall and the lowest rate this year, according to the National Bureau of Statistics (NBS).", "Falling inflation does not mean falling prices. It means prices are still going up, but more slowly than a year ago. A basket that cost ₦10,000 in November 2025 now costs about ₦11,392.", "Food inflation eased to 17.94% from 19.13% in October, but it is still much higher than headline inflation. A ₦10,000 food basket from a year ago now costs about ₦11,794.", "Prices rose faster inside November itself: month-on-month inflation was 1.10%, up from 0.43% in October. Food prices also rose 0.12% in the month, after falling 0.75% in October.", "The Central Bank held its benchmark rate at 23% in November. So loan rates will stay high for now, and savings interest must beat 13.92% before your money truly grows."]

@@ -1,6 +1,7 @@
 ---
 slug: "virtual-dollar-card-in-nigeria"
 title: "Virtual Dollar Card in Nigeria: How to Get One and What It Really Costs"
+seoTitle: "Virtual Dollar Card in Nigeria: Cost and How to Get One"
 description: "A virtual dollar card in Nigeria explained: how to get one, how funding works, creation and FX fees, limits, risks and how to avoid costly declines."
 tagline: "A virtual dollar card lets you pay online in dollars from an app. The card fee is only part of the cost; funding and exchange rate matter more."
 focusKeyword: "virtual dollar card Nigeria"

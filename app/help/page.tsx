@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Money Problem? Start Here",
   description: "Failed transfer, fake alert, restricted account, unknown charge or loan-app trouble. Answer a few questions and see what to do first, in plain words.",
   alternates: { canonical: "/help/" },
-  ...ogFor("help", "Money problem? Start here"),
+  ...ogFor("help", "Money problem? Start here", { path: "/help/", title: "Money Problem? Start Here", description: "Failed transfer, fake alert, restricted account, unknown charge or loan-app trouble. Answer a few questions and see what to do first, in plain words." }),
 };
 
 export default function Help() {

@@ -79,6 +79,23 @@ for(const slug of ["budget-calculator","emergency-fund-calculator","savings-goal
  assert(sitemap.includes(`<loc>${url}</loc>`),`Calculator missing in sitemap: ${slug}`);
  assert(/<h1[^>]*>/.test(html),`Missing rendered heading for calculator ${slug}`);
 }
+// Hub parity + social tags + sitemap honesty (SEO audit P1 #8/#9).
+assert(!/<changefreq>|<priority>/.test(sitemap),"Sitemap still emits changefreq/priority");
+const og=(html,prop,value)=>new RegExp(`property="og:${prop}" content="${value}"|content="${value}" property="og:${prop}"`).test(html);
+for(const [label,html,path,type] of [["home",home,"/","website"],["bank charges",article,"/bank-charges-in-nigeria-explained/","article"],["banking",banking,"/banking/","website"],["guides",archive,"/guides/","website"]]){
+ assert(og(html,"type",type),`og:type missing/wrong for ${label}`);
+ assert(og(html,"url",canonical+path),`og:url missing/wrong for ${label}`);
+ assert(og(html,"site_name","EverydayNaira"),`og:site_name missing for ${label}`);
+}
+for(const [path,schema] of [["/today/","WebPage"],["/opportunities/","CollectionPage"]]){
+ const html=await page(path);
+ assert(og(html,"type","website")&&og(html,"url",canonical+path)&&og(html,"site_name","EverydayNaira"),`Social tags incomplete for ${path}`);
+ assert(html.includes('"@type":"BreadcrumbList"'),`Breadcrumb schema missing for ${path}`);
+ assert(html.includes(`"@type":"${schema}"`),`Page schema missing for ${path}`);
+ assert(sitemap.includes(`<loc>${canonical}${path}</loc>`),`Hub missing from sitemap: ${path}`);
+}
+assert(home.includes('rel="alternate" type="application/rss+xml"')||home.includes('type="application/rss+xml"'),"RSS autodiscovery tag missing");
+assert(home.includes('rel="icon"'),"Favicon link missing");
 console.log("Rendered SEO checks passed: 46-guide archive, 12 homepage cards, search titles, canonical pages, images, sitemap, search and RSS.");
 
 

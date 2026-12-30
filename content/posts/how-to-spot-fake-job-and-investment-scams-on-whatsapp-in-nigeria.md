@@ -1,7 +1,7 @@
 ---
 slug: "how-to-spot-fake-job-and-investment-scams-on-whatsapp-in-nigeria"
 title: "How to Spot a Fake Job or Investment Scam on WhatsApp in Nigeria"
-description: "A WhatsApp message promises a job or double-your-money returns in days. Learn the seven red flags, what to do in the first five minutes if you already replied, and how to check a real offer."
+description: "A WhatsApp message promises a job or double-your-money returns. See the seven red flags and what to do in the first five minutes if you replied."
 tagline: "If a stranger on WhatsApp is rushing you to pay for a job or an investment, slow down — that rush is the scam."
 focusKeyword: "fake job scam WhatsApp Nigeria"
 keyTakeaways: ["A real employer never asks you to pay for a job, a training kit, or a visa processing fee before you start.", "Returns that are guaranteed, very high, and very fast are a warning sign, not a selling point.", "Never share your BVN, PIN, password, or one-time code with anyone on WhatsApp — no real company asks for them in a chat.", "If you already replied, stop, screenshot everything, block and report the number, and tell your bank at once.", "A payment you authorised because you were deceived is different from a debit you never authorised — report each one the right way."]

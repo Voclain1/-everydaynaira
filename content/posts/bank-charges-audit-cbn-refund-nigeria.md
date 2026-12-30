@@ -2,7 +2,7 @@
 slug: "bank-charges-audit-cbn-refund-nigeria"
 title: "Senate Orders CBN to Audit 2 Years of Bank Charges — Will You Get a Refund?"
 seoTitle: "Bank Charges Audit: Will You Get a Refund?"
-description: "The Senate has told the CBN to audit two years of bank charges and make banks refund wrong deductions. Here is what was ordered, what it means for your money, and what to do now — no refund is guaranteed yet."
+description: "The Senate has told the CBN to audit two years of bank charges and make banks refund wrong deductions. No refund is guaranteed yet — see what to do."
 tagline: "Two years of deductions are going under the microscope. Here is what that means for your account — and what it does not promise."
 focusKeyword: "bank charges audit refund Nigeria"
 keyTakeaways: ["On 2 December 2026, the Senate directed the Central Bank of Nigeria (CBN) to audit all bank charges and deductions from the past 24 months and report back within 60 days.", "Banks found to have taken excessive, duplicate, erroneous or unauthorised charges are to be sanctioned, and confirmed wrong deductions refunded promptly.", "The CBN must also produce, within 30 days, a certified copy of the official Guide to Charges said to have taken effect on 1 May 2026 — so everyone can see what banks are actually allowed to charge.", "Be clear on this: no refund has been ordered for any customer yet, and there is no payout date. A Senate resolution is a direction to the regulator, not money in your account.", "You do not have to wait for the audit. Check your statement now, keep your records, and complain to your bank first if a deduction looks wrong."]
