@@ -8,7 +8,7 @@ category: "banking"
 tags: ["Explainer"]
 author: "benedict"
 reviewedBy: "benedict"
-description: "Checked 30 December 2026: free transfers up to ₦5,000 from 1 January are still not confirmed — that figure sits in the CBN April 2026 exposure draft, with no final circular found. Transfer fees today are still ₦10–₦50. Every common bank charge, explained plainly."
+description: "Checked 30 December 2026: free transfers up to ₦5,000 from 1 January are not confirmed — no final CBN circular was found. Fees today are still ₦10–₦50."
 tagline: "Understand the common bank charges on your account in Nigeria, what they mean, and why banks deduct them. Learn which fees are normal, which ones deserve attention, and how to reduce unnecessary charges."
 focusKeyword: "bank charges in Nigeria"
 keyTakeaways: ["Most bank charges in Nigeria are legitimate, but often poorly explained.", "Checked 30 December 2026, free interbank transfers up to ₦5,000 from Friday 1 January 2027 are still not confirmed. That promise comes from the CBN exposure draft of 21 April 2026, and no final CBN circular with a start date has been found. Budget with today's ₦10–₦50 transfer fees until the final guide appears.", "The published 2020 electronic-transfer caps are ₦10, ₦25 and ₦50 by amount band; later confirmed ATM and tax changes apply separately.", "VAT (7.5%) and stamp duty (₦50 on transfers of ₦10,000 or more, generally paid by the sender since January 2026) are government charges, not bank profit.", "Your own bank\u0027s ATM is free; other banks\u0027 ATMs cost ₦100 per ₦20,000 withdrawn, with a disclosed surcharge at off-site machines.", "Unclear or repeated deductions can be disputed through your bank and escalated to the CBN."]
