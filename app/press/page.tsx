@@ -132,7 +132,7 @@ export default function Press() {
             <p>
               A figure is only useful if you know where it came from and when
               it was true, so every card on the board carries both. The
-              official dollar comes from the Central Bank of Nigeria's own
+              official dollar comes from the Central Bank of Nigeria’s own
               published close. The parallel rate is shown as a range, because
               cash sellers quote different prices, and it only appears when it
               sits close to the street range we have verified. The Treasury
@@ -140,7 +140,7 @@ export default function Press() {
               Cooking gas pairs the daily depot price with the retail range
               we have checked in the market, because the depot price is not
               what you pay at the shop. Train fares and the minimum wage are
-              checked against the railway's announcement and the law as it
+              checked against the railway’s announcement and the law as it
               stands.
             </p>
             <p>
@@ -148,7 +148,7 @@ export default function Press() {
               whole board by hand twice a day and fix anything that moved the
               same day. When a figure gets too old to trust, its card says we
               are checking for a fresh one instead of passing the old price
-              off as today's. We would rather show you a gap than a guess.
+              off as today’s. We would rather show you a gap than a guess.
             </p>
             <p>
               The same standard runs through everything we publish: official
@@ -161,7 +161,7 @@ export default function Press() {
               <Link prefetch={false} href="/today/" className="link font-medium">Today Board</Link>{" "}
               itself. We have also started keeping a dated record of the
               board, so past figures can be checked rather than remembered:{" "}
-              <a href="/api/today-board/history/" className="link font-medium">
+              <a href={absUrl("/api/today-board/history/")} className="link font-medium">
                 the board figures we have recorded so far
               </a>
               .
@@ -237,13 +237,13 @@ export default function Press() {
           </p>
           <ul className="mt-4 space-y-2 font-medium">
             <li>
-              <a href="/logo.svg" className="link">EverydayNaira logo for light backgrounds</a>
+              <a href={absUrl("/logo.svg")} className="link">EverydayNaira logo for light backgrounds</a>
             </li>
             <li>
-              <a href="/logo-dark.svg" className="link">EverydayNaira logo for dark backgrounds</a>
+              <a href={absUrl("/logo-dark.svg")} className="link">EverydayNaira logo for dark backgrounds</a>
             </li>
             <li>
-              <a href="/icon-512.png" className="link">EverydayNaira mark on its own (square image)</a>
+              <a href={absUrl("/icon-512.png")} className="link">EverydayNaira mark on its own (square image)</a>
             </li>
           </ul>
         </section>
