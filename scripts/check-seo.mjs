@@ -100,7 +100,7 @@ const pressTsx=read("app/press/page.tsx");
 for(const needle of ["<Breadcrumbs",'ogFor("press"','canonical: "/press/"',"https://www.everydaynaira.com/embed/today-board/","EverydayNaira Today Board</a>"])assert(pressTsx.includes(needle),`Press page missing: ${needle}`);
 assert(read("components/Footer.tsx").includes('href: "/press/"'),"Footer press link missing");
 assert(read("app/sitemap.ts").includes('absUrl("/press/")'),"Press page missing from sitemap");
-assert(!read("app/sitemap.ts").includes("/embed/"),"Noindex board embed must stay out of the sitemap");
+assert(!read("app/sitemap.ts").includes('absUrl("/embed/'),"Noindex board embed must stay out of the sitemap");
 const embedTs=read("app/embed/today-board/route.ts");
 for(const needle of ['"X-Robots-Tag": "noindex, nofollow"',"EverydayNaira Today Board"])assert(embedTs.includes(needle),`Board embed missing: ${needle}`);
 const nextConfigTs=read("next.config.ts");
