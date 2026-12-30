@@ -1,0 +1,91 @@
+{
+  "description": "Recorded snapshots of the EverydayNaira Today Board, one per day, added only after that day's figures were checked. Every figure keeps its own date and source. Days with no snapshot were not recorded and are not estimated. See docs/TODAY-BOARD-HISTORY.md.",
+  "snapshots": [
+    {
+      "date": "2026-12-29",
+      "checkedAt": "2026-12-29",
+      "recordedAt": "2026-12-30",
+      "note": "First recorded snapshot. History recording started on 30 December 2026; this is the last board checked by a person before recording began, exactly as verified at that point. No earlier days were recorded, so none are shown.",
+      "items": [
+        {
+          "id": "dollar-official",
+          "label": "Dollar — official",
+          "value": "₦1,396.50",
+          "note": "NFEM close, 24 Dec · 29 Dec close not yet published by CBN",
+          "href": "/dollar-rate-nigeria-official-vs-parallel/",
+          "asOf": "2026-12-24",
+          "checkedAt": "2026-12-29",
+          "sourceName": "Central Bank of Nigeria",
+          "sourceUrl": "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html",
+          "staleAfter": "2026-12-30",
+          "auto": true
+        },
+        {
+          "id": "dollar-parallel",
+          "label": "Dollar — parallel",
+          "value": "₦1,492–₦1,510",
+          "note": "Cash quotes vary by seller, 27 Dec · check before you pay",
+          "href": "/dollar-rate-nigeria-official-vs-parallel/",
+          "asOf": "2026-12-27",
+          "checkedAt": "2026-12-27",
+          "sourceName": "Gatekeepers News parallel-market quotes, 27 Dec",
+          "sourceUrl": "https://gatekeepersnews.com/2026/12/27/daily-market-update-exchange-rates-and-commodity-prices-for-december-27-2026/",
+          "staleAfter": "2026-12-28",
+          "auto": true
+        },
+        {
+          "id": "treasury-bill",
+          "label": "Treasury bill",
+          "value": "17.72%",
+          "note": "364-day stop rate, 23 Dec auction",
+          "href": "/treasury-bills-in-nigeria-explained/",
+          "asOf": "2026-12-23",
+          "checkedAt": "2026-12-27",
+          "sourceName": "CBN auction results reported 25 Dec",
+          "sourceUrl": "https://www.thistimes.com.ng/2026/12/25/cbn-raises-n6-61-trillion-from-treasury-bills-in-december-more-than-triple-novembers-allotment/",
+          "staleAfter": "2027-01-02",
+          "auto": true
+        },
+        {
+          "id": "cooking-gas",
+          "label": "Cooking gas",
+          "value": "₦1,500–₦2,000/kg",
+          "note": "Retail reports vary by place, 26 Dec",
+          "href": "/cooking-gas-price-nigeria/",
+          "asOf": "2026-12-26",
+          "checkedAt": "2026-12-27",
+          "sourceName": "TheCapital and EnergyXchange retail reports, 26 Dec",
+          "sourceUrl": "https://thecapital.ng/christmas-marketers-release-fresh-cooking-gas-prices-nationwide/",
+          "staleAfter": "2026-12-29",
+          "auto": true
+        },
+        {
+          "id": "train-fares",
+          "label": "Train fares",
+          "value": "50% off",
+          "note": "Five routes, to 18 Jan 2027",
+          "href": "/christmas-travel-fares-nigeria-2026/",
+          "asOf": "2026-12-17",
+          "checkedAt": "2026-12-27",
+          "sourceName": "Nigerian Railway Corporation",
+          "sourceUrl": "https://nrc.gov.ng/2026/12/12/nrc-announces-50-discount-on-yuletide-train-ride-from-december-17-to-january-18/",
+          "staleAfter": "2027-01-18",
+          "auto": true
+        },
+        {
+          "id": "minimum-wage",
+          "label": "Minimum wage",
+          "value": "₦70,000",
+          "note": "₦250,000 claim still unverified",
+          "href": "/minimum-wage-nigeria-new-wage-or-demand/",
+          "asOf": "2026-12-26",
+          "checkedAt": "2026-12-27",
+          "sourceName": "EverydayNaira wage check, 26 Dec",
+          "sourceUrl": "/minimum-wage-nigeria-new-wage-or-demand/",
+          "staleAfter": "2026-12-29",
+          "auto": true
+        }
+      ]
+    }
+  ]
+}

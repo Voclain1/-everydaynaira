@@ -66,6 +66,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: p.image ? [absUrl(p.image)] : undefined,
     })),
     { url: absUrl("/contact/") },
+    // Press/citation page, published 30 Dec 2026. The board embed at
+    // /embed/today-board/ is deliberately absent: it is noindex, and
+    // /today/ is the board's home in search.
+    { url: absUrl("/press/"), lastModified: "2026-12-30" },
     { url: absUrl("/authors/"), lastModified: docUpdated("authors") },
     ...docs
       .filter((p) => p.slug !== "authors")
