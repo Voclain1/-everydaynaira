@@ -94,6 +94,26 @@ for(const [path,schema] of [["/today/","WebPage"],["/opportunities/","Collection
  assert(html.includes(`"@type":"${schema}"`),`Page schema missing for ${path}`);
  assert(sitemap.includes(`<loc>${canonical}${path}</loc>`),`Hub missing from sitemap: ${path}`);
 }
+// Authority weeks 1-2: press page renders with breadcrumbs, schema and
+// the embed block; the embed itself is noindex and carries its credit;
+// recorded board history answers with dated snapshots.
+const press=await page("/press/");
+assert(og(press,"url",canonical+"/press/"),"Press og:url missing/wrong");
+assert(press.includes('"@type":"BreadcrumbList"'),"Press breadcrumb schema missing");
+assert(press.includes("https://www.everydaynaira.com/embed/today-board/"),"Press embed block missing");
+assert(sitemap.includes(`<loc>${canonical}/press/</loc>`),"Press page missing from sitemap");
+assert(!sitemap.includes("/embed/today-board/"),"Noindex board embed leaked into sitemap");
+assert(home.includes('href="/press/"'),"Footer press link missing from rendered home");
+const embedResponse=await fetch(base+"/embed/today-board/",{signal:AbortSignal.timeout(15000)});
+assert.equal(embedResponse.status,200,`Board embed status: ${embedResponse.status}`);
+assert((embedResponse.headers.get("x-robots-tag")||"").includes("noindex"),"Board embed is not noindex");
+const embedHtml=await embedResponse.text();
+assert(embedHtml.includes("EverydayNaira Today Board"),"Board embed credit missing");
+const historyResponse=await fetch(base+"/api/today-board/history/",{signal:AbortSignal.timeout(15000)});
+assert.equal(historyResponse.status,200,`Board history status: ${historyResponse.status}`);
+const historyJson=await historyResponse.json();
+assert(Array.isArray(historyJson.recordedSnapshots)&&historyJson.recordedSnapshots.length>=1,"Board history has no recorded snapshot");
+assert(historyJson.liveBoard&&Array.isArray(historyJson.liveBoard.items),"Board history live board missing");
 assert(home.includes('rel="alternate" type="application/rss+xml"')||home.includes('type="application/rss+xml"'),"RSS autodiscovery tag missing");
 assert(home.includes('rel="icon"'),"Favicon link missing");
 console.log("Rendered SEO checks passed: 46-guide archive, 12 homepage cards, search titles, canonical pages, images, sitemap, search and RSS.");

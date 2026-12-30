@@ -113,6 +113,33 @@ const nextConfig: NextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
+      {
+        // The one route other sites may frame: the Today Board embed
+        // offered on /press/. Comes after the catch-all above so these
+        // values win for this route only; every other page keeps the
+        // same-origin framing rule. frame-ancestors is the rule modern
+        // browsers follow; the X-Frame-Options value replaces
+        // SAMEORIGIN so older ones do not block the embed either. The
+        // embed is noindex — /today/ is the board's home in search.
+        source: "/embed/today-board/",
+        headers: [
+          { key: "Content-Security-Policy", value: "frame-ancestors *" },
+          { key: "X-Frame-Options", value: "ALLOWALL" },
+          { key: "X-Robots-Tag", value: "noindex, nofollow" },
+          {
+            key: "Cache-Control",
+            value: "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400",
+          },
+        ],
+      },
+      {
+        // Recorded board snapshots are public and identical for every
+        // reader, like the live board route above.
+        source: "/api/today-board/history/",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400" },
+        ],
+      },
     ];
   },
 };
