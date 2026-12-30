@@ -2,7 +2,7 @@
 title: "FG Women's Business Grant ₦50,000–₦10 Million: Real, But Nobody Can Apply Yet"
 seoTitle: "FG Women Business Grant: Real, Not Open Yet"
 slug: "fg-women-business-grant-nigeria"
-description: "The FG women's business grant of ₦50,000 to ₦10 million is real, but the official portal is live and registration is not open yet. See who it is for and the scams to run from."
+description: "The FG women's business grant of ₦50,000 to ₦10 million is real, but registration is not open yet. See who it is for and the scams to run from."
 date: "2026-12-25T09:00:00+01:00"
 updated: "2026-12-26T10:05:00+01:00"
 author: "research-desk"

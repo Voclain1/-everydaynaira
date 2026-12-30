@@ -56,6 +56,38 @@ for(const [slug,expected] of Object.entries(conciseTitles)){
  assert(post?.data.seoTitle===expected,`Search title override missing or unexpected: ${slug}`);
  assert((post.data.seoTitle+" - EverydayNaira").length<=60,`Search title exceeds 60 characters: ${slug}`);
 }
+// Title/meta discipline (SEO audit P1 #7): the top-30 priority guides first,
+// then the same limits for every guide so snippets cannot drift back.
+// Effective search title is seoTitle when present, else the headline.
+const top30=["opay-vs-palmpay-which-is-better","gtbank-vs-opay-which-is-better","opay-vs-gtbank-which-is-better","moniepoint-vs-opay-which-is-better","palmpay-vs-opay-which-is-better","moniepoint-vs-palmpay-which-is-better","talaka-savings-app-review","bank-charges-in-nigeria-explained","stamp-duty-on-bank-transfer-in-nigeria-explained","what-happens-when-a-bank-puts-a-pnd-restriction-on-your-account-in-nigeria","treasury-bills-in-nigeria-explained","how-to-report-a-bank-to-cbn-in-nigeria","how-to-save-for-school-fees-every-term-in-nigeria","bank-transfer-failed-but-debited-in-nigeria","fake-credit-alert-in-nigeria","what-to-do-if-your-bvn-or-nin-has-been-compromised-in-nigeria","dollar-rate-nigeria-official-vs-parallel","dangote-petrol-price-cut-nigeria","cooking-gas-price-nigeria","nigeria-inflation-november-2026","nigeria-tax-changes-january-2027-explained","paye-in-nigeria-2027-how-much-tax-from-your-salary","why-50-30-20-does-not-work-on-a-naira-salary","christmas-travel-fares-nigeria-2026","vpass-registration-nigeria-domestic-flights","nelfund-student-loan-deadline-how-to-apply","tef-grant-2027-how-to-apply-nigeria","yeidep-grant-nigeria","sms-alert-charges-in-nigeria","how-to-reverse-money-sent-to-wrong-account-in-nigeria"];
+assert.equal(top30.length,30,"Top-30 snippet list must stay at 30 guides");
+for(const slug of top30)assert(posts.some(p=>p.data.slug===slug),`Top-30 guide missing: ${slug}`);
+for(const {file,data} of posts){
+ const searchTitle=data.seoTitle||data.title;
+ assert(searchTitle.length<=65,`Search title over 65 chars (${searchTitle.length}): ${file}`);
+ assert(data.description.length>=110&&data.description.length<=165,`Meta description outside 110-165 chars (${data.description.length}): ${file}`);
+}
+// Hub routes must stay linkable from guide bodies (audit P1 #7/#10).
+for(const hub of ["/today/","/opportunities/","/help/","/compare/","/community/","/guides/","/tools/"])assert(routes.has(hub),`Hub route missing from internal-link allowlist: ${hub}`);
+// One social helper carries og:type/url/site_name; favicon + RSS stay in layout.
+const siteTs=read("lib/site.ts"),layoutTsx=read("app/layout.tsx");
+for(const needle of ["siteName: SITE.name","url: absUrl(options.path)",'type: "website" as const','type: "article" as const'])assert(siteTs.includes(needle),`ogFor helper missing: ${needle}`);
+for(const needle of ['icons: { icon: [{ url: "/icon.svg"','"application/rss+xml": [{ url: "/feed.xml"'])assert(layoutTsx.includes(needle),`Layout missing favicon/RSS autodiscovery: ${needle}`);
+for(const hubPage of ["app/today/page.tsx","app/opportunities/page.tsx"]){
+ const src=read(hubPage);
+ assert(src.includes("<Breadcrumbs"),`Hub page missing breadcrumb schema: ${hubPage}`);
+ assert(src.includes("ogFor("),`Hub page missing social helper: ${hubPage}`);
+}
+assert(read("app/today/page.tsx").includes('"@type": "WebPage"'),"Today page schema missing");
+assert(read("app/opportunities/page.tsx").includes('"@type": "CollectionPage"'),"Opportunities page schema missing");
+// Sitemap honesty: no ignored hints, real dates only.
+const sitemapTs=read("app/sitemap.ts");
+assert(!/changeFrequency|priority/.test(sitemapTs),"Sitemap must not emit changefreq/priority");
+for(const needle of ["TODAY_BOARD_CHECKED","opportunitiesChecked","p.updated"])assert(sitemapTs.includes(needle),`Sitemap lastmod source missing: ${needle}`);
+// Related guides are scored by tags/keywords, not newest-in-category.
+const contentTs=read("lib/content.ts");
+assert(contentTs.includes("relatedScore"),"Related-posts scoring missing");
+assert(!contentTs.includes("[...same, ...other]"),"Related posts regressed to newest-in-category");
 assert(read("lib/site.ts").includes('url: "https://www.everydaynaira.com"'),"Incorrect canonical host");
 assert(read("app/sitemap.ts").includes("images: p.image ? [absUrl(p.image)] : undefined"),"Article image sitemap incorrect");
 assert(read("app/robots.ts").includes('absUrl("/sitemap.xml")'),"robots sitemap incorrect");

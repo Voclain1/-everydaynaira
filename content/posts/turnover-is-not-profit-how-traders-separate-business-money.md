@@ -1,7 +1,8 @@
 ---
 slug: "turnover-is-not-profit-how-traders-separate-business-money"
 title: "Turnover Is Not Profit: How Traders Should Separate Business Money From Personal Money"
-description: "You sold ₦500,000 of goods this month. That is not your profit. Here is how to work out what your business really made, pay yourself a fixed salary, and stop house money from eating shop money."
+seoTitle: "Turnover Is Not Profit: Separate Shop and House Money"
+description: "You sold ₦500,000 of goods this month. That is not your profit. See how to work out what the business really made and pay yourself a fixed salary."
 tagline: "Sales money is not your money until you remove the cost of the goods, pay the shop bills, and set something aside. This guide shows you how, with simple numbers."
 focusKeyword: "turnover is not profit Nigeria"
 keyTakeaways: ["Turnover is all the money customers paid you. Profit is what is left after the cost of goods and shop bills.", "Work out profit every month: sales minus cost of goods, minus expenses. Pay yourself from the profit, not from sales.", "A simple daily ledger — money in, cost of goods, money out, profit left — tells you the truth in five minutes a day.", "Pay yourself a fixed salary on a fixed day, and keep business money in its own account or purse.", "Food, rent and school fees taken from the shop must be written down and counted, or the business will slowly go dry."]

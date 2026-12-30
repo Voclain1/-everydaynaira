@@ -2,7 +2,7 @@
 slug: "dangote-petrol-price-cut-nigeria"
 title: "Petrol Price in Nigeria: Dangote Gantry ₦1,100, Pump Still Higher"
 seoTitle: "Petrol Price Nigeria: Dangote ₦1,100, Pump Truth"
-description: "Checked 23 December 2026: Dangote gantry petrol was ₦1,100 per litre, up from ₦1,076, and Abuja NNPC pumps were still ₦1,159. Gantry price is not pump price — count a saving only when your station board moves."
+description: "Checked 23 December 2026: Dangote gantry petrol was ₦1,100 per litre, up from ₦1,076, and Abuja NNPC pumps were still ₦1,159. Gantry is not pump price."
 tagline: "The refinery price went back up to ₦1,100 on 23 December. Your filling station board is still the only price that counts."
 focusKeyword: "petrol price Nigeria"
 keyTakeaways: ["Checked 23 December 2026: the Dangote-consortium gantry price was ₦1,100 per litre, up from ₦1,076, after Brent crude rose 3.6% to $93.90 a barrel.", "₦1,100 is what marketers pay at the refinery gate, not your pump price. Abuja NNPC stations were still reported at ₦1,159 per litre after the earlier cut; no new Lagos NNPC price had been found by 23 December.", "Earlier in December Dangote had cut gantry petrol to ₦1,054 on 17 December, but that lower price did not hold into Christmas week.", "There is no single national pump price. Count a saving only when the board at your own station changes."]

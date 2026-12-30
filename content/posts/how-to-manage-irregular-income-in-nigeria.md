@@ -1,5 +1,6 @@
 ---
 title: "How to Manage Irregular Income in Nigeria Without Always Feeling Broke"
+seoTitle: "Manage Irregular Income in Nigeria Without Feeling Broke"
 slug: "how-to-manage-irregular-income-in-nigeria"
 date: "2026-05-16T12:33:45+01:00"
 updated: "2026-05-16T12:34:41+01:00"

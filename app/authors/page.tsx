@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Authors",
   description: "Meet the EverydayNaira Editorial Desk, Research Desk and founder-editor behind our practical, trustworthy personal finance content for Nigerians.",
   alternates: { canonical: "/authors/" },
-  ...ogFor("authors", "Who writes EverydayNaira"),
+  ...ogFor("authors", "Who writes EverydayNaira", { path: "/authors/", title: "Authors", description: "Meet the EverydayNaira Editorial Desk, Research Desk and founder-editor behind our practical, trustworthy personal finance content for Nigerians." }),
 };
 
 

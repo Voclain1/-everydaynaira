@@ -1,7 +1,7 @@
 ---
 slug: "how-to-start-investing-in-nigeria-with-small-money"
 title: "How to Start Investing in Nigeria With Small Money"
-description: "How to start investing in Nigeria with small money: build an emergency fund first, clear costly debt, match goals to time, and compare treasury bills, funds, bonds and shares safely."
+description: "Start investing in Nigeria with small money: emergency fund first, costly debt cleared, then treasury bills, funds, bonds and shares compared."
 tagline: "You do not need millions to begin. You need a small emergency cushion, a clear goal, a registered provider, and a product you understand."
 focusKeyword: "how to start investing in Nigeria with small money"
 keyTakeaways: ["Build a starter emergency fund before you invest money you may need in a hurry.", "Clear costly debt first, because loan interest can grow faster than investment returns.", "Match each goal to its time: short goals need calmer products than long goals.", "Treasury bills, money market funds, FGN Savings Bonds, mutual funds and shares carry different risks and costs.", "Use only SEC-registered providers, and walk away from guaranteed high returns."]

@@ -1,6 +1,7 @@
 ---
 slug: "how-to-save-for-annual-house-rent-in-nigeria"
 title: "How to Save for Annual House Rent in Nigeria Without Last-Minute Debt"
+seoTitle: "Save for Annual House Rent Without Last-Minute Debt"
 description: "Calculate how much to save monthly or weekly for annual rent in Nigeria, build a rent sinking fund and plan for shortfalls before renewal."
 tagline: "Rent is predictable even when the payment arrives as one painful lump sum. Treat the renewal date as a deadline, not a surprise."
 focusKeyword: "how to save for annual house rent in Nigeria"

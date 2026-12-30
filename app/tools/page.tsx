@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "Calculate budgets, savings, loans, PAYE tax, rent, data and transport costs in naira. Free Nigerian money tools, no sign-up required.",
   alternates: { canonical: "/tools/" },
-  ...ogFor("tools", "Money calculators"),
+  ...ogFor("tools", "Money calculators", { path: "/tools/", title: "Free Money Calculators for Nigerians", description: "Calculate budgets, savings, loans, PAYE tax, rent, data and transport costs in naira. Free Nigerian money tools, no sign-up required." }),
 };
 
 const LIST = [

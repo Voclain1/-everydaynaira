@@ -1,6 +1,7 @@
 ---
 slug: "how-to-save-for-school-fees-every-term-in-nigeria"
 title: "How to Save for School Fees Every Term in Nigeria: A Parent's Plan"
+seoTitle: "Save for School Fees Every Term: A Parent's Plan"
 description: "Calculate school-fee savings per payday in Nigeria, including tuition, books, uniforms, transport and fees due at the start of term."
 tagline: "A school-fee reserve turns a big termly deadline into smaller, realistic contributions from each payday."
 focusKeyword: "how to save for school fees in Nigeria every term"

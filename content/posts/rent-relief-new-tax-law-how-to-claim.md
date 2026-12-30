@@ -1,6 +1,7 @@
 ---
 slug: "rent-relief-new-tax-law-how-to-claim"
 title: "Rent Relief Under the New Tax Law: How to Claim It Through Your HR"
+seoTitle: "Rent Relief: How to Claim It Through Your HR"
 description: "Rent relief is 20% of rent paid, up to ₦500,000. See who qualifies, the proof HR needs, and how to claim it so your PAYE tax falls every month for you."
 tagline: "If you pay rent, declare it. Rent relief can cut your chargeable income by up to ₦500,000 a year, but nobody will claim it for you."
 focusKeyword: "rent relief Nigeria tax law how to claim"

@@ -1,6 +1,7 @@
 ---
 slug: "how-to-identify-fake-bank-customer-service-numbers-in-nigeria"
 title: "How to Spot Fake Bank Customer Service Numbers and WhatsApp Accounts in Nigeria"
+seoTitle: "Spot Fake Bank Customer Care Numbers in Nigeria"
 description: "Learn how scammers impersonate bank customer care on Google, WhatsApp and social media, and how to verify official contact channels."
 tagline: "A convincing logo, search advert or WhatsApp profile can belong to an impostor. Verify the channel before discussing your account."
 focusKeyword: "fake bank customer service number Nigeria"

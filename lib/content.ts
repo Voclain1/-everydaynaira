@@ -205,10 +205,59 @@ export function getAllPosts(): Post[] {
 export const getPost = (slug: string) => getAllPosts().find((p) => p.slug === slug);
 export const postsInCategory = (cat: string) => getAllPosts().filter((p) => p.category === cat);
 
+/**
+ * Related guides scored by what they are actually about — shared tags,
+ * focus-keyword words, title words and slug words — not simply the
+ * newest posts in the same category (SEO audit P1 #10: petrol's related
+ * cards used to be budget/Kogi/Green Africa instead of diesel/E10).
+ * Category is only a small bonus and recency only breaks ties, so older
+ * guides that genuinely match can still surface.
+ */
+const RELATED_STOPWORDS = new Set([
+  "a", "an", "and", "are", "as", "at", "be", "before", "but", "by", "can",
+  "do", "does", "for", "from", "get", "how", "if", "in", "is", "it", "me",
+  "my", "nigeria", "nigerian", "nigerians", "not", "of", "on", "or", "should",
+  "the", "to", "vs", "what", "when", "where", "which", "who", "why", "will",
+  "with", "without", "you", "your",
+]);
+// Tags so broad they say nothing about the topic.
+const RELATED_GENERIC_TAGS = new Set(["explainer", "how-to guide", "guide"]);
+
+function relatedWords(text: string): Set<string> {
+  return new Set(
+    text
+      .toLowerCase()
+      .split(/[^a-z0-9₦]+/)
+      .filter((w) => w.length > 2 && !RELATED_STOPWORDS.has(w)),
+  );
+}
+
+function relatedScore(post: Post, candidate: Post): number {
+  const shared = (a: Set<string>, b: Set<string>) =>
+    [...a].filter((w) => b.has(w)).length;
+  const tags = (p: Post) =>
+    new Set(p.tags.map((t) => t.toLowerCase()).filter((t) => !RELATED_GENERIC_TAGS.has(t)));
+  let score = 0;
+  score += shared(tags(post), tags(candidate)) * 3;
+  score += shared(relatedWords(post.focusKeyword), relatedWords(candidate.focusKeyword)) * 4;
+  score += shared(relatedWords(post.title), relatedWords(candidate.title)) * 2;
+  score += shared(relatedWords(post.slug.replaceAll("-", " ")), relatedWords(candidate.slug.replaceAll("-", " "))) * 2;
+  if (candidate.category === post.category) score += 1;
+  return score;
+}
+
 export function relatedPosts(post: Post, n = 3) {
-  const same = getAllPosts().filter((p) => p.slug !== post.slug && p.category === post.category);
-  const other = getAllPosts().filter((p) => p.slug !== post.slug && p.category !== post.category);
-  return [...same, ...other].slice(0, n);
+  return getAllPosts()
+    .filter((p) => p.slug !== post.slug)
+    .map((p) => ({ post: p, score: relatedScore(post, p) }))
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        +new Date(b.post.updated) - +new Date(a.post.updated) ||
+        a.post.slug.localeCompare(b.post.slug),
+    )
+    .slice(0, n)
+    .map((x) => x.post);
 }
 
 let pageCache: DocPage[] | null = null;

@@ -1,6 +1,7 @@
 ---
 slug: "money-market-funds-vs-savings-account-in-nigeria"
 title: "Money Market Funds vs Savings Account in Nigeria: Where Should Your Money Sit?"
+seoTitle: "Money Market Funds vs Savings Account in Nigeria"
 description: "Money market funds vs savings account in Nigeria compared: how each works, SEC regulation, access to your money, fees, tax and which suits your goal."
 tagline: "A savings account gives you instant access and deposit insurance. A money market fund may pay more, but the return moves and is never guaranteed."
 focusKeyword: "money market fund vs savings account Nigeria"

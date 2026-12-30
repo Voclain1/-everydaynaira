@@ -1,6 +1,7 @@
 ---
 slug: "how-to-record-daily-sales-and-expenses-in-a-small-nigerian-business"
 title: "How to Record Daily Sales and Expenses in a Small Nigerian Business"
+seoTitle: "Record Daily Sales and Expenses in a Small Business"
 description: "A practical daily sales book for Nigerian traders and small shops, with sample stock costs, cash receipts and a five-minute closing routine."
 tagline: "Money in the drawer is not necessarily profit. A simple daily record helps you separate sales, stock and what the business actually keeps."
 focusKeyword: "how to record daily sales and expenses in Nigeria"

@@ -2,7 +2,7 @@
 title: "Osun Transport Registration: Operators Must Enrol Electronically, Daily Levy Goes Cashless Next"
 seoTitle: "Osun Transport Registration and Daily Levy"
 slug: "osun-transport-registration-nigeria"
-description: "Osun has ordered electronic enrolment for okada, keke, taxi, bus and truck operators. Here is who must register, where, and why nobody should quote you a levy amount yet."
+description: "Osun has ordered electronic enrolment for okada, keke, taxi, bus and truck operators. See who must register, and why nobody should quote a levy yet."
 date: "2026-12-25T10:00:00+01:00"
 updated: "2026-12-25T10:00:00+01:00"
 author: "research-desk"

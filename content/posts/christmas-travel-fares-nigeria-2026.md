@@ -1,7 +1,8 @@
 ---
 slug: "christmas-travel-fares-nigeria-2026"
 title: "Christmas Travel in Nigeria: Bus and Flight Fares Are Up, but Train Fares Are Half Price from 17 December"
-description: "Bus fares rose on 247 of 568 routes before Christmas and some domestic flights now cost over ₦400,000 one way. But from 17 December 2026 to 18 January 2027, train fares are cut by 50%. Here is how to travel home for less."
+seoTitle: "Christmas Travel Fares Nigeria 2026: Trains Half Price"
+description: "Bus fares rose on 247 of 568 routes and some flights cost over ₦400,000 one way. But train fares are cut by 50% to 18 January 2027 — travel home for less."
 tagline: "Going home this Christmas will cost more by road and by air. There is one cheaper door — the train — but it only opens on 17 December."
 focusKeyword: "Christmas travel fares Nigeria"
 keyTakeaways: ["Between 25 November and 12 December 2026, bus operators raised the lowest fare on 247 of 568 routes checked. GIGM raised fares on 115 of its 119 routes.", "Some one-way domestic flights to the South-East now cost over ₦400,000 for peak December dates. Before December, the same kind of ticket sold for about ₦95,000 to ₦120,000.", "From Thursday, 17 December 2026 to Monday, 18 January 2027, the Federal Government has cut passenger train fares by 50% on five routes: Abuja–Kaduna, Lagos–Ibadan, Warri–Itakpe, Port Harcourt–Aba and Jos–Bukuru.", "At the normal fares, a regular Lagos–Ibadan or Abuja–Kaduna train seat is ₦3,600. Half price would make it about ₦1,800. Check the price shown when you book, because the railway has not published a new fare table.", "Warning: the Warri–Itakpe train is suspended for now after a derailment, so do not plan your Christmas trip on that route until the railway says it is back."]

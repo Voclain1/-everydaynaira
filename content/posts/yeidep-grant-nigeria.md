@@ -2,7 +2,7 @@
 slug: "yeidep-grant-nigeria"
 title: "YEIDEP Grant ₦50,000–₦500,000: What Is Real, What Is Not Confirmed, and How to Register Free"
 seoTitle: "YEIDEP Grant: Real Facts, Deadline & Scam Warnings"
-description: "YEIDEP bank messages now point to a future online platform, but no verified registration link exists yet. Checked 29 Dec: register free at a bank, work with 15 January, any fee is fraud."
+description: "No verified YEIDEP registration link exists yet. Checked 29 Dec: register free at a bank, work with 15 January, and any fee is fraud."
 tagline: "A real programme, a confusing deadline, and plenty of fake portals. Let us separate the three before you hand anybody your BVN."
 focusKeyword: "YEIDEP grant"
 keyTakeaways: ["YEIDEP is a real Federal Ministry of Youth Development programme for Nigerians aged 18–50, with reported grants of ₦50,000 to ₦500,000 for business and agriculture.", "Checked 29 December 2026: messages shared by applicants and attributed to Access Bank and LOTUS Bank point to an online platform when it becomes available, but the screenshots are not independently verified and no verified registration link exists yet. The DG told people on 3 December to register at partner banks and warned against links. Registration is free — any fee is fraud.", "Two closing dates are in circulation: 15 January 2027 (announced 14 December) and 15 February 2027 (announced 25 November). No written notice settling it has been published, so work with the earlier date.", "Payments are planned to start 5 January 2027 in batches, but no grant has been paid yet and registering does not guarantee you will be selected or get ₦500,000. Do not borrow money expecting this grant."]

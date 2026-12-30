@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Community: Ask a Money Question, Share Prices",
   description: "Ask a money question in plain words, read clear answers, and share real prices you are seeing for food, gas, transport and data near you.",
   alternates: { canonical: "/community/" },
-  ...ogFor("community", "EverydayNaira community"),
+  ...ogFor("community", "EverydayNaira community", { path: "/community/", title: "Community: Ask a Money Question, Share Prices", description: "Ask a money question in plain words, read clear answers, and share real prices you are seeing for food, gas, transport and data near you." }),
 };
 
 export default function Community() {

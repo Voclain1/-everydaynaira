@@ -11,13 +11,20 @@ import { RecommendedForYou } from "@/components/RecommendedForYou";
 import { DailyCheckIn } from "@/components/DailyCheckIn";
 import { TodayBoard, OpportunitiesStrip } from "@/components/HubSurfaces";
 import { getTodayBoard } from "@/lib/today-board-server";
+import { SITE, ogFor } from "@/lib/site";
 
 // Refresh hourly so the Today Board strip matches the live board.
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: { absolute: "EverydayNaira | Money Guides for Nigerians" },
+  description: SITE.description,
   alternates: { canonical: "/" },
+  ...ogFor("home", SITE.tagline, {
+    path: "/",
+    title: "EverydayNaira | Money Guides for Nigerians",
+    description: SITE.description,
+  }),
 };
 
 const TOOLS = [

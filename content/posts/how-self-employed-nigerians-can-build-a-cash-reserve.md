@@ -1,7 +1,7 @@
 ---
 slug: "how-self-employed-nigerians-can-build-a-cash-reserve"
 title: "How Self-Employed Nigerians Can Build a Cash Reserve"
-description: "Self-employed people need two reserves, not one: money to keep the business alive in a slow month, and money for personal life. Here is how to build both, starting small."
+description: "If you work for yourself, you need two reserves: one to keep the business alive in a slow month, one for personal life. Start small, like this."
 tagline: "A slow month should not kill your business. A cash reserve is what stands between a bad month and a closed shop."
 focusKeyword: "cash reserve self employed Nigeria"
 keyTakeaways: ["A self-employed person needs two reserves: one for the business and one for personal life. Build the business one first.", "Work out one month of business costs first. Your reserve target is 1 to 3 months of that number.", "Save a fixed share of every payment before you spend anything — even a small share works if you do it every time.", "Keep the reserve in a separate account. If it sits in your daily account, you will spend it.", "When you use the reserve, rebuild it the same way: a fixed share of every payment, until it is full again."]

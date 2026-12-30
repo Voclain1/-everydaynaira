@@ -94,8 +94,54 @@ export const REVIEWER: AuthorKey = "benedict";
 
 export const absUrl = (path = "/") => `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
 
-/** Open Graph + Twitter image fields for a page, pointing at /og/<key>/ */
-export const ogFor = (key: string, alt: string) => {
+export type SocialOptions = {
+  /** Canonical path for this page, e.g. "/today/". Becomes og:url. */
+  path: string;
+  title: string;
+  description: string;
+  type?: "website" | "article";
+  publishedTime?: string;
+  modifiedTime?: string;
+  authors?: string[];
+  section?: string;
+  tags?: string[];
+};
+
+/**
+ * Open Graph + Twitter fields for a page, pointing at /og/<key>/.
+ * Every indexable page goes through here so og:type, og:url and
+ * og:site_name can never be forgotten on a new route (SEO audit P1 #8:
+ * they were missing on 27-30 non-guide pages).
+ */
+export const ogFor = (key: string, alt: string, options: SocialOptions) => {
   const images = [{ url: `/og/${key}/`, width: 1200, height: 630, alt }];
-  return { openGraph: { images }, twitter: { card: "summary_large_image" as const, images: images.map((i) => i.url) } };
+  const twitter = {
+    card: "summary_large_image" as const,
+    title: options.title,
+    description: options.description,
+    images: images.map((i) => i.url),
+  };
+  const base = {
+    url: absUrl(options.path),
+    siteName: SITE.name,
+    locale: SITE.locale,
+    title: options.title,
+    description: options.description,
+    images,
+  };
+  if (options.type === "article") {
+    return {
+      openGraph: {
+        ...base,
+        type: "article" as const,
+        publishedTime: options.publishedTime,
+        modifiedTime: options.modifiedTime,
+        authors: options.authors,
+        section: options.section,
+        tags: options.tags,
+      },
+      twitter,
+    };
+  }
+  return { openGraph: { ...base, type: "website" as const }, twitter };
 };

@@ -1,6 +1,7 @@
 ---
 slug: "how-to-report-a-bank-to-cbn-in-nigeria"
 title: "How to Report a Bank to the CBN in Nigeria: Complaint Steps and Template"
+seoTitle: "Report a Bank to the CBN: Steps and Template"
 description: "Bank refusing to resolve a failed transfer or unexplained charge? Learn how to complain to the CBN, what evidence to attach and when to escalate."
 tagline: "A clear complaint record gives you a better chance of getting an actual answer than repeating the same call to customer care."
 focusKeyword: "how to report a bank to CBN in Nigeria"

@@ -1,6 +1,7 @@
 ---
 slug: "what-to-do-after-sending-money-to-an-online-scammer-in-nigeria"
 title: "Sent Money to an Online Scammer in Nigeria? What to Do Immediately"
+seoTitle: "Sent Money to a Scammer? What to Do Immediately"
 description: "Sent money to a scammer by bank transfer in Nigeria? Save the evidence, report promptly and understand what recovery may be possible."
 tagline: "A voluntary transfer obtained through deception needs an urgent suspected-fraud report, not a false guarantee of reversal."
 focusKeyword: "sent money to scammer Nigeria what to do"

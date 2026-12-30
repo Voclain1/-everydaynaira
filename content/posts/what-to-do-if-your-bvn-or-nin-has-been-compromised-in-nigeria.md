@@ -1,7 +1,7 @@
 ---
 slug: "what-to-do-if-your-bvn-or-nin-has-been-compromised-in-nigeria"
 title: "What to Do If Your BVN or NIN Has Been Compromised in Nigeria"
-description: "If your BVN or NIN has fallen into the wrong hands, do not panic — act in the right order. Tell your bank first, check for accounts opened in your name, report to the police and the NDPC, then watch your accounts."
+description: "If your BVN or NIN has fallen into the wrong hands, do not panic. Tell your bank first, check for accounts in your name, then report and watch."
 tagline: "Your BVN or NIN is in the wrong hands. Do not panic. Follow these steps in order, and do not share anything else."
 focusKeyword: "what to do if BVN compromised Nigeria"
 keyTakeaways: ["Tell your bank first — before anything else. Speed matters more than anything you do later.", "A BVN or NIN alone cannot empty your account, but together with your phone, PIN or OTP, it can open doors for a fraudster.", "Never share your OTP, PIN or password with anyone who calls or messages you. No real bank or official will ask for them.", "If a loan or account was opened in your name, report it in writing to the bank and the police, and keep every receipt and reference number.", "Report misuse of your personal data to the NDPC, and keep checking your statements for at least three months."]

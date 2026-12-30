@@ -1,6 +1,7 @@
 ---
 slug: "weekly-cash-flow-forecast-for-small-business-in-nigeria"
 title: "How to Make a Weekly Cash-Flow Forecast for a Small Business in Nigeria"
+seoTitle: "Weekly Cash-Flow Forecast for a Small Business"
 description: "Make a four-week naira cash-flow forecast for a Nigerian shop, freelancer or SME with opening balance, collections, bills and closing cash."
 tagline: "A profitable business can still miss a supplier payment. A four-week forecast exposes the timing gap before it becomes a crisis."
 focusKeyword: "weekly cash flow forecast small business Nigeria"

@@ -2,7 +2,7 @@
 title: "Nigeria Tax Changes from 1 January 2027: What Changes, What Stays the Same"
 seoTitle: "Nigeria Tax Changes January 2027"
 slug: "nigeria-tax-changes-january-2027-explained"
-description: "Checked 30 December 2026: three signed tax orders start Friday 1 January 2027 — VAT relief on 946 items, a higher withholding limit for small companies, and tax for big foreign digital firms. VAT stays 7.5%. The ₦1.2m tax-free idea is still a proposal, not law."
+description: "Checked 30 December 2026: three signed tax orders start 1 January 2027 — VAT relief on 946 items, and VAT stays 7.5%. The ₦1.2m idea is still a proposal."
 date: "2026-12-27T09:00:00+01:00"
 updated: "2026-12-30T11:00:00+01:00"
 author: "research-desk"

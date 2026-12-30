@@ -2,7 +2,7 @@
 slug: "christmas-giveaway-scams-nigeria"
 title: "Christmas Giveaway Scams in Nigeria: The Messages to Ignore This December"
 seoTitle: "Christmas Giveaway Scams: Messages to Ignore"
-description: "PalmPay and OPay have warned about fake Christmas giveaways using their names. Here is how these scams work, the red flags to spot, and what to do if you already clicked."
+description: "PalmPay and OPay have warned about fake Christmas giveaways using their names. See the red flags, and what to do if you already clicked."
 tagline: "Free Christmas money that asks for your OTP is not a gift. It is a trap wearing a Santa hat."
 focusKeyword: "Christmas giveaway scams Nigeria"
 keyTakeaways: ["On 4 December 2026, PalmPay warned customers about fake Christmas giveaways and promotions copying trusted brands. OPay has also denied a fake Christmas cash giveaway using its name.", "The scam is simple: a post or message promises free money, sends you to a link, and asks for your details, PIN, password or OTP. Once you share the OTP, the scammer enters your account and your Christmas money is gone.", "No real bank or fintech will ever ask for your PIN, password or OTP to give you a prize. If a giveaway is real, you will find it inside the official app or on the company's verified pages — not in a forwarded link.", "Social engineering — tricking people, not hacking computers — was 47% of reported fraud in Nigeria in 2025, according to NIBSS figures. That is why these messages work: they rush you.", "If you already clicked or shared an OTP, lock your account immediately, call your bank or fintech through the official app, and change your PIN and password."]

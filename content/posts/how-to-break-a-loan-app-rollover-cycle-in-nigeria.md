@@ -1,7 +1,8 @@
 ---
 slug: "how-to-break-a-loan-app-rollover-cycle-in-nigeria"
 title: "How to Break a Loan-App Rollover Cycle in Nigeria Without Taking Another Loan"
-description: "Borrowing a new loan to repay the old one only makes the debt bigger. Here is how the rollover trap works and a five-step plan to stop it, negotiate a repayment plan and protect your contacts."
+seoTitle: "Break a Loan-App Rollover Cycle Without Borrowing Again"
+description: "Borrowing a new loan to repay the old one only makes the debt bigger. See a five-step plan to stop it and protect your contacts."
 tagline: "You do not break a loan-app cycle by borrowing more. You break it by stopping, listing what you actually owe, and paying it down in a planned order."
 focusKeyword: "how to stop loan app debt cycle Nigeria"
 keyTakeaways: ["A rollover cycle grows because short tenors, fees and rollover charges stack faster than most salaries can keep up with.", "Stop borrowing first, then list every loan with its amount, due date and lender — you cannot plan what you cannot see.", "Pay the smallest or most urgent loan first, and ask each lender in writing for a realistic repayment plan.", "Harassment and contact shaming should be documented and reported to the FCCPC, and data misuse to the NDPC — but a complaint does not cancel a valid debt.", "Never take a new loan to repay an old one, pay a so-called clearance agent, or share your OTP, PIN or BVN with anyone."]

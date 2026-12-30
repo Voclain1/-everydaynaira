@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Free bank dispute evidence checklist and complaint letter (Nigeria)",
   description: "Free Nigerian bank complaint checklist: save transaction evidence, find a reference, request a reversal trace and copy a private complaint letter.",
   alternates: { canonical: "/resources/bank-dispute-checklist/" },
-  ...ogFor("bank-dispute-checklist", "Free bank dispute checklist"),
+  ...ogFor("bank-dispute-checklist", "Free bank dispute checklist", { path: "/resources/bank-dispute-checklist/", title: "Free bank dispute evidence checklist and complaint letter (Nigeria)", description: "Free Nigerian bank complaint checklist: save transaction evidence, find a reference, request a reversal trace and copy a private complaint letter." }),
 };
 
 export default function BankDisputeChecklistPage() {

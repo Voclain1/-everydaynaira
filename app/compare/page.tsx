@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Compare Bank Charges, Savings and Data Plans",
   description: "Compare bank charges, savings pay and data plans side by side in plain words. See the full cost before you pay.",
   alternates: { canonical: "/compare/" },
-  ...ogFor("compare", "Compare before you pay"),
+  ...ogFor("compare", "Compare before you pay", { path: "/compare/", title: "Compare Bank Charges, Savings and Data Plans", description: "Compare bank charges, savings pay and data plans side by side in plain words. See the full cost before you pay." }),
 };
 
 const CHECKS = [

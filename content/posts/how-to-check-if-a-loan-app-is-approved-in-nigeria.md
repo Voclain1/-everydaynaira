@@ -1,6 +1,7 @@
 ---
 slug: "how-to-check-if-a-loan-app-is-approved-in-nigeria"
 title: "How to Check Whether a Loan App Is Approved in Nigeria (FCCPC Checklist)"
+seoTitle: "Is That Loan App Approved in Nigeria? FCCPC Checklist"
 description: "Before borrowing, verify a Nigerian loan app against the FCCPC lender register and review its fees, repayment terms and data permissions."
 tagline: "A clean app-store page and a friendly name are not proof of a safe lender. Match the legal company and app against the regulator's current records."
 focusKeyword: "how to check if loan app is approved in Nigeria"
