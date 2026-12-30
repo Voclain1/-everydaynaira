@@ -72,7 +72,7 @@ for(const hub of ["/today/","/opportunities/","/help/","/compare/","/community/"
 // One social helper carries og:type/url/site_name; favicon + RSS stay in layout.
 const siteTs=read("lib/site.ts"),layoutTsx=read("app/layout.tsx");
 for(const needle of ["siteName: SITE.name","url: absUrl(options.path)",'type: "website" as const','type: "article" as const'])assert(siteTs.includes(needle),`ogFor helper missing: ${needle}`);
-for(const needle of ['icons: { icon: [{ url: "/icon.svg"','"application/rss+xml": [{ url: "/feed.xml"'])assert(layoutTsx.includes(needle),`Layout missing favicon/RSS autodiscovery: ${needle}`);
+for(const needle of ['icons: { icon: [{ url: "/icon.svg"','rel="alternate" type="application/rss+xml"','href="/feed.xml"'])assert(layoutTsx.includes(needle),`Layout missing favicon/RSS autodiscovery: ${needle}`);
 for(const hubPage of ["app/today/page.tsx","app/opportunities/page.tsx"]){
  const src=read(hubPage);
  assert(src.includes("<Breadcrumbs"),`Hub page missing breadcrumb schema: ${hubPage}`);
