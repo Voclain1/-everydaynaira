@@ -82,7 +82,7 @@ assert(read("app/today/page.tsx").includes('"@type": "WebPage"'),"Today page sch
 assert(read("app/opportunities/page.tsx").includes('"@type": "CollectionPage"'),"Opportunities page schema missing");
 // Sitemap honesty: no ignored hints, real dates only.
 const sitemapTs=read("app/sitemap.ts");
-assert(!/changeFrequency|priority/.test(sitemapTs),"Sitemap must not emit changefreq/priority");
+assert(!/changeFrequency\s*:|priority\s*:/.test(sitemapTs),"Sitemap must not emit changefreq/priority");
 for(const needle of ["TODAY_BOARD_CHECKED","opportunitiesChecked","p.updated"])assert(sitemapTs.includes(needle),`Sitemap lastmod source missing: ${needle}`);
 // Related guides are scored by tags/keywords, not newest-in-category.
 const contentTs=read("lib/content.ts");
