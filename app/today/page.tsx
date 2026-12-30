@@ -138,6 +138,14 @@ export default async function Page() {
           different prices. Use the board to know roughly where things stand,
           then confirm the exact price with the seller before you pay.
         </p>
+        <p className="mt-4 max-w-prose text-sm text-ink-2">
+          Writing a story or running a site of your own? You are welcome to
+          quote these figures, or put the board on your own page —{" "}
+          <Link prefetch={false} href="/press/" className="font-semibold underline-offset-4 hover:underline">
+            here is how to credit them
+          </Link>
+          .
+        </p>
       </section>
     </>
   );

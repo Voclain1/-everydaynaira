@@ -87,8 +87,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 name: SITE.name,
                 alternateName: SITE.legalName,
                 url: absUrl("/"),
-                logo: absUrl("/icon.svg"),
+                description: SITE.description,
+                slogan: SITE.tagline,
+                // The existing square raster mark; search engines
+                // handle a real image file more reliably than the
+                // wordmark drawing.
+                logo: {
+                  "@type": "ImageObject",
+                  url: absUrl("/icon-512.png"),
+                  width: 512,
+                  height: 512,
+                },
+                image: absUrl("/icon-512.png"),
                 email: SITE.email,
+                founder: { "@id": absUrl("/authors/#founder-editor") },
+                sameAs: ["https://www.facebook.com/everydaynaira"],
               },
               {
                 "@type": "WebSite",

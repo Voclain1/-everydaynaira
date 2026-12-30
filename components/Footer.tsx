@@ -10,6 +10,7 @@ const TRUST = [
   { href: "/authors/", label: "Authors" },
   { href: "/editorial-policy/", label: "Editorial policy" },
   { href: "/fact-checking-policy/", label: "Fact-checking policy" },
+  { href: "/press/", label: "Press and citing us" },
   { href: "/contact/", label: "Contact" },
 ];
 const LEGAL = [

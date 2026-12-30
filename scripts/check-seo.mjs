@@ -9,7 +9,7 @@ const pages=fs.readdirSync(path.join(root,"content/pages")).filter(f=>f.endsWith
 const hubs=[...read("lib/topics.ts").matchAll(/hub: "(\/[^"]+\/)",/g)].map(x=>x[1]);
 const normal=(v)=>{const p=new URL(v,"https://www.everydaynaira.com").pathname;return p==="/" ? p : p.replace(/\/+$/,"")+"/"};
 const sources=JSON.parse(read("content/sources.json")),links=JSON.parse(read("lib/legacy-link-fixes.json"));
-const routes=new Set(["/","/authors/","/start-here/","/guides/","/tools/","/tools/budget-calculator/","/tools/emergency-fund-calculator/","/tools/savings-goal-calculator/","/tools/loan-calculator/","/tools/paye-calculator/","/resources/bank-dispute-checklist/","/contact/","/today/","/opportunities/","/compare/","/help/","/community/",...hubs,...[...posts,...pages].map(x=>"/"+x.data.slug+"/")]);
+const routes=new Set(["/","/authors/","/start-here/","/guides/","/tools/","/tools/budget-calculator/","/tools/emergency-fund-calculator/","/tools/savings-goal-calculator/","/tools/loan-calculator/","/tools/paye-calculator/","/resources/bank-dispute-checklist/","/contact/","/press/","/today/","/opportunities/","/compare/","/help/","/community/",...hubs,...[...posts,...pages].map(x=>"/"+x.data.slug+"/")]);
 const redirected=new Set(["/bank-charges-nigeria/",...Object.keys(links).map(normal)]);
 assert.equal(new Set([...posts,...pages].map(p=>p.data.slug)).size,posts.length+pages.length,"Duplicate slugs");
 assert(!posts.some(p=>p.file==="bank-charges-nigeria.md"),"Archived banking duplicate is still live");
@@ -94,6 +94,29 @@ for(const hubPage of ["app/today/page.tsx","app/opportunities/page.tsx"]){
  assert(src.includes("ogFor("),`Hub page missing social helper: ${hubPage}`);
 }
 assert(read("app/today/page.tsx").includes('"@type": "WebPage"'),"Today page schema missing");
+// Authority weeks 1-2 (30 Dec 2026): press/citation page, board embed,
+// author sameAs, organisation logo, recorded board history.
+const pressTsx=read("app/press/page.tsx");
+for(const needle of ["<Breadcrumbs",'ogFor("press"','canonical: "/press/"',"https://www.everydaynaira.com/embed/today-board/","EverydayNaira Today Board</a>"])assert(pressTsx.includes(needle),`Press page missing: ${needle}`);
+assert(read("components/Footer.tsx").includes('href: "/press/"'),"Footer press link missing");
+assert(read("app/sitemap.ts").includes('absUrl("/press/")'),"Press page missing from sitemap");
+assert(!read("app/sitemap.ts").includes('absUrl("/embed/'),"Noindex board embed must stay out of the sitemap");
+const embedTs=read("app/embed/today-board/route.ts");
+for(const needle of ['"X-Robots-Tag": "noindex, nofollow"',"EverydayNaira Today Board"])assert(embedTs.includes(needle),`Board embed missing: ${needle}`);
+const nextConfigTs=read("next.config.ts");
+assert(nextConfigTs.includes('source: "/embed/today-board/"')&&nextConfigTs.includes("frame-ancestors *"),"Board embed framing rule missing");
+for(const url of ["https://github.com/Voclain1","https://www.facebook.com/everydaynaira","https://www.linkedin.com/in/benedictbelolisah"])assert(siteTs.includes(url),`Author sameAs missing: ${url}`);
+assert(layoutTsx.includes('absUrl("/icon-512.png")'),"Organisation raster logo missing from layout schema");
+assert(read("app/authors/page.tsx").includes("sameAs: a.sameAs"),"Authors page Person sameAs missing");
+const boardHistory=JSON.parse(read("data/board-history.json"));
+assert(Array.isArray(boardHistory.snapshots)&&boardHistory.snapshots.length>=1,"Board history has no recorded snapshot");
+for(const snap of boardHistory.snapshots){
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(snap.date)&&/^\d{4}-\d{2}-\d{2}$/.test(snap.recordedAt),`Board history snapshot dates malformed: ${snap.date}`);
+  assert(snap.recordedAt>=snap.date,`Board history snapshot recorded before its day: ${snap.date}`);
+  assert(Array.isArray(snap.items)&&snap.items.length>=1,`Board history snapshot has no figures: ${snap.date}`);
+  for(const item of snap.items)assert(item.value&&item.asOf&&item.sourceName,`Board history figure lacks value/date/source: ${snap.date} ${item.id}`);
+}
+assert(fs.existsSync(path.join(root,"docs/TODAY-BOARD-HISTORY.md")),"Board history recording rules missing");
 assert(read("app/opportunities/page.tsx").includes('"@type": "CollectionPage"'),"Opportunities page schema missing");
 // Sitemap honesty: no ignored hints, real dates only.
 const sitemapTs=read("app/sitemap.ts");

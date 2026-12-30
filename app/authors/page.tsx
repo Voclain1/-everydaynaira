@@ -61,6 +61,20 @@ export default function Authors() {
                 <li key={e} className="border border-line px-3 py-1.5 text-sm">{e}</li>
               ))}
             </ul>
+            {a.sameAs ? (
+              <p className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[0.95rem] font-medium">
+                {a.sameAs.map((href) => (
+                  <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="link">
+                    {href.includes("github.com")
+                      ? "Benedict on GitHub"
+                      : href.includes("linkedin.com")
+                        ? "Benedict on LinkedIn"
+                        : "EverydayNaira on Facebook"}
+                  </a>
+                ))}
+                <Link prefetch={false} href="/press/" className="link">Press and citing us</Link>
+              </p>
+            ) : null}
           </div>
         </section>
 
@@ -139,9 +153,11 @@ export default function Authors() {
               name: a.name,
               jobTitle: a.role,
               description: a.bio,
+              url: absUrl(a.url),
               image: absUrl(a.image!),
               worksFor: { "@id": absUrl("/#organization") },
               knowsAbout: a.expertise,
+              sameAs: a.sameAs,
             },
             ...desks.map((desk) => ({
               "@type": "Organization",

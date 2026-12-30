@@ -43,6 +43,11 @@ export type Author = {
   image?: string;
   bio: string;
   expertise: string[];
+  /**
+   * The same person elsewhere on the web, for search engines and
+   * readers checking who stands behind a byline. Real profiles only.
+   */
+  sameAs?: string[];
 };
 
 /**
@@ -64,6 +69,11 @@ export const AUTHORS: Record<AuthorKey, Author> = {
     image: "/images/benedict-belolisah.jpg",
     bio: "Benedict Arinze Belolisah is the founder and editor-in-chief of EverydayNaira, an independent personal finance publication focused on helping Nigerians understand money in simple, practical terms. He reviews every guide the Editorial and Research Desks publish.",
     expertise: ["Budgeting", "Saving", "Banking basics", "Debt explainers", "Salary management", "Everyday money decisions"],
+    sameAs: [
+      "https://github.com/Voclain1",
+      "https://www.facebook.com/everydaynaira",
+      "https://www.linkedin.com/in/benedictbelolisah",
+    ],
   },
   "editorial-desk": {
     slug: "editorial-desk",
