@@ -50,6 +50,21 @@ for(const slug of sprint2Guides){
  assert(post.data.imageAlt?.trim(),`Image alt text is missing: ${slug}`);
  assert(fs.existsSync(path.join(root,"public",post.data.image.replace(/^\//,""))),`Publisher-approved WebP photo missing: ${slug}`);
 }
+// 30 Dec 2026 SEO lane B: two new guides (109 articles on main before this change, 111 with them).
+assert(posts.length>=111,`Article count dropped below the 30 Dec 2026 floor of 111 (found ${posts.length})`);
+const dec30Guides=["nin-validation-nigeria-real-nimc-portal","lagos-rent-fees-agency-agreement-legal"];
+for(const slug of dec30Guides){
+  const post=posts.find(p=>p.data.slug===slug);
+  assert(post,`30 Dec guide missing: ${slug}`);
+  const words=post.content.trim().split(/\s+/).length;
+  assert(words>=1200,`30 Dec guide too short (${words} words): ${slug}`);
+  assert((post.data.sources??[]).length>=2,`30 Dec guide lacks dated sources: ${slug}`);
+  assert((post.content.match(/\]\(\/[^)\s]+\)/g)??[]).length>=3,`30 Dec guide lacks internal pathways: ${slug}`);
+  assert(/## FAQ/.test(post.content),`30 Dec guide lacks FAQ: ${slug}`);
+  assert(post.data.image===`/images/posts/${slug}.svg`,`30 Dec guide needs its selected typography featured image: ${slug}`);
+  assert(post.data.imageAlt?.trim(),`Missing descriptive image alt text: ${slug}`);
+  assert(fs.existsSync(path.join(root,"public",post.data.image.replace(/^\//,""))),`Missing featured SVG: ${slug}`);
+}
 const conciseTitles={"stamp-duty-on-bank-transfer-in-nigeria-explained":"Stamp Duty: ₦50 on Transfers Explained","bank-charges-in-nigeria-explained":"Bank Charges in Nigeria: Full Fee List","where-to-keep-your-savings-in-nigeria":"Where to Keep Savings in Nigeria","salary-advance-vs-personal-loan-which-one-should-you-take":"Salary Advance vs Personal Loan in Nigeria","5030-20-budget-rule-for-nigerians":"50/30/20 Budget Rule in Nigeria","how-loan-interest-works-in-nigeria":"How Loan Interest Works in Nigeria","how-to-track-small-business-expenses-in-nigeria":"Track Small Business Expenses in Nigeria","emergency-fund-nigeria":"Emergency Fund in Nigeria: How to Start"};
 for(const [slug,expected] of Object.entries(conciseTitles)){
  const post=posts.find(p=>p.data.slug===slug);
