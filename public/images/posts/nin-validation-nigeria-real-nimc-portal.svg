@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" role="img" aria-label="Is your NIN really valid? The real NIMC portal is selfservicemodification.nimc.gov.ng, checked 30 December 2026">
+  <rect width="1920" height="1200" fill="#101828"/>
+  <rect width="26" height="1200" fill="#f5b301"/>
+  <g fill="none" stroke="#1d3a2f" stroke-width="3">
+    <circle cx="1650" cy="140" r="400"/><circle cx="1650" cy="140" r="345"/><circle cx="1650" cy="140" r="290"/>
+    <circle cx="1650" cy="140" r="235"/><circle cx="1650" cy="140" r="180"/><circle cx="1650" cy="140" r="125"/>
+  </g>
+  <rect x="110" y="90" width="760" height="62" rx="31" fill="#f5b301"/>
+  <text x="138" y="132" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#101828">NIN VALIDATION  •  CHECKED 30 DEC 2026</text>
+  <text x="110" y="360" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="800" fill="#ffffff">IS YOUR NIN</text>
+  <text x="110" y="515" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="800" fill="#ffffff">REALLY VALID?</text>
+  <text x="110" y="600" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#cbd5e1">The real NIMC portal, what checking costs, and the</text>
+  <text x="110" y="655" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#cbd5e1">deadline rumour you should not panic over.</text>
+  <rect x="110" y="845" width="1070" height="100" rx="20" fill="#ffffff"/>
+  <text x="145" y="910" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#0b5d3b">selfservicemodification.nimc.gov.ng</text>
+  <rect x="110" y="1040" width="54" height="54" rx="14" fill="#0b8a4b"/>
+  <text x="123" y="1080" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#ffffff">₦</text>
+  <text x="184" y="1078" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#ffffff">EverydayNaira</text>
+  <text x="184" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#ffffff">Money, explained like a friend</text>
+</svg>

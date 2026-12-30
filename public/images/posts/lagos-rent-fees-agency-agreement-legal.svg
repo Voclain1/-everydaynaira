@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" role="img" aria-label="Rent is not the full price in Lagos: agency cap 10 percent today, agreement and legal warning line 10 percent, and a 5 percent agency cap in the passed bill that is not law yet, checked 30 December 2026">
+  <rect width="1920" height="1200" fill="#101828"/>
+  <rect width="26" height="1200" fill="#f5b301"/>
+  <g stroke="#1e293b" stroke-width="3">
+    <line x1="1250" y1="180" x2="1920" y2="60"/><line x1="1250" y1="310" x2="1920" y2="190"/>
+    <line x1="1250" y1="440" x2="1920" y2="320"/><line x1="1250" y1="570" x2="1920" y2="450"/>
+  </g>
+  <rect x="110" y="90" width="820" height="62" rx="31" fill="#f5b301"/>
+  <text x="138" y="132" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#101828">LAGOS RENT FEES  •  CHECKED 30 DEC 2026</text>
+  <text x="110" y="360" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="800" fill="#ffffff">RENT IS NOT THE</text>
+  <text x="110" y="512" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="800" fill="#ffffff">FULL PRICE</text>
+  <text x="110" y="598" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#cbd5e1">Agency. Agreement. Legal. Caution. Know the Lagos limits</text>
+  <text x="110" y="653" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#cbd5e1">before you transfer one naira.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="110" y="830" width="525" height="155" rx="18" fill="#ffffff"/>
+    <text x="140" y="905" font-size="62" font-weight="800" fill="#b42318">10%</text>
+    <text x="140" y="955" font-size="27" fill="#344054">agency cap today</text>
+    <rect x="675" y="830" width="525" height="155" rx="18" fill="#ffffff"/>
+    <text x="705" y="905" font-size="62" font-weight="800" fill="#b42318">10%</text>
+    <text x="705" y="955" font-size="27" fill="#344054">agreement / legal warning line</text>
+    <rect x="1240" y="830" width="525" height="155" rx="18" fill="#ffffff"/>
+    <text x="1270" y="905" font-size="62" font-weight="800" fill="#0b5d3b">5%</text>
+    <text x="1270" y="955" font-size="27" fill="#344054">in the bill — not law yet</text>
+  </g>
+  <rect x="110" y="1040" width="54" height="54" rx="14" fill="#0b8a4b"/>
+  <text x="123" y="1080" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#ffffff">₦</text>
+  <text x="184" y="1078" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#ffffff">EverydayNaira</text>
+  <text x="184" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#ffffff">Money, explained like a friend</text>
+</svg>
