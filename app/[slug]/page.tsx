@@ -366,9 +366,9 @@ function PostView({ post }: { post: Post }) {
               inLanguage: "en-NG",
               author:
                 author.kind === "person"
-                  ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: author.name, url: absUrl(author.url), jobTitle: author.role, image: author.image ? absUrl(author.image) : undefined }
+                  ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: author.name, url: absUrl(author.url), jobTitle: author.role, image: author.image ? absUrl(author.image) : undefined, sameAs: author.sameAs }
                   : { "@type": "Organization", "@id": absUrl(author.url), name: author.name, url: absUrl(author.url), description: author.bio, parentOrganization: { "@id": absUrl("/#organization") }, logo: author.image ? absUrl(author.image) : undefined, image: author.image ? absUrl(author.image) : undefined },
-              editor: author.kind === "desk" ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: reviewer.name, url: absUrl(reviewer.url), jobTitle: reviewer.role } : undefined,
+              editor: author.kind === "desk" ? { "@type": "Person", "@id": absUrl("/authors/#founder-editor"), name: reviewer.name, url: absUrl(reviewer.url), jobTitle: reviewer.role, sameAs: reviewer.sameAs } : undefined,
               publisher: { "@id": absUrl("/#organization") },
               isPartOf: { "@id": absUrl("/#website") },
             },
