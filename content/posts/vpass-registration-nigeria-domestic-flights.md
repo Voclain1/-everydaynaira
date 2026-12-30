@@ -2,20 +2,24 @@
 title: "vPASS Registration in Nigeria: What to Do Before Your Next Domestic Flight"
 seoTitle: "vPASS Registration Nigeria: NIN Rule From 1 January"
 slug: "vpass-registration-nigeria-domestic-flights"
-description: "From 1 January 2027, domestic flyers in Nigeria need vPASS registration with NIN and a face scan. It is free and done once. See how to register and what to avoid."
+description: "Final 48 hours, checked 30 December 2026: vPASS starts Friday 1 January 2027 for domestic flights, Lagos and Abuja first. Registration is free and done once. Flying out before Friday and back after? You still need it."
 date: "2026-12-26T16:00:00+01:00"
-updated: "2026-12-26T16:00:00+01:00"
+updated: "2026-12-30T11:00:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "Flying inside Nigeria in January? Sort this out before you get to the airport, so a small registration does not spoil a big trip."
 focusKeyword: "vPASS registration Nigeria"
-keyTakeaways: ["From 1 January 2027, scheduled domestic airlines that have not joined vPASS may not board passengers. Lagos and Abuja come first, with other domestic airports to follow.", "Registration is free and you only do it once: on the vPASS app, at an airport kiosk, or with authorised airport staff.", "Nigerians need a valid NIN and a face scan. When you buy a ticket, you give the last six digits of your NIN and your date of birth.", "Do not pay anybody to register you. If someone asks for money, your bank PIN or a one-time code, walk away."]
+keyTakeaways: ["From 1 January 2027, scheduled domestic airlines that have not joined vPASS may not board passengers. Lagos and Abuja come first, with other domestic airports to follow.", "Registration is free and you only do it once: on the vPASS app, at an airport kiosk, or with authorised airport staff.", "Nigerians need a valid NIN and a face scan. When you buy a ticket, you give the last six digits of your NIN and your date of birth.", "Checked 30 December 2026, no postponement had been announced. Airlines must connect by Thursday 31 December, and enforcement starts Friday 1 January.", "Flying out before 1 January and coming back after? You still need vPASS for the return flight. Do not pay anybody to register you — if someone asks for money, your bank PIN or a one-time code, walk away."]
 category: "money-safety"
 tags: ["Money Safety", "Explainer"]
 image: "/images/posts/vpass-registration-nigeria-domestic-flights.webp"
 imageAlt: "Nigerian traveller registering for vPASS on her phone in a domestic airport terminal"
-sources: [{publisher: "TravelMarketNews", title: "Nigeria V-Pass for domestic flights from 1 January 2027 (checked 25 Dec 2026)", url: "https://travelmarketnews.com/nigeria-v-pass-face-verification-domestic-flights-1-january-2027-december-2026"}, {publisher: "Tribune Online", title: "No vPASS, no boarding: how to register before your next domestic flight", url: "https://tribuneonlineng.com/no-vpass-no-boarding-how-to-register-before-your-next-domestic-flight/amp/"}]
+sources: [{publisher: "TravelMarketNews", title: "Nigeria V-Pass for domestic flights from 1 January 2027 (checked 25 Dec 2026)", url: "https://travelmarketnews.com/nigeria-v-pass-face-verification-domestic-flights-1-january-2027-december-2026"}, {publisher: "Tribune Online", title: "No vPASS, no boarding: how to register before your next domestic flight", url: "https://tribuneonlineng.com/no-vpass-no-boarding-how-to-register-before-your-next-domestic-flight/amp/"}, {publisher: "PanAtlantic Kompass", title: "What to know as Nigeria mandates NIN for domestic flights in 2027 (28 Dec 2026)", url: "https://panatlantickompass.com/2026/12/28/what-to-know-as-nigeria-mandates-nin-for-domestic-flights-in-2027/"}]
 ---
+
+> **Update — Wednesday 30 December 2026: the final 48 hours.** If you are flying inside Nigeria this weekend, please sort this today, not at the airport. We checked this morning and found **no postponement**. Airlines have until **Thursday 31 December** to connect to vPASS, and enforcement starts **Friday 1 January 2027**, with **Lagos and Abuja first** and other domestic airports to follow. This is for **domestic flights only** — trips inside Nigeria, not international flights. One trap to watch: if you fly out before Friday and **come back after 1 January, you still need vPASS for that return flight**. Do not let the first leg fool you. Children aged **2 to 11** are registered through a verified parent or guardian, and foreign nationals flying inside Nigeria use their **international passport** — they do not need a Nigerian NIN. Registration is **free** and you only do it once. So if anybody asks you to pay, or asks for your bank PIN or a one-time code, walk away. That person is not helping you.
+
+![vPASS final 48 hours, checked 30 December 2026: enforcement starts Friday 1 January 2027, Lagos and Abuja first, domestic flights only. Airlines must connect by Thursday 31 December and no postponement was found. If you fly out before 1 January and return after, you still need vPASS. Children aged 2 to 11 register through a guardian, foreign nationals use a passport, registration is free, and you should never pay or share your PIN or one-time code.](/images/posts/vpass-final-48-hours-dec30.svg)
 
 If you plan to fly from Lagos to Abuja, Abuja to Port Harcourt, or anywhere else inside Nigeria in January, please do not leave this till the morning of your flight.
 
@@ -106,7 +110,7 @@ The rule described here is for domestic flights inside Nigeria. Lagos and Abuja 
 
 ### Will the 1 January date move?
 
-Nobody had announced a change as of 26 December 2026. Some travellers expect a shift, but an expectation is not an announcement. Register early and you are covered either way.
+Nobody had announced a change as of 30 December 2026. Some travellers expect a shift, but an expectation is not an announcement. Register early and you are covered either way.
 
 ## The bottom line
 
@@ -114,4 +118,4 @@ vPASS is one more thing to sort before a domestic flight, but it is free, it is 
 
 ---
 
-*Checked 26 December 2026. The 1 January 2027 date, Lagos and Abuja first, free one-time registration and the NIN plus face scan requirement are as reported from FAAN guidance and the Aviation Minister's 16 November 2026 announcement. If the date or process changes, we will update this guide.*
+*Checked 30 December 2026. The 1 January 2027 date, Lagos and Abuja first, free one-time registration and the NIN plus face scan requirement are as reported from FAAN guidance and the Aviation Minister's 16 November 2026 announcement. If the date or process changes, we will update this guide.*
