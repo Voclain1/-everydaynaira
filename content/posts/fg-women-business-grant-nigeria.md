@@ -4,12 +4,12 @@ seoTitle: "FG Women Business Grant: Real, Not Open Yet"
 slug: "fg-women-business-grant-nigeria"
 description: "The FG women's business grant of ₦50,000 to ₦10 million is real, but registration is not open yet. See who it is for and the scams to run from."
 date: "2026-12-25T09:00:00+01:00"
-updated: "2026-12-26T10:05:00+01:00"
+updated: "2026-12-31T12:30:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
-tagline: "The announcement is real. The application link going round on WhatsApp is not. Here is what the minister actually said, and what to do while you wait."
+tagline: "The announcement is real. The application link going round on WhatsApp is not. This is what the minister actually said, and what to do while you wait."
 focusKeyword: "FG women business grant how to apply"
-keyTakeaways: ["The Renewed Hope Social Impact Grants for Women were announced on 15 December 2026 by Women Affairs Minister Imaan Sulaiman-Ibrahim: ₦50,000 to ₦10 million, for 5,000 women, across seven categories, one category per woman, and the money is non-repayable.", "An official portal now exists (sii774.womenaffairs.gov.ng, checked 26 December 2026) and lists the seven tiers, but its registration page still says registration opens soon — nobody can register yet. There is still no deadline and per-category amounts have not been published.", "Petty traders can qualify in the lower tiers without CAC registration; the upper tiers need CAC tenure and business records. The minister warned women against paying agents.", "This is a different programme from the NERSI ₦50,000 grant and from YEIDEP. Anyone selling a form, or asking for your BVN, PIN or OTP to 'register' you, is running a scam."]
+keyTakeaways: ["The Renewed Hope Social Impact Grants for Women were announced on 15 December 2026 by Women Affairs Minister Imaan Sulaiman-Ibrahim: ₦50,000 to ₦10 million, for 5,000 women, across seven categories, one category per woman, and the money is non-repayable.", "An official portal now exists (sii774.womenaffairs.gov.ng, checked 31 December 2026) and lists the seven tiers, but its registration page still says registration opens soon — nobody can register yet. There is still no deadline and per-category amounts have not been published.", "Petty traders can qualify in the lower tiers without CAC registration; the upper tiers need CAC tenure and business records. The minister warned women against paying agents.", "This is a different programme from the NERSI ₦50,000 grant and from YEIDEP. Anyone selling a form, or asking for your BVN, PIN or OTP to 'register' you, is running a scam."]
 category: "money-safety"
 tags: ["Money Safety", "Explainer"]
 image: "/images/posts/fg-women-business-grant-nigeria.webp"
@@ -21,13 +21,25 @@ sources: [{publisher: "Federal Ministry of Women Affairs", title: "Renewed Hope 
 
 If that message has reached your phone this Christmas, slow down. There is a real programme behind it. But as of today, **nobody can apply**, because the Federal Government has not opened any application. That gap — real announcement, closed door — is exactly when fake "apply here" links spread fastest.
 
+> **Status check, 31 December 2026 — still closed, my sister.**
+>
+> We checked the official portal again this morning. The registration page
+> still says **"Registration opens soon"** — the portal is being prepared,
+> and no opening date has been given. So nobody can register today, whatever
+> any forwarded message is telling you. There is still no deadline, so
+> anybody rushing you with "closes Friday" is inventing it. Keep your NIN,
+> BVN and business records ready, type **sii774.womenaffairs.gov.ng**
+> yourself when you want to check, and pay no agent for a form.
+>
+> ![Grant check, 31 December 2026: the New Year FG grant link on WhatsApp is fake, the women's grant is still not open, YEIDEP payments are announced from 5 January in batches, and NERSI has no application link. No fee, no PIN, no OTP.](/images/posts/grant-check-dec31.webp)
+
 > **The short answer.** The **Renewed Hope Social Impact Grants for Women** were announced on **15 December 2026** by the Minister of Women Affairs, **Imaan Sulaiman-Ibrahim**. The grant runs from **₦50,000 to ₦10 million**, for **5,000 women**, across **seven categories** — one category per woman — and it is **non-repayable**, meaning you do not pay it back. The official portal is live but registration is not open yet, and there is no deadline. Checked on 26 December 2026, sii774.womenaffairs.gov.ng lists the seven tiers, but its registration page still says registration opens soon. Do not print, pay for, or fill any form until registration actually opens there.
 
 ![FG women's business grant announced 15 December 2026 by Women Affairs Minister Imaan Sulaiman-Ibrahim: ₦50,000 to ₦10 million for 5,000 women across seven categories, one category per woman, non-repayable. Checked 26 December 2026, the official portal sii774.womenaffairs.gov.ng is live but registration is not open yet, there is no deadline, and per-category amounts are unpublished — any other apply link or agent selling a form is a scam.](/images/posts/fg-women-grant-dec25.webp)
 
 ## What the minister actually announced
 
-Here is what is on record from the 15 December 2026 announcement, as reported on 16 December:
+From the 15 December 2026 announcement, as reported on 16 December:
 
 - **Name:** Renewed Hope Social Impact Grants for Women.
 - **Amount:** ₦50,000 to ₦10 million, depending on category.
@@ -38,7 +50,7 @@ Here is what is on record from the 15 December 2026 announcement, as reported on
 - **Upper tiers:** need CAC tenure and business records — this is for women whose businesses are already registered and can show history.
 - **The minister's warning:** do not pay agents. That warning came from the minister herself, which tells you the scams started early.
 
-At the announcement, no portal address, opening date, closing date, or per-category amounts were given. Since then, an official portal has appeared: **sii774.womenaffairs.gov.ng** (checked 26 December 2026). It lists the seven tiers, plus agro-clusters and WiNGS, and says applicants must be 18 or older, with NIN, BVN and a bank account in their own name. But its registration page still says **registration opens soon** — so nobody can register yet, there is still no deadline, and how much each category will get is still unpublished. Anybody who gives you a closing date or an exact category amount today is inventing it.
+At the announcement, no portal address, opening date, closing date, or per-category amounts were given. Since then, an official portal has appeared: **sii774.womenaffairs.gov.ng** (checked 31 December 2026). It lists the seven tiers, plus agro-clusters and WiNGS, and says applicants must be 18 or older, with NIN, BVN and a bank account in their own name. But its registration page still says **registration opens soon** — so nobody can register yet, there is still no deadline, and how much each category will get is still unpublished. Anybody who gives you a closing date or an exact category amount today is inventing it.
 
 ## Two examples, so you can see where you might fit
 
@@ -110,4 +122,4 @@ Real programme, official portal live, registration still closed, fake links alre
 
 ---
 
-*Checked 26 December 2026. Announcement reported 16 December 2026 (ImpactWatch); official portal sii774.womenaffairs.gov.ng checked 26 December 2026 — tiers listed, registration page says registration opens soon. No deadline or per-category amount is printed here because none has been published.*
+*Checked 26 December 2026. Announcement reported 16 December 2026 (ImpactWatch); official portal sii774.womenaffairs.gov.ng checked 31 December 2026 — tiers listed, registration page says registration opens soon. No deadline or per-category amount is printed here because none has been published.*
