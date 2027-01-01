@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 
@@ -184,13 +185,13 @@ export function NewYearPopup() {
           sizes="(max-width: 640px) 92vw, 384px"
           className="max-h-[76dvh] w-full object-contain"
         />
-        <a
+        <Link
           href="/what-changes-1-january-2027-nigeria/"
           onClick={dismiss}
           className="block w-full bg-lime px-4 py-3.5 text-center text-base font-bold text-on-lime outline-none transition hover:brightness-105 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ink"
         >
           See what changes
-        </a>
+        </Link>
       </div>
     </div>
   );
