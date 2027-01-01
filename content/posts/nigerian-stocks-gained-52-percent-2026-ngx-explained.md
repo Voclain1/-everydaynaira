@@ -13,7 +13,7 @@ keyTakeaways: ["The NGX All-Share Index closed 2026 at 237,048.03 points, up 52.
 category: "savings"
 tags: ["Savings", "Explainer"]
 image: "/images/posts/nigerian-stocks-gained-52-percent-2026-ngx-explained.webp"
-imageAlt: "Nigerian woman at home smiling at her phone, with the words Nigerian Stocks Gained 52% in 2026"
+imageAlt: "Lagos waterfront skyline at sunrise with people walking and a green rising line in the sky, with the words Nigerian Stocks Gained 52% in 2026"
 sources: [{publisher: "THISDAY", title: "2026: Nigerian stocks report strongest performance in 19 years, yielding 52.3% (31 Dec 2026)", url: "https://thisday.com.ng/2026-nigerian-stocks-report-strongest-performance-in-19-years-yielding-52-3/"}, {publisher: "Financial Edge", title: "NGX equities market gains 52.33% in 2026 as market capitalisation hits ₦230.24tn (31 Dec 2026)", url: "https://www.financialedge.com.ng/ngx-equities-market-gains-52-33-in-2026-as-market-capitalisation-hits-230-24tn-equities-market-capitalisation-rises-by-130-86tn-as-annual-turnover-reaches-10-40tn"}, {publisher: "Business Chronicle", title: "Nigerian equities gain 52.33% in 2026 as market capitalisation hits ₦230.24trn (checked 1 Jan 2027)", url: "https://businesschronicleng.com/news/nigerian-equities-gain-5233-in-2026-as-market-capitalisation-hits-n23024trn-KdQaQ"}]
 ---
 
