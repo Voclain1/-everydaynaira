@@ -4,7 +4,7 @@ seoTitle: "What Changes 1 January 2027 in Nigeria"
 slug: "what-changes-1-january-2027-nigeria"
 description: "Checked 31 December 2026: tax orders, vPASS, health-worker pay and bank-data rules start 1 January 2027. Free transfers and the ₦1.2m tax-free idea do not."
 date: "2026-12-31T11:00:00+01:00"
-updated: "2026-12-31T11:00:00+01:00"
+updated: "2027-01-01T10:30:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "Tomorrow is a big date, but not every WhatsApp message about tomorrow is true. Let us separate the real changes from the ones still waiting."
@@ -67,7 +67,7 @@ This is the part WhatsApp keeps mixing up, so let us say it plainly.
 
 **Free transfers up to ₦5,000 are still not confirmed.** Those figures sit in a Central Bank **exposure draft** from April 2026 — a draft shown for comments before a final decision. Checked on 30 December, we found no final circular giving it a start date. Our [bank charges guide](/bank-charges-in-nigeria-explained/) shows the charges in force and how to dispute a wrong one.
 
-**The ₦1.2 million tax-free idea is still a proposal.** It was announced with the budget on 29 December in the Finance Bill 2027, raising the band from ₦800,000. Do not celebrate yet — lawmakers still have to pass it, so your January payslip should not change because of it. See our [₦1.2m tax-free guide](/nigeria-1-2m-tax-free-paye-proposal-explained/), [PAYE guide](/paye-in-nigeria-2027-how-much-tax-from-your-salary/) and [2027 budget guide](/nigeria-2027-budget-what-it-means-for-you/).
+**The ₦1.2 million tax-free idea is still a proposal.** It was announced with the budget on 29 December in the Finance Bill 2027, raising the band from ₦800,000. The President repeated it on 1 January as "we have raised" it — but a speech is not a law. Do not celebrate yet — lawmakers still have to pass it, so your January payslip should not change because of it. See our [₦1.2m tax-free guide](/nigeria-1-2m-tax-free-paye-proposal-explained/), [PAYE guide](/paye-in-nigeria-2027-how-much-tax-from-your-salary/) and [2027 budget guide](/nigeria-2027-budget-what-it-means-for-you/).
 
 **The 4% customs charge has not been scrapped yet.** Removing it on food, medicines, educational materials, raw materials and machinery is in that same Finance Bill proposal. A headline saying “scrapped” is running ahead of the law.
 
