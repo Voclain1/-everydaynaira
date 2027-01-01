@@ -2,9 +2,9 @@
 title: "₦1.2 Million Tax-Free: Will Your Salary Tax Really Drop?"
 seoTitle: "₦1.2m Tax-Free PAYE Proposal Explained"
 slug: "nigeria-1-2m-tax-free-paye-proposal-explained"
-description: "The ₦1.2 million tax-free level is still a proposal, not January law. See what it could mean on ₦70,000, ₦100,000 and ₦150,000 salaries."
+description: "The President repeated the ₦1.2 million tax-free line on 1 January 2027, but it is still a Finance Bill proposal, not law. Your January PAYE has not changed."
 date: "2026-12-29T21:55:00+01:00"
-updated: "2026-12-29T21:55:00+01:00"
+updated: "2027-01-01T10:30:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "You have probably seen the headline already. Before you start spending the extra money in your head, let us check what is real, what is still proposal, and what your payslip could look like."
@@ -12,12 +12,21 @@ focusKeyword: "1.2 million tax free Nigeria PAYE"
 keyTakeaways: ["The tax-free level rising from ₦800,000 to ₦1.2 million a year is a Finance Bill proposal from 29 December 2026. It is not law yet, so it will not change your January payslip by itself.", "On our simple example, ₦70,000 a month already pays no PAYE, ₦100,000 could drop from ₦3,800 to ₦0 a month, and ₦150,000 could drop from ₦10,700 to ₦5,700 a month.", "The tax changes that really start on 1 January 2027 are separate: VAT relief on over 900 items, a higher withholding limit for small companies, and new rules for big foreign digital firms. VAT stays 7.5%."]
 category: "income"
 tags: ["Income", "Explainer"]
-sources: [{publisher: "ThisDay", title: "Tinubu Presents ₦69.38trn 2027 Budget to National Assembly (29 Dec 2026)", url: "https://thisday.com.ng/tinubu-presents-₦69-38trn-2027-budget-to-national-assembly/"}, {publisher: "Nairametrics", title: "Tinubu unveils five tax cuts for workers, businesses and investors in 2027 (29 Dec 2026)", url: "https://nairametrics.com/2026/12/29/tinubu-unveils-five-tax-cuts-for-workers-businesses-and-investors-in-2027/"}, {publisher: "Federal Republic of Nigeria", title: "Nigeria Tax Act, 2025 (Official Gazette No. 117, 26 June 2025)", url: "https://irs.gm.gov.ng/docs/national/NIGERIA_TAX_ACT_2025.pdf"}]
+sources: [{publisher: "ThisDay", title: "Tinubu Presents ₦69.38trn 2027 Budget to National Assembly (29 Dec 2026)", url: "https://thisday.com.ng/tinubu-presents-₦69-38trn-2027-budget-to-national-assembly/"}, {publisher: "Nairametrics", title: "Tinubu unveils five tax cuts for workers, businesses and investors in 2027 (29 Dec 2026)", url: "https://nairametrics.com/2026/12/29/tinubu-unveils-five-tax-cuts-for-workers-businesses-and-investors-in-2027/"}, {publisher: "Federal Republic of Nigeria", title: "Nigeria Tax Act, 2025 (Official Gazette No. 117, 26 June 2025)", url: "https://irs.gm.gov.ng/docs/national/NIGERIA_TAX_ACT_2025.pdf"}, {publisher: "Voice of Nigeria", title: "President Tinubu Calls for Renewed National Commitment — New Year message (1 Jan 2027)", url: "https://von.gov.ng/president-tinubu-calls-for-renewed-national-commitment/"}, {publisher: "Punch", title: "Tinubu New Year message promises better economy, cheaper food (1 Jan 2027)", url: "https://punchng.com/new-year-message-tinubu-promises-better-economy-cheaper-food/"}]
 image: "/images/posts/nigeria-1-2m-tax-free-paye-proposal-explained.svg"
 imageAlt: "EverydayNaira graphic checked 29 December 2026: on a ₦100,000 salary PAYE could fall to ₦0 under the proposal; ₦70,000 already pays ₦0 and ₦150,000 could drop from ₦10,700 to ₦5,700 a month. Proposal only, lawmakers must pass it first"
 ---
 
 Okay, let us talk about this ₦1.2 million tax-free headline properly, because it is already moving fast on WhatsApp.
+
+> **Update, 1 January 2027.** In his New Year message today, the President said
+> it again, this time as if it is already done: "We have raised the tax-free
+> income band from ₦800,000 to ₦1,200,000." Please wait small. Saying it in a
+> speech does not make it law. This still sits in the Finance Bill 2027 that
+> went to lawmakers with the budget on 29 December. They still have to pass
+> it. We found no signed law and no start date today, so **your January salary
+> tax has not changed because of this announcement**. If your payslip looks
+> different, ask your payroll team why, in writing.
 
 On **29 December 2026**, while presenting the 2027 budget, President Tinubu proposed raising the tax-free level for workers from **₦800,000 to ₦1.2 million a year**. That sounds sweet. For many workers, it truly would be sweet.
 
