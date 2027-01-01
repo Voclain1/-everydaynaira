@@ -2,7 +2,7 @@
 title: "Nigerian Stocks Gained 52% in 2026: What That Really Means for Your Money"
 seoTitle: "Nigerian Stocks Gained 52% in 2026: NGX Explained"
 slug: "nigerian-stocks-gained-52-percent-2026-ngx-explained"
-description: "Checked 1 January 2027: the NGX All-Share Index rose 52.33% in 2026 to 237,048.03. That is not the same as everybody making 52%, and market value doubling is not cash paid out."
+description: "Checked 1 Jan 2027: NGX All-Share Index rose 52.33% in 2026 to 237,048.03. That does not mean everybody made 52%, and market value doubling is not cash paid out."
 date: "2027-01-01T10:00:00+01:00"
 updated: "2027-01-01T10:00:00+01:00"
 author: "research-desk"

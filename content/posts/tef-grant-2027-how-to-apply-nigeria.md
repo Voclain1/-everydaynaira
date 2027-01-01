@@ -2,7 +2,7 @@
 title: "TEF Grant 2027: How to Apply for the $5,000 Tony Elumelu Foundation Seed Capital"
 seoTitle: "TEF Grant 2027: Apply by 1 March"
 slug: "tef-grant-2027-how-to-apply-nigeria"
-description: "TEF 2027 is now open on TEFConnect, checked 1 January 2027, and closes 1 March 2027 at 11:59pm WAT. See the $5,000 seed capital, who can apply, ID rules and agents to avoid."
+description: "TEF 2027 is now open on TEFConnect, checked 1 Jan 2027, closes 1 March 2027 11:59pm WAT. See $5,000 seed capital, who can apply, ID rules and agents to avoid."
 date: "2026-12-26T16:30:00+01:00"
 updated: "2027-01-01T10:00:00+01:00"
 author: "research-desk"
