@@ -1,10 +1,10 @@
 ---
 title: "FG ₦50,000 NERSI Grant: You Cannot Apply — Here Is How It Really Works"
-seoTitle: "NERSI ₦50,000 Grant: No Application, Real Codes"
+seoTitle: "Access/MTN ₦50,000 Grant? NERSI: No Application"
 slug: "nersi-50000-grant-nigeria"
-description: "Second NERSI ₦50,000 payments began 29 December 2026. There is still no application — check the five official provider codes and how selection works."
+description: "Searching for an Access Bank or MTN ₦50,000 grant? There is no such application. NERSI picks people itself — check the five official provider codes."
 date: "2026-12-19T09:00:00+01:00"
-updated: "2027-01-01T10:30:00+01:00"
+updated: "2027-01-02T11:30:00+01:00"
 author: "research-desk"
 reviewedBy: "benedict"
 tagline: "The ₦50,000 is real. The application link is not. Here is how NERSI selection, the five real providers and their codes actually work."
@@ -18,6 +18,21 @@ sources: ["fmhapr-nersi-faq", "tribune-nersi-beneficiaries-2026-12-17", "legit-n
 ---
 
 Somebody has probably forwarded it to you already: "FG is giving ₦50,000, click here to apply before it closes." Please slow down. The ₦50,000 is real — but the application link is not. This is one grant you **cannot apply for**, and anybody collecting money to "register" you is running a scam.
+
+> **Update, checked 2 January 2027 — about the “Access Bank / MTN ₦50,000
+> grant” search.** Plenty of people are searching for it that way today, so
+> let us say it plainly: we found **no official Access Bank or MTN
+> application route** for this money. Access Bank and MTN are not among the
+> five providers the ministry named — those five are ALAT by Wema, MoMo PSB,
+> NairaGram, OPay and Moniepoint, listed below. The ₦50,000 NERSI relief is
+> still **selected people only**: beneficiaries are picked from the National
+> Social Register and verified identity records, second payments reportedly
+> began on 29 December 2026, and nobody can add your name. So if a link,
+> message or person tells you to “register via Access/MTN”, pay a fee, or
+> send your PIN, one-time code or BVN, stop — that is the scam pattern, not
+> the grant. Pay nobody. Helpline: **0700-022-2222**.
+>
+> ![Checked 2 January 2027: no Access Bank or MTN application for the ₦50,000 NERSI grant. Selected people only, five official providers: ALAT, MoMo PSB, NairaGram, OPay and Moniepoint. Pay nobody, never share PIN, OTP or BVN. Helpline 0700-022-2222.](/images/posts/nersi-access-mtn-jan2.svg)
 
 > **Update, checked 1 January 2027.** The ministry says the second round of
 > ₦50,000 NERSI payments began on **29 December 2026**. Please hear this part
